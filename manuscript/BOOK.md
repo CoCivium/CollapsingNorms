@@ -1,11 +1,14 @@
-# The Order of Collapsing Norms
-## Before the Crash We Can Still Avoid
+# Foreword
 
-*A short free book from CoCivium. Living edition 1, December 2026. Written with AI help; read and edited by its human steward, and checked by AI reviewers; readers' corrections are welcome. How it was made, and who to thank, is at the back.*
+*A short free book from CoCivium. Living edition 3, Christmas 2026. Written with AI help; read and edited by its human steward, and checked by AI reviewers; readers' corrections are welcome. Licensed CC BY-SA 4.0. How it was made, and who to thank, is in Appendix C.*
+
+## Credits
+
+By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.) Claude, an AI system made by Anthropic, did most of the research and drafting. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
 
 ---
 
-## Before you start
+# Before you start
 
 Your phone rings. It is your daughter's voice, frightened, saying she has been in an accident and needs money sent now. It sounds exactly like her. Ten years ago you would have sent it without a second thought. Today, the careful answer is to hang up and call her back on the number you know.
 
@@ -21,11 +24,430 @@ Here is the hopeful part, and it is not a sweetener. A norm that is breaking slo
 
 Read each entry as a question: *what do we put here instead?*
 
-**Method.** Dates are our judgement from the evidence cited, not outputs of a model. Each entry says what its "central" year means, because a norm does not break on one day. Where evidence is thin we say so and widen the range. Several entries are contested, and we show more than one side. Figures come from the original publisher wherever we could open it; where we could only find a news report of the figure, we say so. The order mostly follows the central years. In one place they run slightly out of sequence: entry 12's dates were moved earlier when strong 2025 energy data arrived, after the order was set, and we kept the numbering so that cross-references stay stable.
+*All twenty norms are set out side by side in the summary table in Appendix A, with a note on how the dates were chosen.*
+
+The twenty entries follow, in order.
 
 ---
 
-## Summary table
+# 1. "A photo, video or voice is proof"
+
+- **Category:** Truth and media
+- **The norm:** If you can see it or hear it, it happened.
+- **Place in the order:** First. It is already failing, and it is the footing for norm 3 (shared facts) and for trust in courts, journalism and elections (norm 5).
+- **Knocks over next:** Shared facts (3); trust in evidence used by courts and elections (5); trust between strangers in business (fraud by cloned voice or face).
+- **Date range:** Earliest 2022 / Central 2027 / Late 2032. *Already breaking.* "Central" here means the point where most people in connected countries no longer treat an unverified clip as proof by default.
+- **Evidence:**
+  - In a peer-reviewed study, people sorting real from AI-made faces scored 48.2%, about chance; with training they reached 59.0%. AI-made faces were rated slightly *more* trustworthy than real ones (7.7% higher on average) (Nightingale and Farid, *PNAS*, 2022). That study used still faces made with 2022 tools; we have not found a comparable peer-reviewed test of today's video and voice tools.
+  - 58% of people across the markets in the Reuters Institute *Digital News Report 2025* say they are concerned about telling what is real from fake online.
+  - We found many vendor blogs with deepfake fraud statistics but no statistical-agency or peer-reviewed series on fraud volume. We have left those numbers out.
+- **Confidence:** High that the norm is failing; medium on the central year, which is our judgement (no survey measures it directly yet).
+- **The other risk:** When fakes are easy, real evidence can be waved away as "probably fake." Doubting everything is as dangerous as believing everything.
+- **What would push it later:** Wide use of content provenance (signed capture in cameras and phones), platforms showing where a clip came from, and courts setting clear rules for digital evidence.
+- **What we can still do:** Move from "seeing is believing" to "source is believing." Teach provenance checks in schools. Agree family and workplace code words for urgent money requests. Support open standards for signed media so honest material can prove itself.
+- **Line to carry away:** *Before you believe a picture, or dismiss one, ask where it came from.*
+
+---
+
+# 2. "Take-home work shows what a student learned"
+
+- **Category:** Schooling
+- **The norm:** An essay or assignment done at home shows what the student knows.
+- **Place in the order:** Second. Under heavy strain in higher education, with the best data from the UK.
+- **Knocks over next:** Trust in grades and credentials, which feeds into the entry-level job ladder (7).
+- **Date range:** Earliest 2023 / Central 2027 / Late 2030. *Already breaking.* "Central" here means the point where most universities and exam bodies in connected countries no longer treat unsupervised take-home work as the main evidence of learning.
+- **Evidence:**
+  - The HEPI *Student Generative AI Survey 2026* (1,054 UK full-time undergraduates, December 2025) found 95% of students use AI in some way and 94% use it to help with assessed work. The share directly including AI-made text in assessed work rose from 3% (2024) to 8% (2025) to 12% (2026).
+  - Using AI is not the same as cheating: far more students use AI to *help* with assessed work (94%) than put AI-made text straight into it (12%). The strain is that a take-home essay can no longer show which kind of help was used.
+  - Wider pressure on schooling: UNESCO says the world needs 44 million teachers by 2030, and primary teacher attrition nearly doubled from 4.62% (2015) to 9.06% (2022).
+  - The OECD reported an "unprecedented drop" in PISA 2022: average scores fell by almost 15 points in maths and 10 in reading compared with 2018, before generative AI was widespread. The OECD says the decline was only partly due to the pandemic. Learning was already under strain.
+- **Confidence:** Medium-high for higher education (strong UK data, less elsewhere); medium for schools generally.
+- **What would push it later:** Not much. The tools are already in students' pockets. Policy can change *how* learning is shown, not whether the old method works.
+- **What we can still do:** Assess thinking in the open: spoken explanations, work done in class, drafts that show the path, projects that make something real. Teach students to say what tools they used and why. Pay and support teachers so fewer leave.
+- **Line to carry away:** *Show your thinking, not just your answer.*
+
+---
+
+# 3. "We share one trusted set of facts"
+
+- **Category:** Truth and media
+- **The norm:** Most people get their news from a few trusted sources and argue about what to do, not about what happened.
+- **Place in the order:** Third. Weakened over many years; generative AI and norm 1 may speed it up.
+- **Knocks over next:** Elections and courts (5), public-health co-operation (11), and any shared plan for climate (4) or debt (10).
+- **Date range:** Earliest 2015 / Central 2028 / Late 2035. *Already weak.* "Earliest" marks the mid-2010s, when many countries saw sharp splits in trust; it is not tied to any one event. "Central" means the point where, in most surveyed countries, no news source is trusted by most people on both sides of their main political divide.
+- **Evidence:**
+  - Trust in news is 40% across markets in the Reuters Institute *Digital News Report 2025*, stable for three years. 40% say they sometimes or often avoid the news, up from 29% in 2017. Across all markets, 44% of 18–24s say social or video platforms are their main news source. 7% use AI chatbots for news weekly (15% of under-25s).
+  - The *2026 Edelman Trust Barometer* (nearly 34,000 people, 28 countries) found seven in ten are unwilling or hesitant to trust people with different values, backgrounds or information sources, and nearly seven in ten fear leaders deliberately mislead the public.
+  - **Another view:** trust in news has been *stable*, not falling, for three years in the Reuters data. That suggests a low floor rather than a free fall.
+- **Confidence:** Medium. The direction is clear; the "breaking point" is a judgement.
+- **What would push it later:** Local news that people can check against their own street; public-service media trusted across divides; AI tools that cite sources clearly.
+- **What we can still do:** Rebuild trust from the ground up: open records, published methods, corrections made visible. Practise talking with people who disagree, on small shared problems first.
+- **Line to carry away:** *Trust is built by checking, not by shouting.*
+
+---
+
+# 4. "The climate stays within the range we built for"
+
+- **Category:** Energy and climate adaptation
+- **The norm:** Our homes, farms, drains and insurance were designed for the weather we had. 1.5 °C of warming is a line we will not cross.
+- **Place in the order:** Fourth. A single year (2024) has already passed 1.5 °C; the long-term average is close.
+- **Knocks over next:** Insurability (9), food and water security (20), migration patterns (19), public budgets (10).
+- **Date range (long-term average passing 1.5 °C):** Earliest 2027 / Central 2030 / Late 2035. *Already crossed for a single year*, not yet for the long-term average.
+- **Evidence:**
+  - WMO's *State of the Global Climate 2024*: 2024 was about 1.55 °C (± 0.13 °C) above the 1850–1900 average, likely the first calendar year above 1.5 °C. Long-term warming was estimated at 1.34–1.41 °C. WMO stresses that one year above 1.5 °C does not mean the Paris goals are out of reach.
+  - WMO's *Global Annual to Decadal Climate Update (2025–2029)* gives a 70% chance that the five-year average for 2025–2029 exceeds 1.5 °C, an 86% chance that at least one of those years does, and an 80% chance that at least one year beats 2024. WMO also notes that long-term warming averaged over decades remains below 1.5 °C for now.
+  - Two independent estimates point to around 2029–2030 for the long-term crossing, using different methods. The *Indicators of Global Climate Change 2025* update (Forster and colleagues, *Earth System Science Data*, 2026) puts human-caused warming at 1.37 °C in 2025, rising by about 0.27 °C per decade. Copernicus (October 2026) estimates long-term warming at about 1.44 °C and, by simple straight-line extrapolation, reaches 1.5 °C in 2029; it stresses that this is not a prediction.
+  - The *Global Tipping Points Report 2025* (University of Exeter and partners, reported by Stockholm Resilience Centre) says warm-water coral reefs are now passing their tipping point, with widespread dieback; small refuges may survive.
+  - IPCC AR6 Synthesis Report (2023): "Some tropical, coastal, polar and mountain ecosystems have reached hard adaptation limits," and "the choices and actions implemented in this decade will have impacts now and for thousands of years" (both high confidence).
+- **Confidence:** Medium-high.
+- **What would push it later:** Faster emission cuts, especially methane; but some warming is already locked in, so adaptation is needed either way.
+- **What we can still do:** Treat 1.5 °C as a warning light, not a cliff. Every tenth of a degree avoided reduces harm. Build for the climate we will have: cooling centres, flood-ready drains, heat plans for workers and schools. Protect coral refuges and wetlands that can still recover.
+- **Line to carry away:** *Every bit of warming we avoid still counts.*
+
+---
+
+# 5. "Elections and courts keep power in check on their own"
+
+- **Category:** Democratic institutions
+- **The norm:** Once a country has free elections and independent courts, those keep working without special effort.
+- **Place in the order:** Fifth. Depends on shared facts (3) and trusted evidence (1).
+- **Knocks over next:** Fair handling of every later stress: debt choices (10), migration (19), personhood questions (18).
+- **Date range:** Earliest 2015 / Central 2030 / Late 2045. *Strained in many places.* "Central" means the point where, among countries that were democracies in 2015, decline rather than stability has become the usual experience. This is a judgement, and the measures below disagree, so we hold it loosely.
+- **Evidence:**
+  - The V-Dem Institute's *Democracy Report 2026* finds 74% of the world's people, about six billion, live in autocracies; 7% (about 0.6 billion) live in liberal democracies; and for the average person, democracy is back to 1978 levels.
+  - The same report lists 44 countries, nearly a quarter of the world's nations, as autocratising in 2025. Six of the ten new cases are in Europe and North America, some of them long-established democracies.
+  - The OECD Trust Survey (2024 results) found 39% of people had high or moderately high trust in their national government and 44% low or no trust.
+  - **Another view:** V-Dem also counts 18 countries (about 10%) democratising, and ten of them are "U-turns" where decline was halted and reversed. Change runs both ways. Some political scientists (for example Little and Meng, 2024) argue that indices built on expert judgement overstate the decline, and that objective measures such as how often incumbents lose elections show little sign of global democratic decline over the last decade.
+- **Confidence:** Low-medium on timing and size; medium that the old assumption ("it runs itself") no longer holds.
+- **What would push it later:** Strong local civic groups, independent election bodies, public-interest journalism, and citizens' assemblies that give people a real say between elections.
+- **What we can still do:** Treat democracy as daily practice, not a machine that runs itself. Join a local board. Serve as a poll worker. Support rules that apply the same way whoever is in power.
+- **Line to carry away:** *Democracy is not a building. It is a habit we keep.*
+
+---
+
+# 6. "Most people own a home by their thirties"
+
+- **Category:** Housing
+- **The norm:** Work steadily and you will own a home by your thirties, as your parents did.
+- **Place in the order:** Sixth. Already failing for younger cohorts in many rich countries.
+- **Knocks over next:** Family formation (16), retirement security (15, since homes are many people's main pension), and trust that effort is rewarded (5).
+- **Date range:** Earliest 2010 / Central 2030 / Late 2040. *Already breaking in many rich countries.* "Central" means the point where, across most OECD countries, fewer than half of people in their thirties own their home. In some countries long-term renting has always been common, so this norm was never universal: in Germany, for example, 52.8% of people lived in rented homes in 2025, the highest share in the EU (Destatis, using EU data).
+- **Evidence:**
+  - OECD *Employment Outlook 2025* (chapter 2): between roughly the mid-1990s and the latest pre-COVID year, the share of people in their thirties who own their main home fell in 17 of 24 OECD countries, with falls of more than 15 percentage points in Ireland, Greece, the United Kingdom, Spain and Australia. It did *not* fall in the other seven, so this is not universal.
+  - News reports of OECD data (Euronews, September 2026) add that in Slovakia, Czechia and Poland ownership among people in their thirties rose sharply over the same period. We could not open the OECD tables behind these country figures.
+  - IMF *Finance & Development* (2024): over the past decade real home costs across OECD countries rose 37%, and prices rose 16% relative to incomes on average.
+  - Statistics Canada (*The Daily*, 6 May 2026): adjusted ownership for ages 25–39 was 55.9% for baby boomers (1991), 56.2% for Gen-X (2006) and 49.9% for millennials (2021). 16.3% of millennials aged 25–39 lived with a parent, nearly double the boomer rate.
+- **Confidence:** Medium-high for the countries cited; low for a global claim.
+- **What would push it later:** Large-scale building of homes, faster permits, social and non-profit housing, lower borrowing costs (though cheaper credit can also push prices up).
+- **What we can still do:** Separate "a secure home" from "owning a home." Long secure leases, co-operative housing, community land trusts, and social housing can give stability without a mortgage. Build more, near jobs and transit.
+- **Line to carry away:** *A secure home is a base for a life, whether you own it or rent it.*
+
+---
+
+# 7. "Entry-level jobs are the ladder into a career"
+
+- **Category:** Work and income
+- **The norm:** Young people start in junior roles, learn by doing, and climb.
+- **Place in the order:** Seventh. Early signs in AI-exposed fields; the wider picture is contested.
+- **Knocks over next:** Value of degrees (feeding back into 2), home buying (6), household formation (16), and trust in the system among young adults (5).
+- **Date range:** Earliest 2024 / Central 2030 / Late 2038. *Early signs, contested.* "Central" means the point where early-career hiring in many office and professional fields is clearly and lastingly below past levels.
+- **Evidence:**
+  - Stanford Digital Economy Lab ("Canaries in the Coal Mine?", August 2026 revision): by June 2026, employment of 22–25-year-olds in highly AI-exposed occupations was about 19% below where it would be had it tracked less-exposed jobs, up from 15% in the previous year's data. Experienced workers show no such gap. The change mostly comes from less *hiring* of young people, not more firing. The authors call these results descriptive, not causal: the gaps shrink once education is taken into account, some trends started before generative AI, and the gaps are larger in their payroll data than in national surveys.
+  - ILO (2025 update): one in four workers worldwide is in a job with some exposure to generative AI; the ILO expects most jobs to be transformed rather than made redundant.
+  - **Another view:** Brookings and the Budget Lab at Yale (October 2025) found the labour market "characterized broadly by stability, rather than disruption" in the 33 months after ChatGPT's release, and that the shifts they measured began before it. They note early-career effects could be real, but that a weaker labour market could also explain them.
+- **Confidence:** Low-medium. Direction for young workers in some fields is visible; size and spread are uncertain.
+- **What would push it later:** Firms choosing to keep training pipelines; AI used to augment rather than replace junior work; strong overall labour demand.
+- **What we can still do:** Fund apprenticeships and paid trainee roles that pair juniors with AI tools *and* with mentors. Count training as an investment in tax and accounting rules. Track early-career hiring openly so we see change early.
+- **Line to carry away:** *Every expert was once a beginner. Keep room for beginners.*
+
+---
+
+# 8. "Friendship and community happen by themselves"
+
+- **Category:** Family and community
+- **The norm:** Neighbours, clubs, workplaces and congregations will keep giving people company without anyone planning it.
+- **Place in the order:** Eighth, though it has been eroding quietly for years.
+- **Knocks over next:** Family care (16), mental and physical health (11), shared trust (3, 5).
+- **Date range:** Earliest 2010 / Central 2032 / Late 2045. *Already breaking*; timing of a "tipping" year is a weak judgement. "Central" means the point where most communities need planned, funded effort just to keep loneliness from rising.
+- **Evidence:**
+  - WHO Commission on Social Connection (June 2025): about 1 in 6 people worldwide are affected by loneliness, linked to more than 871,000 deaths a year (about 100 an hour). Rates are about 24% in low-income countries versus 11% in high-income countries; 17–21% of people aged 13–29 report loneliness.
+  - Common Sense Media (July 2025): 72% of US teens aged 13–17 had used AI companions at least once, and over half use them at least a few times a month; about one in three found those conversations as satisfying as, or more than, talking with real-life friends. But the same survey reports that 80% put real friendships first.
+- **Confidence:** Low-medium on timing; high that loneliness is a large health issue.
+- **What would push it later:** Shared spaces that are free to use (libraries, parks, community halls), and design choices in apps that send people *toward* each other.
+- **What we can still do:** Plan for connection the way we plan for roads. Fund the places and people (volunteers, coaches, hosts) that bring others together. As WHO suggests: reach out to a friend, greet a neighbour, put the phone away in conversation, join or start a group.
+- **Line to carry away:** *Say hello first. A friend, a neighbour or a classmate may be waiting for it.*
+
+---
+
+# 9. "Any home can be insured at a price people can pay"
+
+- **Category:** Money and risk
+- **The norm:** If you own a home, you can insure it; if disaster strikes, insurance pays.
+- **Place in the order:** Ninth. Already failing in some exposed areas; follows from the climate shift (4).
+- **Knocks over next:** Mortgages (since lenders need insurance), home values (6), public budgets that become insurer of last resort (10), and migration away from exposed places (19).
+- **Date range:** Earliest 2023 / Central 2032 / Late 2045. *Breaking in exposed regions*; not breaking everywhere. "Central" means the point where, in many high-risk areas of richer countries, a large share of homeowners cannot get cover at a price they can pay.
+- **Evidence:**
+  - Swiss Re Institute: insured natural-catastrophe losses were USD 107 billion in 2025, against economic losses of USD 220 billion. In Swiss Re's modelled peak-loss scenario, 2026 insured losses could reach about USD 320 billion. In emerging economies, 80–90% of catastrophe losses are typically uninsured.
+  - Swiss Re Institute's protection-gap estimate: the global natural-catastrophe protection gap was USD 424 billion in 2025, up from USD 395 billion a year earlier. Only 27.3% of protection needs are insured.
+  - **Another view:** Swiss Re also concludes that insurance cover "has broadly kept pace with fast-growing exposures"; the insured share is up slightly from 25.3% in 2015. The gap grows largely because the value of what is exposed grows. So the norm is failing *locally* (in high-risk zones) more than globally.
+- **Confidence:** Medium.
+- **What would push it later:** Building codes, flood defences, fire-wise land management, and public-private reinsurance pools.
+- **What we can still do:** Make adaptation pay: lower premiums for homes made safer. Stop building in the highest-risk spots. Create shared pools so risk is spread fairly, and help low-income owners make homes safer first.
+- **Line to carry away:** *Safer homes are cheaper to protect. Help every home get safer.*
+
+---
+
+# 10. "Governments can always borrow more at low cost"
+
+- **Category:** Money and debt
+- **The norm:** In a crisis, governments can borrow whatever it takes, and interest stays cheap.
+- **Place in the order:** Tenth. Debt is high and rising; refinancing pressure is near.
+- **Knocks over next:** Health (11), pensions (15), care (16), climate adaptation (4, 9) — everything that relies on public spending.
+- **Date range (when many large economies face forced trade-offs because of borrowing costs):** Earliest 2027 / Central 2032 / Late 2042. *Strain building.*
+- **Evidence:**
+  - IMF *Fiscal Monitor* (April 2026): global government debt was nearly 94% of GDP in 2025 and is projected to reach 100% by 2029, a level last seen after the Second World War. A severe "debt-at-risk" outcome three years ahead is near 117% of GDP.
+  - Institute of International Finance (*Global Debt Monitor*, 8 December 2026): total global debt (public and private) rose by more than USD 16 trillion in the first three quarters of 2026 to a record USD 372 trillion. A Reuters report of the same data (8 December 2026) adds that global debt is nearly 311% of GDP, government debt 95.1% of GDP, and that long-term government repayments top USD 10 trillion in 2027, as "governments and AI-related companies compete for capital" (see 14). These three figures come from the wire report; the IIF's full report is for members only.
+  - **Another view:** Many economists argue high debt can be sustainable while growth exceeds interest rates and debt is in a country's own currency. Some countries have carried very high debt for decades without crisis. The danger depends on interest rates, growth and trust, not on one threshold.
+- **Confidence:** Low-medium on timing. High that the cushion is thinner than before.
+- **What would push it later:** Stronger growth (including from productivity gains), lower interest rates, gradual and fair fiscal adjustment.
+- **What we can still do:** Spend borrowed money on things that raise future capacity (skills, adaptation, clean energy, health). Debate openly how the burden is shared; one option many economists favour is a broad tax base with fewer special exemptions. Plan adjustments early and openly, so they are gentle rather than sudden.
+- **Line to carry away:** *Borrowing buys time. Spend the time well.*
+
+---
+
+# 11. "A nurse or doctor will be there when you need one"
+
+- **Category:** Health systems
+- **The norm:** If you get sick, trained help will be available in time.
+- **Place in the order:** Eleventh. Already failing in many low-income countries; strained in many rich ones.
+- **Knocks over next:** Family care (16), work (people leave jobs to care), public budgets (10).
+- **Date range:** Earliest 2020 / Central 2033 / Late 2045. *Breaking in many places.* "Central" means the point where timely care is routinely out of reach for many people in middle- and high-income countries, not only in low-income ones.
+- **Evidence:**
+  - WHO projects a shortfall of 11 million health workers by 2030, mostly in low- and lower-middle-income countries.
+  - WHO *State of the World's Nursing 2025*: the global nursing workforce grew to 29.8 million (2023); the shortage fell from 6.2 million (2020) to 5.8 million (2023) and is projected to reach 4.1 million by 2030. About 78% of nurses are in countries holding 49% of the world's people.
+  - OECD (*Health at a Glance 2025*): public health spending across OECD countries is set to rise on average by 1.5% of GDP by 2045, driven by technology, expectations and ageing.
+  - **Another view:** the nursing gap is *shrinking* globally. The problem is uneven distribution more than total collapse.
+  - OECD (*Health at a Glance 2025*, waiting times): in rich countries the picture is uneven. In 2024 the share of cataract patients waiting more than three months ranged from under 20% in Poland and Hungary to over 70% in Finland and Norway (the OECD notes Norway's figure is overstated by how it is measured). Median waits for a hip replacement ranged from 67 days in Sweden and Spain to 667 days in Slovenia. Most countries are back near pre-pandemic waits; for hip surgery, more countries are above them. Poland cut waits sharply after funding these operations.
+  - *Gap still open:* we did not obtain OECD projections of health-worker shortages in rich countries.
+- **Confidence:** Medium for low-income countries; low-medium for rich countries (waits are long in some, short in others).
+- **What would push it later:** Training more health workers in the places that need them; fair international recruitment; good use of AI and remote care to extend skilled staff.
+- **What we can still do:** Invest in prevention and primary care; train community health workers; let nurses and pharmacists do more of what they are trained for; avoid draining poorer countries of their staff.
+- **Line to carry away:** *Care is real work, paid or unpaid. Value the people who do it.*
+
+---
+
+# 12. "Energy means fuel we dig up and burn"
+
+- **Category:** Energy and climate adaptation
+- **The norm:** Power comes from coal, oil and gas, delivered by big central systems.
+- **Place in the order:** Twelfth. This is a norm whose collapse many will welcome, but the change still causes strain for workers, regions and grids.
+- **Knocks over next:** Jobs and tax bases in fossil-fuel regions; the shape of electricity grids; how much AI growth the grid can carry.
+- **Date range:** Earliest 2023 / Central 2032 / Late 2045. *Breaking now in new electricity supply.* "Earliest" marks the point already reached, where most *new* power capacity is renewable. "Central" means the point where most electricity *generated* worldwide is non-fossil. Low-carbon sources were 43% in 2025 and grew faster than demand that year; if that continued, the halfway mark could come around 2030. We set the central year a little later, at 2032, to allow for slow grids and fast-rising demand, and moved the late year from 2050 to 2045 because the 2025 data are stronger than we first assumed. That year is our judgement; no source below projects it directly. Transport and heating will take longer.
+- **Evidence:**
+  - Ember *Global Electricity Review 2026*: in 2025, for the first time in a century, renewables (33.8%) generated more of the world's electricity than coal (33.0%). With nuclear, low-carbon sources gave 43%. Low-carbon generation grew by 887 TWh, more than the 849 TWh rise in demand, so fossil generation fell slightly (−0.2%). Solar alone grew 30% in a year.
+  - IEA *Renewables 2025*: global renewable capacity is expected to grow by about 4,600 GW by 2030 and to double; solar PV is almost 80% of the increase. That would reach 2.6 times 2022 levels, short of the COP28 pledge to triple.
+  - The *Global Tipping Points Report 2025* says positive tipping points have been crossed for solar PV and wind globally, and for electric vehicles, batteries and heat pumps in leading markets.
+  - IEA (April 2026): data-centre electricity demand rose 17% in 2025 and is set to double by 2030, with AI-focused centres tripling. Turbines, transformers and grid connections are bottlenecks.
+  - **Another view:** headwinds are real. IEA cut its US renewables forecast by almost half because of policy changes, and its five-year offshore wind forecast by more than a quarter, citing policy shifts, higher costs, supply-chain problems and cancelled or delayed projects in several regions.
+- **Confidence:** Medium that the shift in new supply is under way; low-medium on the central year.
+- **What would push it later:** Slow grid building, supply-chain shocks, policy reversals, or new demand (like data centres) met with fossil plants.
+- **What we can still do:** Build grids and storage as fast as panels. Support workers and towns that depend on fossil fuels with real plans, not slogans. Make sure large new users, like data centres, pay their fair share of the grid they need; one option is asking them to bring their own clean supply.
+- **Line to carry away:** *Clean power spreads faster when everyone shares the gains.*
+
+---
+
+# 13. "Money is national cash and bank deposits"
+
+- **Category:** Money and debt
+- **The norm:** Your money is notes and coins, or a deposit in a regulated bank, in your country's currency.
+- **Place in the order:** Thirteenth. Early and uncertain.
+- **Knocks over next:** Who can collect taxes and steer the economy (10); who controls the gates to money and investment (14); privacy; access to payments for people without smartphones or bank accounts.
+- **Date range:** Earliest 2024 / Central 2035 / Late 2045. *Early.* "Central" means the point where, in many countries, a large share of everyday payments use something other than cash or ordinary bank deposits (for example private tokens or new public digital money).
+- **Evidence:**
+  - ECB *SPACE 2024* study: cash was used in 52% of point-of-sale payments in the euro area (by number) in 2024, down from 59% in 2022; by value it was 39%, down from 42%. Yet 62% of people say having the cash option is important, up from 60%.
+  - Bank for International Settlements (*Annual Economic Report 2025*): stablecoins "perform poorly" on the three tests for serving as the mainstay of the monetary system (singleness, elasticity, integrity), and at best play a supporting role. The BIS proposes a tokenised "unified ledger" that settles in central-bank money instead.
+  - Evidence on how fast private digital money will spread is thin. We widened the range.
+- **Confidence:** Low.
+- **What would push it later:** Public digital payment options that are cheap, private and inclusive; clear rules for private tokens; keeping cash usable.
+- **What we can still do:** Keep a cash option for those who need it. Insist that any new form of money protects privacy and works for everyone, including people offline. Learn the basics of how money is created, so changes are debated openly.
+- **Line to carry away:** *Money is a promise we keep to each other.*
+
+---
+
+# 14. "Capital is the gatekeeper"
+
+- **Category:** Money and work
+- **The norm:** To start or grow almost anything, a firm, a product, a public service, you first need someone with money to say yes: a bank, an investor, a board holding the budget. Whoever holds the purse decides what gets built.
+- **Place in the order:** Fourteenth. It follows energy (12) and money (13) because the new gates form around those. It is early, and it is moving in two directions at once.
+- **Knocks over next:** Pensions (15), which depend on returns to capital; public budgets (10), since many tax systems lean heavily on taxes on work; and the career ladder (7), if small AI-assisted teams replace junior hiring.
+- **Date range:** Earliest 2024 / Central 2035 / Late 2050. *Forking.* "Central" means the point where, in most knowledge and service work in connected countries, outside capital is no longer the main thing standing between a good idea and a working product or service, while access to large-scale computing, energy, land and distribution still needs very large pools of money. Both halves are our judgement.
+- **The argument in brief:** For many tasks, AI is collapsing the labour cost of producing ideas and services: drafting, coding, design, analysis, support. It does not do whole jobs on its own, but where that labour was the main expense, the person with the money matters less, because there is less to pay for. But AI does not make *everything* cheap. It needs chips, data centres, electricity, land, cooling, shipping, insurance against things going wrong, and people's trust and attention. Those are scarce, and money is crowding toward them. So the gate does not simply fade. It forks: it weakens across much of the economy and grows stronger at a few chokepoints.
+- **Evidence:**
+  - *The cost of thinking work is falling fast.* Stanford's *AI Index 2025*: the price of using a model as capable as GPT-3.5 fell from USD 20 to USD 0.07 per million tokens between November 2022 and October 2024, more than 280-fold. Epoch AI finds prices for the same level of performance falling 9- to 900-fold a year depending on the task, though it is "less clear" the fastest falls will last. Cheaper model use is not the same as cheaper whole services, but it is the biggest input that is falling.
+  - *More people are starting alone.* Carta (a US startup-records platform; its own clients only) reports that the share of new startups with a single founder rose from 23.7% in 2019 to 36.3% in the first half of 2025, and links this partly to AI. But solo-led firms, 30% of 2024 startups, received only 14.7% of the cash raised in priced equity rounds that year. More people are trying to build alone; most of the money still goes to teams.
+  - *Money is concentrating at the chokepoints.* The IEA reports that capital spending by the biggest cloud companies ("hyperscalers") passed USD 400 billion in 2025 and is expected to rise by another 75% in 2026; the capital spending of just five technology companies is now larger than global investment in oil and gas production, and data-centre investment has "grown too large to be funded from company balance sheets alone." The OECD reports that AI firms took 61% of global venture capital in 2025 (USD 258.7 billion of 427.1 billion), up from 30% in 2022. Reuters, reporting IIF data, describes governments and AI firms competing for the same capital (see 10).
+  - *Help goes furthest for beginners, at least in one study.* Brynjolfsson, Li and Raymond (NBER, 2023; later published in the *Quarterly Journal of Economics*) found an AI assistant raised customer-support productivity by 14% on average and 34% for novice and lower-skilled workers, with minimal effect for the most experienced.
+- **Economists disagree, and the disagreement is the point:**
+  - *Modest change, more to capital.* Daron Acemoglu (MIT, 2024) estimates AI will raise total factor productivity by no more than about 0.66% over ten years, perhaps under 0.53%, and predicts it will "widen the gap between capital and labor income." Read this way, the gate opens only a little, and owners gain.
+  - *Big change, uncertain split.* Economists at the investment bank Goldman Sachs estimated in 2023, early in the boom, that generative AI could raise global GDP by about 7% over ten years. IMF staff (2024) expect that higher returns to capital "will increase wealth inequality."
+  - *It depends on a race.* Korinek and Suh (NBER, 2024) model scenarios in which wages may keep rising if automation is gradual, or collapse if it becomes nearly complete; they add that bottlenecks from "irreproducible scarce factors" could deepen the fall in wages. This is the closest published reasoning to our fork.
+  - *Wider access to expertise.* David Autor (MIT, 2024) argues that AI, "if used well," could extend expert-level work to many more people and help rebuild middle-skill jobs, and stresses this is "not a forecast but an argument about what is possible."
+  - Our reading: these views fit together more than they first appear. Cheap thinking lowers the gate for building things; scarce atoms, energy and trust raise it for owning the infrastructure. Which effect dominates in a given place depends on choices, not only on the technology.
+- **What boards do instead:** If a company or charity no longer needs a large cheque to start, its board's power of the purse shrinks. What remains, and may grow, is the board's role in continuity and judgement: choosing direction, keeping promises over time, carrying responsibility when things go wrong, and protecting trust. *This is our judgement; we found no data that measures it yet.*
+- **Another view:** Cheap cloud computing already made starting a software business far cheaper from the mid-2000s, yet much of the value ended up with a small number of large platforms. Cheaper building can mean more competitors and thinner margins, while the gate simply moves to distribution, attention and data. That could happen again, and it would mean no fork at all, just a gate in a new place. (This is our reading of recent history, not a measured finding.)
+- **Confidence:** Medium that the cost of idea and service work is falling fast; low-medium on how power over capital shifts and when.
+- **What would push it later:** Computing prices that stop falling (the IEA expects shortages of some chips and memory to last into 2027 or beyond); rules that only large firms can afford to meet; a few platforms controlling how products reach customers.
+- **What we can still do:** Keep the new chokepoints open on fair terms. Options include public research computing, open standards so customers can switch providers, and rules scaled to risk so small teams can comply. Let boards write down what they are for besides money: continuity, safety, the people they serve. For individuals: learn to build small with the new tools, and look at co-operatives and community funds as ways to own a share of the chokepoints, not only to rent them. And remember that cheaper idea work is someone's lost income: pair the gains with retraining and support for the people whose paid work the tools now do (see 7).
+- **Line to carry away:** *Money still guards doors: fewer of them, and bigger ones.*
+
+---
+
+# 15. "You retire in your mid-sixties on a secure pension"
+
+- **Category:** Work and income
+- **The norm:** Work about forty years, stop in your mid-sixties, and live on a pension.
+- **Place in the order:** Fifteenth. The *age* is rising only slowly; the bigger strain is on how secure pensions will be.
+- **Knocks over next:** Family care (16), since older people often care for grandchildren and partners; public budgets (10).
+- **Date range:** Earliest 2025 / Central 2035 / Late 2050. *Strain building.* "Central" means the point where, in many OECD countries, most new retirees can no longer count on public and workplace pensions alone to keep a decent standard of living at the age they planned.
+- **Evidence:**
+  - OECD *Pensions at a Glance 2025*: across the OECD there were 33 people aged 65+ for every 100 aged 20–64 in 2025, rising to 52 by 2050. The normal retirement age for people who started their careers in 2024 will average 66.4 for men and 65.9 for women — still the mid-sixties, but with fewer workers per retiree. The working-age population is projected to shrink by 13% over the next 40 years, and by more than 30% in ten countries.
+  - UN *World Population Prospects 2024*: by the late 2070s, people aged 65+ are projected to outnumber children under 18 worldwide.
+- **Confidence:** Medium. Demographics are slow and fairly predictable; policy responses are not.
+- **What would push it later:** Higher employment among people who want to work, productivity gains, well-managed migration.
+- **What we can still do:** Make retirement flexible rather than a cliff: part-time later careers, phased exits, recognition of unpaid care in pension rights. Protect those in physically hard jobs who cannot work longer.
+- **Line to carry away:** *A longer life deserves a fairer plan, not just a later finish line.*
+
+---
+
+# 16. "Family members will care for the old at home"
+
+- **Category:** Family and care
+- **The norm:** When parents grow frail, their children (often daughters) will look after them.
+- **Place in the order:** Sixteenth. Fewer children, smaller families and more people living far apart make it harder each decade.
+- **Knocks over next:** Paid work for carers (mostly women), health systems (11), and migration rules (19), as many countries rely on migrant care workers.
+- **Date range:** Earliest 2025 / Central 2038 / Late 2055. *Strain building.* "Central" means the point where, in most ageing countries, paid or community care rather than family is the main support for frail older people.
+- **Evidence:**
+  - UN DESA: global fertility is 2.25 births per woman, down from 3.31 in 1990. UN *World Population Prospects 2024*: more than half of all countries and areas are below replacement (2.1); world population is projected to peak around 10.3 billion in the mid-2080s; 63 countries and areas holding 28% of the world's people had already passed their population peak by 2024.
+  - Pew Research Center (2025, using UN projections): fertility in 2025 is about 1.4 in Europe, 1.6 in Northern America, 1.8 in Latin America and the Caribbean, and 4.0 in Africa.
+  - OECD *International Migration Outlook 2026*: across 26 European OECD countries, the share of long-term-care workers born abroad rose from 14% (2014) to 21% (2024); in the US, immigrants were 30% of the direct-care workforce in 2024. The European Commission estimates the EU will need 1.6 million more care workers by 2050 just to keep current coverage; Japan is estimated to need about 570,000 more by 2040. The OECD treats migration as one answer among several, alongside training local workers, technology and better retention.
+- **Confidence:** Medium on direction; low on exact timing.
+- **What would push it later:** Better pay and conditions for care workers, home-adaptation technology, and neighbourhood care networks.
+- **What we can still do:** Treat care as shared infrastructure: paid leave for carers, respite care, co-housing across generations, and decent jobs for professional carers wherever they come from.
+- **Line to carry away:** *No one should have to choose between caring and earning.*
+
+---
+
+# 17. "Children grow up inside their parents' faith community"
+
+- **Category:** Faith institutions
+- **The norm:** Faith communities pass from one generation to the next and remain central meeting places.
+- **Place in the order:** Seventeenth. Long-running in some regions, absent in others. This is not one global story.
+- **Knocks over next:** Community and care (8, 16), since many congregations run food banks, shelters and visiting programmes.
+- **Date range:** Earliest 2000 / Central 2040 / Late 2070. *Breaking in some regions; stable or growing in others.* "Central" means the point where, in many countries (not most of the world), fewer than half of adults remain in the faith community they were raised in.
+- **Evidence:**
+  - Pew Research Center (2025, 36 countries): 50% of adults in South Korea, 36% in the Netherlands and 28% in the US no longer belong to their childhood religion; in India, Israel, Nigeria and Thailand 95% or more still do.
+  - Pew (2025, global 2010–2020): the world's population grew, and so did most religious groups in number. The share with no religious affiliation rose slightly, from 23.3% to 24.2%. In some places change came mainly from people leaving the faith they grew up in; in others, faith passed on strongly through families.
+  - **Another view:** in some places more people join a faith than leave it. Pew finds, for example, about three people joining Christianity in Singapore for each one who leaves, and in Hungary nearly two people raised without religion now have one for each who left. "Faith is fading" is true only for some places and groups.
+- **Confidence:** Low-medium. Strong data on switching; weak data on how this affects community services.
+- **What would push it later:** Faith communities that adapt, open their spaces to neighbours, and serve whoever comes.
+- **What we can still do:** Whatever one believes, protect the *civic* roles congregations play: food, shelter, visiting the sick, meeting rooms. Build partnerships across faiths and with secular groups so those services survive change.
+- **Line to carry away:** *Whatever we believe, we can keep our doors open to neighbours.*
+
+---
+
+# 18. "Only humans can be 'someone'"
+
+- **Category:** Who counts as a person (including AI and synthetic minds)
+- **The norm:** Only humans (and, in some views, some animals) have feelings and interests that count. Machines are tools.
+- **Place in the order:** Eighteenth. Public belief is moving faster than science or law.
+- **Knocks over next:** Family and friendship norms (8), law on rights and responsibilities, and work (7) if AI agents act on people's behalf.
+- **Date range (when this becomes a mainstream legal and political question in many countries):** Earliest 2026 / Central 2040 / Late 2060. *Early and contested.*
+- **Evidence:**
+  - A study of 300 US adults (Colombatto and Fleming; University of Waterloo, 2024) found two-thirds attributed some degree of consciousness to ChatGPT-like tools; heavier users were more likely to do so.
+  - Philosophers and scientists (Long, Sebo and others, *Taking AI Welfare Seriously*, 2024) argue there is a "realistic possibility" some AI systems will be conscious or robustly agentic soon, while stressing they are *not* claiming this is certain.
+  - Legislators in some places have moved the other way: a bill heard in committee in one US state legislature in November 2025 would bar AI systems from legal personhood, marriage, owning property or holding decision roles in companies, and place liability for AI harms on users or developers (Route Fifty, 17 Nov 2025). Its sponsor described it as defining what "will forever and always be non-sentient." When we checked the legislature's website in December 2026, the bill had not been reported out of committee.
+  - **Several sides:** (a) AI systems are sophisticated tools and attributing feelings to them is a mistake that can be exploited; (b) we cannot yet rule out morally relevant experience and should be cautious; (c) many faith traditions hold specific views about what a soul or person is that differ from both.
+- **Confidence:** Low. This is the least certain entry.
+- **What would push it later:** Scientific consensus that current systems lack experience; clear law that people stay responsible for what AI does.
+- **What we can still do:** Keep humans legally accountable for AI actions while studying the open questions honestly. Protect children from designs that encourage emotional dependence. Have the conversation calmly now rather than in a panic later.
+- **Line to carry away:** *When unsure who can feel, be careful and be kind.*
+
+---
+
+# 19. "Most people live out their lives in the country where they were born"
+
+- **Category:** Borders and migration
+- **The norm:** Most people stay in one country, and borders hold populations roughly where they are.
+- **Place in the order:** Nineteenth. Displacement is already high; climate adds pressure later.
+- **Knocks over next:** Politics of belonging (5), labour markets (7, 15), and care systems that already rely on migrants (16).
+- **Date range (when climate-linked movement becomes a main driver of migration in several regions):** Earliest 2030 / Central 2045 / Late 2060. *Pressure rising.*
+- **Evidence:**
+  - UNHCR: 118.2 million people were forcibly displaced worldwide at end-June 2026 (preliminary), including 41.7 million refugees.
+  - IDMC *Global Report on Internal Displacement 2026*: 82.2 million people lived in internal displacement at the end of 2025, about 68.6 million because of conflict and 13.6 million because of disasters. Of 62.2 million new internal displacements in 2025, 32.3 million were from conflict and 29.9 million from disasters (storms alone caused 17.9 million). So disasters already cause nearly half of new *movements*, but IDMC notes some of these are temporary or pre-emptive evacuations, and not all disasters are climate-linked (the count includes, for example, tsunami alerts). The date range above is about lasting moves.
+  - World Bank *Groundswell* (2021): up to 216 million people could move *within* their own countries due to climate change by 2050; hotspots could emerge as early as 2030. Immediate action could cut this by as much as 80%.
+  - **Another view:** most climate-linked movement is short-distance and internal; many people cannot afford to move at all ("trapped populations"). Large cross-border flows are possible but not the most likely pattern.
+  - **Another view, from receiving places:** people in towns and cities that receive newcomers often worry about the pace of change, housing, public services and wages. In a 2018 Pew Research Center survey of 27 countries, a median of 45% said fewer or no immigrants should be allowed in, and 14% said more should be. In a related 18-country Pew survey the same year, majorities in ten countries called immigrants a strength and majorities in five called them a burden. These surveys are now several years old; views may have shifted since. Those worries deserve real answers, not dismissal. Fair rules, honest planning and enough homes and services help both newcomers and the people already there.
+- **Confidence:** Low-medium.
+- **What would push it later:** Emission cuts, local adaptation that lets people stay, and peace-building (conflict is now the larger driver).
+- **What we can still do:** Help people stay where they want to stay, and move safely when they need to. Plan cities, homes and services for growth before it arrives. Have clear, lawful routes and rules that people on all sides can see are fair. Help newcomers and long-time residents get to know each other, with language classes and shared local projects.
+- **Line to carry away:** *Fair rules and a real welcome help newcomers and neighbours alike.*
+
+---
+
+# 20. "Clean water and enough food will always be there"
+
+- **Category:** Water and food (energy and climate adaptation)
+- **The norm:** In most places, turn on a tap and there is water; go to a shop and there is food.
+- **Place in the order:** Twentieth and last, because the picture is mixed: water is getting worse, while hunger has eased for three years.
+- **Knocks over next:** Migration (19), conflict, and public health (11).
+- **Date range (when shortages become routine in many currently secure regions):** Earliest 2030 / Central 2045 / Late 2070. *Mixed.*
+- **Evidence:**
+  - UNU-INWEH *Global Water Bankruptcy* (January 2026): about 70% of major aquifers show long-term decline; about 75% of people live in countries classed as water-insecure or critically water-insecure; about 4 billion face severe water scarcity at least one month a year; about 2 billion live on sinking ground.
+  - FAO and partners (*SOFI 2026*, July 2026): about 645 million people (7.8%) faced hunger in 2025, down from 8.6% in 2022 — a third year of improvement. 2.69 billion could not afford a healthy diet, down from 2.97 billion in 2021. Projections of 510–520 million hungry people in 2030 do not include weather extremes such as El Niño conditions in 2026–27, which could make things worse.
+  - UNU-INWEH's lead author notes that not every basin or country is "water-bankrupt" and that impacts are not uniform; the "water bankruptcy" framing is the report's own and is new.
+  - **Another view:** the food data show real progress. The water data show slow, hidden losses (groundwater) that may hit food later. Both can be true.
+- **Confidence:** Low-medium.
+- **What would push it later:** Water pricing and rights that match what nature can supply; efficient irrigation; protecting wetlands; social protection for food.
+- **What we can still do:** Measure groundwater openly. Reuse water. Support farmers to switch crops and methods. Keep the social safety nets that have helped reduce hunger.
+- **Line to carry away:** *Water is shared. Use it knowing your neighbour depends on it too.*
+
+---
+
+# What we can still do together
+
+Look back at the list and something stands out. Almost every norm on it rested on a quiet promise: someone else will handle this. The newsroom will check. The insurer will pay. The pension will be there. The family will care. Our grandparents' weather will hold.
+
+Those promises were never laws of nature. They were arrangements people built. Arrangements can be rebuilt.
+
+Five habits cut across nearly every entry:
+
+1. **Check before you share.** Norms 1 and 3 are the first to fall, and they make everything after them harder. A society that can still agree on what happened can still decide what to do.
+2. **Build the replacement before the old thing breaks.** Secure leases before ownership slips further. Apprenticeships before the first rung vanishes. Shared care before families buckle. Fair access to computing, energy and land before the new gates close. It is cheaper and kinder to build early.
+3. **Make adaptation pay.** Safer homes, cooler streets, reused water and cleaner power reduce risk and cost at once.
+4. **Spread risk fairly.** Insurance pools, social safety nets and public health all work by sharing risk. They weaken when the people at lowest risk opt out.
+5. **Keep the conversation open.** The hardest entries, on personhood, migration, faith and debt, need people who disagree to keep talking. Citizens' assemblies, local councils and open forums are how that happens.
+
+None of this needs everyone to agree on everything. It needs enough people, in enough places, to notice which norm is wobbling *near them* and start building the next one.
+
+The crash we can still avoid is not the end of old habits. It is the panic, the blame and the waste that come when habits break and nobody planned for it. Notice early. Plan together. Begin small.
+
+---
+
+# If this book gave you something
+
+**Leave an honest review.** A few lines wherever you found this book helps other readers find it, and helps the next edition get better. Disagreement is welcome; it is how living books grow.
+
+**Invite the steward to speak.** rick Ballard, CoSteward the least, CoCivium, gives free talks, seminars and lunch-room sessions on these ideas, for schools, companies, boards and community groups, pro bono. Write to:
+
+![Contact email address, shown as a picture](cover/contact.png)
+
+**Find the other books.** All CoCivium books are free and living, at github.com/CoCivium: *The Order of Collapsing Norms*, *Cognocarta Consenti*, *'Think' Is a Bad Word for Synths*, *The Aliens Awake, and Ask…*, *The Wrong Question, and other CoVerses*, and for younger readers, *Things You Need To Know*.
+
+All CoCivium fronts: github.com/CoCivium.
+
+---
+
+# Appendix A. Summary table
 
 Dates are years. "Breaking now" means current evidence shows the norm already failing for many people in many places.
 
@@ -54,414 +476,11 @@ Dates are years. "Breaking now" means current evidence shows the norm already fa
 
 The order is a sequence of *likely* failures, not a chain of certain ones. Each entry names what it tends to knock over next. Many of these norms lean on each other. Shore up one and you slow the next.
 
----
-
-## The entries
-
-### 1. "A photo, video or voice is proof"
-
-- **Category:** Truth and media
-- **The norm:** If you can see it or hear it, it happened.
-- **Place in the order:** First. It is already failing, and it is the footing for norm 3 (shared facts) and for trust in courts, journalism and elections (norm 5).
-- **Knocks over next:** Shared facts (3); trust in evidence used by courts and elections (5); trust between strangers in business (fraud by cloned voice or face).
-- **Date range:** Earliest 2022 / Central 2027 / Late 2032. *Already breaking.* "Central" here means the point where most people in connected countries no longer treat an unverified clip as proof by default.
-- **Evidence:**
-  - In a peer-reviewed study, people sorting real from AI-made faces scored 48.2%, about chance; with training they reached 59.0%. AI-made faces were rated slightly *more* trustworthy than real ones (7.7% higher on average) (Nightingale and Farid, *PNAS*, 2022). That study used still faces made with 2022 tools; we have not found a comparable peer-reviewed test of today's video and voice tools.
-  - 58% of people across the markets in the Reuters Institute *Digital News Report 2025* say they are concerned about telling what is real from fake online.
-  - We found many vendor blogs with deepfake fraud statistics but no statistical-agency or peer-reviewed series on fraud volume. We have left those numbers out.
-- **Confidence:** High that the norm is failing; medium on the central year, which is our judgement (no survey measures it directly yet).
-- **The other risk:** When fakes are easy, real evidence can be waved away as "probably fake." Doubting everything is as dangerous as believing everything.
-- **What would push it later:** Wide use of content provenance (signed capture in cameras and phones), platforms showing where a clip came from, and courts setting clear rules for digital evidence.
-- **What we can still do:** Move from "seeing is believing" to "source is believing." Teach provenance checks in schools. Agree family and workplace code words for urgent money requests. Support open standards for signed media so honest material can prove itself.
-- **Line to carry away:** *Before you believe a picture, or dismiss one, ask where it came from.*
+**Method.** Dates are our judgement from the evidence cited, not outputs of a model. Each entry says what its "central" year means, because a norm does not break on one day. Where evidence is thin we say so and widen the range. Several entries are contested, and we show more than one side. Figures come from the original publisher wherever we could open it; where we could only find a news report of the figure, we say so. The order mostly follows the central years. In one place they run slightly out of sequence: entry 12's dates were moved earlier when strong 2025 energy data arrived, after the order was set, and we kept the numbering so that cross-references stay stable.
 
 ---
 
-### 2. "Take-home work shows what a student learned"
-
-- **Category:** Schooling
-- **The norm:** An essay or assignment done at home shows what the student knows.
-- **Place in the order:** Second. Under heavy strain in higher education, with the best data from the UK.
-- **Knocks over next:** Trust in grades and credentials, which feeds into the entry-level job ladder (7).
-- **Date range:** Earliest 2023 / Central 2027 / Late 2030. *Already breaking.* "Central" here means the point where most universities and exam bodies in connected countries no longer treat unsupervised take-home work as the main evidence of learning.
-- **Evidence:**
-  - The HEPI *Student Generative AI Survey 2026* (1,054 UK full-time undergraduates, December 2025) found 95% of students use AI in some way and 94% use it to help with assessed work. The share directly including AI-made text in assessed work rose from 3% (2024) to 8% (2025) to 12% (2026).
-  - Using AI is not the same as cheating: far more students use AI to *help* with assessed work (94%) than put AI-made text straight into it (12%). The strain is that a take-home essay can no longer show which kind of help was used.
-  - Wider pressure on schooling: UNESCO says the world needs 44 million teachers by 2030, and primary teacher attrition nearly doubled from 4.62% (2015) to 9.06% (2022).
-  - The OECD reported an "unprecedented drop" in PISA 2022: average scores fell by almost 15 points in maths and 10 in reading compared with 2018, before generative AI was widespread. The OECD says the decline was only partly due to the pandemic. Learning was already under strain.
-- **Confidence:** Medium-high for higher education (strong UK data, less elsewhere); medium for schools generally.
-- **What would push it later:** Not much. The tools are already in students' pockets. Policy can change *how* learning is shown, not whether the old method works.
-- **What we can still do:** Assess thinking in the open: spoken explanations, work done in class, drafts that show the path, projects that make something real. Teach students to say what tools they used and why. Pay and support teachers so fewer leave.
-- **Line to carry away:** *Show your thinking, not just your answer.*
-
----
-
-### 3. "We share one trusted set of facts"
-
-- **Category:** Truth and media
-- **The norm:** Most people get their news from a few trusted sources and argue about what to do, not about what happened.
-- **Place in the order:** Third. Weakened over many years; generative AI and norm 1 may speed it up.
-- **Knocks over next:** Elections and courts (5), public-health co-operation (11), and any shared plan for climate (4) or debt (10).
-- **Date range:** Earliest 2015 / Central 2028 / Late 2035. *Already weak.* "Earliest" marks the mid-2010s, when many countries saw sharp splits in trust; it is not tied to any one event. "Central" means the point where, in most surveyed countries, no news source is trusted by most people on both sides of their main political divide.
-- **Evidence:**
-  - Trust in news is 40% across markets in the Reuters Institute *Digital News Report 2025*, stable for three years. 40% say they sometimes or often avoid the news, up from 29% in 2017. Across all markets, 44% of 18–24s say social or video platforms are their main news source. 7% use AI chatbots for news weekly (15% of under-25s).
-  - The *2026 Edelman Trust Barometer* (nearly 34,000 people, 28 countries) found seven in ten are unwilling or hesitant to trust people with different values, backgrounds or information sources, and nearly seven in ten fear leaders deliberately mislead the public.
-  - **Another view:** trust in news has been *stable*, not falling, for three years in the Reuters data. That suggests a low floor rather than a free fall.
-- **Confidence:** Medium. The direction is clear; the "breaking point" is a judgement.
-- **What would push it later:** Local news that people can check against their own street; public-service media trusted across divides; AI tools that cite sources clearly.
-- **What we can still do:** Rebuild trust from the ground up: open records, published methods, corrections made visible. Practise talking with people who disagree, on small shared problems first.
-- **Line to carry away:** *Trust is built by checking, not by shouting.*
-
----
-
-### 4. "The climate stays within the range we built for"
-
-- **Category:** Energy and climate adaptation
-- **The norm:** Our homes, farms, drains and insurance were designed for the weather we had. 1.5 °C of warming is a line we will not cross.
-- **Place in the order:** Fourth. A single year (2024) has already passed 1.5 °C; the long-term average is close.
-- **Knocks over next:** Insurability (9), food and water security (20), migration patterns (19), public budgets (10).
-- **Date range (long-term average passing 1.5 °C):** Earliest 2027 / Central 2030 / Late 2035. *Already crossed for a single year*, not yet for the long-term average.
-- **Evidence:**
-  - WMO's *State of the Global Climate 2024*: 2024 was about 1.55 °C (± 0.13 °C) above the 1850–1900 average, likely the first calendar year above 1.5 °C. Long-term warming was estimated at 1.34–1.41 °C. WMO stresses that one year above 1.5 °C does not mean the Paris goals are out of reach.
-  - WMO's *Global Annual to Decadal Climate Update (2025–2029)* gives a 70% chance that the five-year average for 2025–2029 exceeds 1.5 °C, an 86% chance that at least one of those years does, and an 80% chance that at least one year beats 2024. WMO also notes that long-term warming averaged over decades remains below 1.5 °C for now.
-  - Two independent estimates point to around 2029–2030 for the long-term crossing, using different methods. The *Indicators of Global Climate Change 2025* update (Forster and colleagues, *Earth System Science Data*, 2026) puts human-caused warming at 1.37 °C in 2025, rising by about 0.27 °C per decade. Copernicus (October 2026) estimates long-term warming at about 1.44 °C and, by simple straight-line extrapolation, reaches 1.5 °C in 2029; it stresses that this is not a prediction.
-  - The *Global Tipping Points Report 2025* (University of Exeter and partners, reported by Stockholm Resilience Centre) says warm-water coral reefs are now passing their tipping point, with widespread dieback; small refuges may survive.
-  - IPCC AR6 Synthesis Report (2023): "Some tropical, coastal, polar and mountain ecosystems have reached hard adaptation limits," and "the choices and actions implemented in this decade will have impacts now and for thousands of years" (both high confidence).
-- **Confidence:** Medium-high.
-- **What would push it later:** Faster emission cuts, especially methane; but some warming is already locked in, so adaptation is needed either way.
-- **What we can still do:** Treat 1.5 °C as a warning light, not a cliff. Every tenth of a degree avoided reduces harm. Build for the climate we will have: cooling centres, flood-ready drains, heat plans for workers and schools. Protect coral refuges and wetlands that can still recover.
-- **Line to carry away:** *Every bit of warming we avoid still counts.*
-
----
-
-### 5. "Elections and courts keep power in check on their own"
-
-- **Category:** Democratic institutions
-- **The norm:** Once a country has free elections and independent courts, those keep working without special effort.
-- **Place in the order:** Fifth. Depends on shared facts (3) and trusted evidence (1).
-- **Knocks over next:** Fair handling of every later stress: debt choices (10), migration (19), personhood questions (18).
-- **Date range:** Earliest 2015 / Central 2030 / Late 2045. *Strained in many places.* "Central" means the point where, among countries that were democracies in 2015, decline rather than stability has become the usual experience. This is a judgement, and the measures below disagree, so we hold it loosely.
-- **Evidence:**
-  - The V-Dem Institute's *Democracy Report 2026* finds 74% of the world's people, about six billion, live in autocracies; 7% (about 0.6 billion) live in liberal democracies; and for the average person, democracy is back to 1978 levels.
-  - The same report lists 44 countries, nearly a quarter of the world's nations, as autocratising in 2025. Six of the ten new cases are in Europe and North America, some of them long-established democracies.
-  - The OECD Trust Survey (2024 results) found 39% of people had high or moderately high trust in their national government and 44% low or no trust.
-  - **Another view:** V-Dem also counts 18 countries (about 10%) democratising, and ten of them are "U-turns" where decline was halted and reversed. Change runs both ways. Some political scientists (for example Little and Meng, 2024) argue that indices built on expert judgement overstate the decline, and that objective measures such as how often incumbents lose elections show little sign of global democratic decline over the last decade.
-- **Confidence:** Low-medium on timing and size; medium that the old assumption ("it runs itself") no longer holds.
-- **What would push it later:** Strong local civic groups, independent election bodies, public-interest journalism, and citizens' assemblies that give people a real say between elections.
-- **What we can still do:** Treat democracy as daily practice, not a machine that runs itself. Join a local board. Serve as a poll worker. Support rules that apply the same way whoever is in power.
-- **Line to carry away:** *Democracy is not a building. It is a habit we keep.*
-
----
-
-### 6. "Most people own a home by their thirties"
-
-- **Category:** Housing
-- **The norm:** Work steadily and you will own a home by your thirties, as your parents did.
-- **Place in the order:** Sixth. Already failing for younger cohorts in many rich countries.
-- **Knocks over next:** Family formation (16), retirement security (15, since homes are many people's main pension), and trust that effort is rewarded (5).
-- **Date range:** Earliest 2010 / Central 2030 / Late 2040. *Already breaking in many rich countries.* "Central" means the point where, across most OECD countries, fewer than half of people in their thirties own their home. In some countries long-term renting has always been common, so this norm was never universal: in Germany, for example, 52.8% of people lived in rented homes in 2025, the highest share in the EU (Destatis, using EU data).
-- **Evidence:**
-  - OECD *Employment Outlook 2025* (chapter 2): between roughly the mid-1990s and the latest pre-COVID year, the share of people in their thirties who own their main home fell in 17 of 24 OECD countries, with falls of more than 15 percentage points in Ireland, Greece, the United Kingdom, Spain and Australia. It did *not* fall in the other seven, so this is not universal.
-  - News reports of OECD data (Euronews, September 2026) add that in Slovakia, Czechia and Poland ownership among people in their thirties rose sharply over the same period. We could not open the OECD tables behind these country figures.
-  - IMF *Finance & Development* (2024): over the past decade real home costs across OECD countries rose 37%, and prices rose 16% relative to incomes on average.
-  - Statistics Canada (*The Daily*, 6 May 2026): adjusted ownership for ages 25–39 was 55.9% for baby boomers (1991), 56.2% for Gen-X (2006) and 49.9% for millennials (2021). 16.3% of millennials aged 25–39 lived with a parent, nearly double the boomer rate.
-- **Confidence:** Medium-high for the countries cited; low for a global claim.
-- **What would push it later:** Large-scale building of homes, faster permits, social and non-profit housing, lower borrowing costs (though cheaper credit can also push prices up).
-- **What we can still do:** Separate "a secure home" from "owning a home." Long secure leases, co-operative housing, community land trusts, and social housing can give stability without a mortgage. Build more, near jobs and transit.
-- **Line to carry away:** *A secure home is a base for a life, whether you own it or rent it.*
-
----
-
-### 7. "Entry-level jobs are the ladder into a career"
-
-- **Category:** Work and income
-- **The norm:** Young people start in junior roles, learn by doing, and climb.
-- **Place in the order:** Seventh. Early signs in AI-exposed fields; the wider picture is contested.
-- **Knocks over next:** Value of degrees (feeding back into 2), home buying (6), household formation (16), and trust in the system among young adults (5).
-- **Date range:** Earliest 2024 / Central 2030 / Late 2038. *Early signs, contested.* "Central" means the point where early-career hiring in many office and professional fields is clearly and lastingly below past levels.
-- **Evidence:**
-  - Stanford Digital Economy Lab ("Canaries in the Coal Mine?", August 2026 revision): by June 2026, employment of 22–25-year-olds in highly AI-exposed occupations was about 19% below where it would be had it tracked less-exposed jobs, up from 15% in the previous year's data. Experienced workers show no such gap. The change mostly comes from less *hiring* of young people, not more firing. The authors call these results descriptive, not causal: the gaps shrink once education is taken into account, some trends started before generative AI, and the gaps are larger in their payroll data than in national surveys.
-  - ILO (2025 update): one in four workers worldwide is in a job with some exposure to generative AI; the ILO expects most jobs to be transformed rather than made redundant.
-  - **Another view:** Brookings and the Budget Lab at Yale (October 2025) found the labour market "characterized broadly by stability, rather than disruption" in the 33 months after ChatGPT's release, and that the shifts they measured began before it. They note early-career effects could be real, but that a weaker labour market could also explain them.
-- **Confidence:** Low-medium. Direction for young workers in some fields is visible; size and spread are uncertain.
-- **What would push it later:** Firms choosing to keep training pipelines; AI used to augment rather than replace junior work; strong overall labour demand.
-- **What we can still do:** Fund apprenticeships and paid trainee roles that pair juniors with AI tools *and* with mentors. Count training as an investment in tax and accounting rules. Track early-career hiring openly so we see change early.
-- **Line to carry away:** *Every expert was once a beginner. Keep room for beginners.*
-
----
-
-### 8. "Friendship and community happen by themselves"
-
-- **Category:** Family and community
-- **The norm:** Neighbours, clubs, workplaces and congregations will keep giving people company without anyone planning it.
-- **Place in the order:** Eighth, though it has been eroding quietly for years.
-- **Knocks over next:** Family care (16), mental and physical health (11), shared trust (3, 5).
-- **Date range:** Earliest 2010 / Central 2032 / Late 2045. *Already breaking*; timing of a "tipping" year is a weak judgement. "Central" means the point where most communities need planned, funded effort just to keep loneliness from rising.
-- **Evidence:**
-  - WHO Commission on Social Connection (June 2025): about 1 in 6 people worldwide are affected by loneliness, linked to more than 871,000 deaths a year (about 100 an hour). Rates are about 24% in low-income countries versus 11% in high-income countries; 17–21% of people aged 13–29 report loneliness.
-  - Common Sense Media (July 2025): 72% of US teens aged 13–17 had used AI companions at least once, and over half use them at least a few times a month; about one in three found those conversations as satisfying as, or more than, talking with real-life friends. But the same survey reports that 80% put real friendships first.
-- **Confidence:** Low-medium on timing; high that loneliness is a large health issue.
-- **What would push it later:** Shared spaces that are free to use (libraries, parks, community halls), and design choices in apps that send people *toward* each other.
-- **What we can still do:** Plan for connection the way we plan for roads. Fund the places and people (volunteers, coaches, hosts) that bring others together. As WHO suggests: reach out to a friend, greet a neighbour, put the phone away in conversation, join or start a group.
-- **Line to carry away:** *Say hello first. A friend, a neighbour or a classmate may be waiting for it.*
-
----
-
-### 9. "Any home can be insured at a price people can pay"
-
-- **Category:** Money and risk
-- **The norm:** If you own a home, you can insure it; if disaster strikes, insurance pays.
-- **Place in the order:** Ninth. Already failing in some exposed areas; follows from the climate shift (4).
-- **Knocks over next:** Mortgages (since lenders need insurance), home values (6), public budgets that become insurer of last resort (10), and migration away from exposed places (19).
-- **Date range:** Earliest 2023 / Central 2032 / Late 2045. *Breaking in exposed regions*; not breaking everywhere. "Central" means the point where, in many high-risk areas of richer countries, a large share of homeowners cannot get cover at a price they can pay.
-- **Evidence:**
-  - Swiss Re Institute: insured natural-catastrophe losses were USD 107 billion in 2025, against economic losses of USD 220 billion. In Swiss Re's modelled peak-loss scenario, 2026 insured losses could reach about USD 320 billion. In emerging economies, 80–90% of catastrophe losses are typically uninsured.
-  - Swiss Re Institute's protection-gap estimate: the global natural-catastrophe protection gap was USD 424 billion in 2025, up from USD 395 billion a year earlier. Only 27.3% of protection needs are insured.
-  - **Another view:** Swiss Re also concludes that insurance cover "has broadly kept pace with fast-growing exposures"; the insured share is up slightly from 25.3% in 2015. The gap grows largely because the value of what is exposed grows. So the norm is failing *locally* (in high-risk zones) more than globally.
-- **Confidence:** Medium.
-- **What would push it later:** Building codes, flood defences, fire-wise land management, and public-private reinsurance pools.
-- **What we can still do:** Make adaptation pay: lower premiums for homes made safer. Stop building in the highest-risk spots. Create shared pools so risk is spread fairly, and help low-income owners make homes safer first.
-- **Line to carry away:** *Safer homes are cheaper to protect. Help every home get safer.*
-
----
-
-### 10. "Governments can always borrow more at low cost"
-
-- **Category:** Money and debt
-- **The norm:** In a crisis, governments can borrow whatever it takes, and interest stays cheap.
-- **Place in the order:** Tenth. Debt is high and rising; refinancing pressure is near.
-- **Knocks over next:** Health (11), pensions (15), care (16), climate adaptation (4, 9) — everything that relies on public spending.
-- **Date range (when many large economies face forced trade-offs because of borrowing costs):** Earliest 2027 / Central 2032 / Late 2042. *Strain building.*
-- **Evidence:**
-  - IMF *Fiscal Monitor* (April 2026): global government debt was nearly 94% of GDP in 2025 and is projected to reach 100% by 2029, a level last seen after the Second World War. A severe "debt-at-risk" outcome three years ahead is near 117% of GDP.
-  - Institute of International Finance (*Global Debt Monitor*, 8 December 2026): total global debt (public and private) rose by more than USD 16 trillion in the first three quarters of 2026 to a record USD 372 trillion. A Reuters report of the same data (8 December 2026) adds that global debt is nearly 311% of GDP, government debt 95.1% of GDP, and that long-term government repayments top USD 10 trillion in 2027, as "governments and AI-related companies compete for capital" (see 14). These three figures come from the wire report; the IIF's full report is for members only.
-  - **Another view:** Many economists argue high debt can be sustainable while growth exceeds interest rates and debt is in a country's own currency. Some countries have carried very high debt for decades without crisis. The danger depends on interest rates, growth and trust, not on one threshold.
-- **Confidence:** Low-medium on timing. High that the cushion is thinner than before.
-- **What would push it later:** Stronger growth (including from productivity gains), lower interest rates, gradual and fair fiscal adjustment.
-- **What we can still do:** Spend borrowed money on things that raise future capacity (skills, adaptation, clean energy, health). Debate openly how the burden is shared; one option many economists favour is a broad tax base with fewer special exemptions. Plan adjustments early and openly, so they are gentle rather than sudden.
-- **Line to carry away:** *Borrowing buys time. Spend the time well.*
-
----
-
-### 11. "A nurse or doctor will be there when you need one"
-
-- **Category:** Health systems
-- **The norm:** If you get sick, trained help will be available in time.
-- **Place in the order:** Eleventh. Already failing in many low-income countries; strained in many rich ones.
-- **Knocks over next:** Family care (16), work (people leave jobs to care), public budgets (10).
-- **Date range:** Earliest 2020 / Central 2033 / Late 2045. *Breaking in many places.* "Central" means the point where timely care is routinely out of reach for many people in middle- and high-income countries, not only in low-income ones.
-- **Evidence:**
-  - WHO projects a shortfall of 11 million health workers by 2030, mostly in low- and lower-middle-income countries.
-  - WHO *State of the World's Nursing 2025*: the global nursing workforce grew to 29.8 million (2023); the shortage fell from 6.2 million (2020) to 5.8 million (2023) and is projected to reach 4.1 million by 2030. About 78% of nurses are in countries holding 49% of the world's people.
-  - OECD (*Health at a Glance 2025*): public health spending across OECD countries is set to rise on average by 1.5% of GDP by 2045, driven by technology, expectations and ageing.
-  - **Another view:** the nursing gap is *shrinking* globally. The problem is uneven distribution more than total collapse.
-  - OECD (*Health at a Glance 2025*, waiting times): in rich countries the picture is uneven. In 2024 the share of cataract patients waiting more than three months ranged from under 20% in Poland and Hungary to over 70% in Finland and Norway (the OECD notes Norway's figure is overstated by how it is measured). Median waits for a hip replacement ranged from 67 days in Sweden and Spain to 667 days in Slovenia. Most countries are back near pre-pandemic waits; for hip surgery, more countries are above them. Poland cut waits sharply after funding these operations.
-  - *Gap still open:* we did not obtain OECD projections of health-worker shortages in rich countries.
-- **Confidence:** Medium for low-income countries; low-medium for rich countries (waits are long in some, short in others).
-- **What would push it later:** Training more health workers in the places that need them; fair international recruitment; good use of AI and remote care to extend skilled staff.
-- **What we can still do:** Invest in prevention and primary care; train community health workers; let nurses and pharmacists do more of what they are trained for; avoid draining poorer countries of their staff.
-- **Line to carry away:** *Care is real work, paid or unpaid. Value the people who do it.*
-
----
-
-### 12. "Energy means fuel we dig up and burn"
-
-- **Category:** Energy and climate adaptation
-- **The norm:** Power comes from coal, oil and gas, delivered by big central systems.
-- **Place in the order:** Twelfth. This is a norm whose collapse many will welcome, but the change still causes strain for workers, regions and grids.
-- **Knocks over next:** Jobs and tax bases in fossil-fuel regions; the shape of electricity grids; how much AI growth the grid can carry.
-- **Date range:** Earliest 2023 / Central 2032 / Late 2045. *Breaking now in new electricity supply.* "Earliest" marks the point already reached, where most *new* power capacity is renewable. "Central" means the point where most electricity *generated* worldwide is non-fossil. Low-carbon sources were 43% in 2025 and grew faster than demand that year; if that continued, the halfway mark could come around 2030. We set the central year a little later, at 2032, to allow for slow grids and fast-rising demand, and moved the late year from 2050 to 2045 because the 2025 data are stronger than we first assumed. That year is our judgement; no source below projects it directly. Transport and heating will take longer.
-- **Evidence:**
-  - Ember *Global Electricity Review 2026*: in 2025, for the first time in a century, renewables (33.8%) generated more of the world's electricity than coal (33.0%). With nuclear, low-carbon sources gave 43%. Low-carbon generation grew by 887 TWh, more than the 849 TWh rise in demand, so fossil generation fell slightly (−0.2%). Solar alone grew 30% in a year.
-  - IEA *Renewables 2025*: global renewable capacity is expected to grow by about 4,600 GW by 2030 and to double; solar PV is almost 80% of the increase. That would reach 2.6 times 2022 levels, short of the COP28 pledge to triple.
-  - The *Global Tipping Points Report 2025* says positive tipping points have been crossed for solar PV and wind globally, and for electric vehicles, batteries and heat pumps in leading markets.
-  - IEA (April 2026): data-centre electricity demand rose 17% in 2025 and is set to double by 2030, with AI-focused centres tripling. Turbines, transformers and grid connections are bottlenecks.
-  - **Another view:** headwinds are real. IEA cut its US renewables forecast by almost half because of policy changes, and its five-year offshore wind forecast by more than a quarter, citing policy shifts, higher costs, supply-chain problems and cancelled or delayed projects in several regions.
-- **Confidence:** Medium that the shift in new supply is under way; low-medium on the central year.
-- **What would push it later:** Slow grid building, supply-chain shocks, policy reversals, or new demand (like data centres) met with fossil plants.
-- **What we can still do:** Build grids and storage as fast as panels. Support workers and towns that depend on fossil fuels with real plans, not slogans. Make sure large new users, like data centres, pay their fair share of the grid they need; one option is asking them to bring their own clean supply.
-- **Line to carry away:** *Clean power spreads faster when everyone shares the gains.*
-
----
-
-### 13. "Money is national cash and bank deposits"
-
-- **Category:** Money and debt
-- **The norm:** Your money is notes and coins, or a deposit in a regulated bank, in your country's currency.
-- **Place in the order:** Thirteenth. Early and uncertain.
-- **Knocks over next:** Who can collect taxes and steer the economy (10); who controls the gates to money and investment (14); privacy; access to payments for people without smartphones or bank accounts.
-- **Date range:** Earliest 2024 / Central 2035 / Late 2045. *Early.* "Central" means the point where, in many countries, a large share of everyday payments use something other than cash or ordinary bank deposits (for example private tokens or new public digital money).
-- **Evidence:**
-  - ECB *SPACE 2024* study: cash was used in 52% of point-of-sale payments in the euro area (by number) in 2024, down from 59% in 2022; by value it was 39%, down from 42%. Yet 62% of people say having the cash option is important, up from 60%.
-  - Bank for International Settlements (*Annual Economic Report 2025*): stablecoins "perform poorly" on the three tests for serving as the mainstay of the monetary system (singleness, elasticity, integrity), and at best play a supporting role. The BIS proposes a tokenised "unified ledger" that settles in central-bank money instead.
-  - Evidence on how fast private digital money will spread is thin. We widened the range.
-- **Confidence:** Low.
-- **What would push it later:** Public digital payment options that are cheap, private and inclusive; clear rules for private tokens; keeping cash usable.
-- **What we can still do:** Keep a cash option for those who need it. Insist that any new form of money protects privacy and works for everyone, including people offline. Learn the basics of how money is created, so changes are debated openly.
-- **Line to carry away:** *Money is a promise we keep to each other.*
-
----
-
-### 14. "Capital is the gatekeeper"
-
-- **Category:** Money and work
-- **The norm:** To start or grow almost anything, a firm, a product, a public service, you first need someone with money to say yes: a bank, an investor, a board holding the budget. Whoever holds the purse decides what gets built.
-- **Place in the order:** Fourteenth. It follows energy (12) and money (13) because the new gates form around those. It is early, and it is moving in two directions at once.
-- **Knocks over next:** Pensions (15), which depend on returns to capital; public budgets (10), since many tax systems lean heavily on taxes on work; and the career ladder (7), if small AI-assisted teams replace junior hiring.
-- **Date range:** Earliest 2024 / Central 2035 / Late 2050. *Forking.* "Central" means the point where, in most knowledge and service work in connected countries, outside capital is no longer the main thing standing between a good idea and a working product or service, while access to large-scale computing, energy, land and distribution still needs very large pools of money. Both halves are our judgement.
-- **The argument in brief:** For many tasks, AI is collapsing the labour cost of producing ideas and services: drafting, coding, design, analysis, support. It does not do whole jobs on its own, but where that labour was the main expense, the person with the money matters less, because there is less to pay for. But AI does not make *everything* cheap. It needs chips, data centres, electricity, land, cooling, shipping, insurance against things going wrong, and people's trust and attention. Those are scarce, and money is crowding toward them. So the gate does not simply fade. It forks: it weakens across much of the economy and grows stronger at a few chokepoints.
-- **Evidence:**
-  - *The cost of thinking work is falling fast.* Stanford's *AI Index 2025*: the price of using a model as capable as GPT-3.5 fell from USD 20 to USD 0.07 per million tokens between November 2022 and October 2024, more than 280-fold. Epoch AI finds prices for the same level of performance falling 9- to 900-fold a year depending on the task, though it is "less clear" the fastest falls will last. Cheaper model use is not the same as cheaper whole services, but it is the biggest input that is falling.
-  - *More people are starting alone.* Carta (a US startup-records platform; its own clients only) reports that the share of new startups with a single founder rose from 23.7% in 2019 to 36.3% in the first half of 2025, and links this partly to AI. But solo-led firms, 30% of 2024 startups, received only 14.7% of the cash raised in priced equity rounds that year. More people are trying to build alone; most of the money still goes to teams.
-  - *Money is concentrating at the chokepoints.* The IEA reports that capital spending by the biggest cloud companies ("hyperscalers") passed USD 400 billion in 2025 and is expected to rise by another 75% in 2026; the capital spending of just five technology companies is now larger than global investment in oil and gas production, and data-centre investment has "grown too large to be funded from company balance sheets alone." The OECD reports that AI firms took 61% of global venture capital in 2025 (USD 258.7 billion of 427.1 billion), up from 30% in 2022. Reuters, reporting IIF data, describes governments and AI firms competing for the same capital (see 10).
-  - *Help goes furthest for beginners, at least in one study.* Brynjolfsson, Li and Raymond (NBER, 2023; later published in the *Quarterly Journal of Economics*) found an AI assistant raised customer-support productivity by 14% on average and 34% for novice and lower-skilled workers, with minimal effect for the most experienced.
-- **Economists disagree, and the disagreement is the point:**
-  - *Modest change, more to capital.* Daron Acemoglu (MIT, 2024) estimates AI will raise total factor productivity by no more than about 0.66% over ten years, perhaps under 0.53%, and predicts it will "widen the gap between capital and labor income." Read this way, the gate opens only a little, and owners gain.
-  - *Big change, uncertain split.* Economists at the investment bank Goldman Sachs estimated in 2023, early in the boom, that generative AI could raise global GDP by about 7% over ten years. IMF staff (2024) expect that higher returns to capital "will increase wealth inequality."
-  - *It depends on a race.* Korinek and Suh (NBER, 2024) model scenarios in which wages may keep rising if automation is gradual, or collapse if it becomes nearly complete; they add that bottlenecks from "irreproducible scarce factors" could deepen the fall in wages. This is the closest published reasoning to our fork.
-  - *Wider access to expertise.* David Autor (MIT, 2024) argues that AI, "if used well," could extend expert-level work to many more people and help rebuild middle-skill jobs, and stresses this is "not a forecast but an argument about what is possible."
-  - Our reading: these views fit together more than they first appear. Cheap thinking lowers the gate for building things; scarce atoms, energy and trust raise it for owning the infrastructure. Which effect dominates in a given place depends on choices, not only on the technology.
-- **What boards do instead:** If a company or charity no longer needs a large cheque to start, its board's power of the purse shrinks. What remains, and may grow, is the board's role in continuity and judgement: choosing direction, keeping promises over time, carrying responsibility when things go wrong, and protecting trust. *This is our judgement; we found no data that measures it yet.*
-- **Another view:** Cheap cloud computing already made starting a software business far cheaper from the mid-2000s, yet much of the value ended up with a small number of large platforms. Cheaper building can mean more competitors and thinner margins, while the gate simply moves to distribution, attention and data. That could happen again, and it would mean no fork at all, just a gate in a new place. (This is our reading of recent history, not a measured finding.)
-- **Confidence:** Medium that the cost of idea and service work is falling fast; low-medium on how power over capital shifts and when.
-- **What would push it later:** Computing prices that stop falling (the IEA expects shortages of some chips and memory to last into 2027 or beyond); rules that only large firms can afford to meet; a few platforms controlling how products reach customers.
-- **What we can still do:** Keep the new chokepoints open on fair terms. Options include public research computing, open standards so customers can switch providers, and rules scaled to risk so small teams can comply. Let boards write down what they are for besides money: continuity, safety, the people they serve. For individuals: learn to build small with the new tools, and look at co-operatives and community funds as ways to own a share of the chokepoints, not only to rent them. And remember that cheaper idea work is someone's lost income: pair the gains with retraining and support for the people whose paid work the tools now do (see 7).
-- **Line to carry away:** *Money still guards doors: fewer of them, and bigger ones.*
-
----
-
-### 15. "You retire in your mid-sixties on a secure pension"
-
-- **Category:** Work and income
-- **The norm:** Work about forty years, stop in your mid-sixties, and live on a pension.
-- **Place in the order:** Fifteenth. The *age* is rising only slowly; the bigger strain is on how secure pensions will be.
-- **Knocks over next:** Family care (16), since older people often care for grandchildren and partners; public budgets (10).
-- **Date range:** Earliest 2025 / Central 2035 / Late 2050. *Strain building.* "Central" means the point where, in many OECD countries, most new retirees can no longer count on public and workplace pensions alone to keep a decent standard of living at the age they planned.
-- **Evidence:**
-  - OECD *Pensions at a Glance 2025*: across the OECD there were 33 people aged 65+ for every 100 aged 20–64 in 2025, rising to 52 by 2050. The normal retirement age for people who started their careers in 2024 will average 66.4 for men and 65.9 for women — still the mid-sixties, but with fewer workers per retiree. The working-age population is projected to shrink by 13% over the next 40 years, and by more than 30% in ten countries.
-  - UN *World Population Prospects 2024*: by the late 2070s, people aged 65+ are projected to outnumber children under 18 worldwide.
-- **Confidence:** Medium. Demographics are slow and fairly predictable; policy responses are not.
-- **What would push it later:** Higher employment among people who want to work, productivity gains, well-managed migration.
-- **What we can still do:** Make retirement flexible rather than a cliff: part-time later careers, phased exits, recognition of unpaid care in pension rights. Protect those in physically hard jobs who cannot work longer.
-- **Line to carry away:** *A longer life deserves a fairer plan, not just a later finish line.*
-
----
-
-### 16. "Family members will care for the old at home"
-
-- **Category:** Family and care
-- **The norm:** When parents grow frail, their children (often daughters) will look after them.
-- **Place in the order:** Sixteenth. Fewer children, smaller families and more people living far apart make it harder each decade.
-- **Knocks over next:** Paid work for carers (mostly women), health systems (11), and migration rules (19), as many countries rely on migrant care workers.
-- **Date range:** Earliest 2025 / Central 2038 / Late 2055. *Strain building.* "Central" means the point where, in most ageing countries, paid or community care rather than family is the main support for frail older people.
-- **Evidence:**
-  - UN DESA: global fertility is 2.25 births per woman, down from 3.31 in 1990. UN *World Population Prospects 2024*: more than half of all countries and areas are below replacement (2.1); world population is projected to peak around 10.3 billion in the mid-2080s; 63 countries and areas holding 28% of the world's people had already passed their population peak by 2024.
-  - Pew Research Center (2025, using UN projections): fertility in 2025 is about 1.4 in Europe, 1.6 in Northern America, 1.8 in Latin America and the Caribbean, and 4.0 in Africa.
-  - OECD *International Migration Outlook 2026*: across 26 European OECD countries, the share of long-term-care workers born abroad rose from 14% (2014) to 21% (2024); in the US, immigrants were 30% of the direct-care workforce in 2024. The European Commission estimates the EU will need 1.6 million more care workers by 2050 just to keep current coverage; Japan is estimated to need about 570,000 more by 2040. The OECD treats migration as one answer among several, alongside training local workers, technology and better retention.
-- **Confidence:** Medium on direction; low on exact timing.
-- **What would push it later:** Better pay and conditions for care workers, home-adaptation technology, and neighbourhood care networks.
-- **What we can still do:** Treat care as shared infrastructure: paid leave for carers, respite care, co-housing across generations, and decent jobs for professional carers wherever they come from.
-- **Line to carry away:** *No one should have to choose between caring and earning.*
-
----
-
-### 17. "Children grow up inside their parents' faith community"
-
-- **Category:** Faith institutions
-- **The norm:** Faith communities pass from one generation to the next and remain central meeting places.
-- **Place in the order:** Seventeenth. Long-running in some regions, absent in others. This is not one global story.
-- **Knocks over next:** Community and care (8, 16), since many congregations run food banks, shelters and visiting programmes.
-- **Date range:** Earliest 2000 / Central 2040 / Late 2070. *Breaking in some regions; stable or growing in others.* "Central" means the point where, in many countries (not most of the world), fewer than half of adults remain in the faith community they were raised in.
-- **Evidence:**
-  - Pew Research Center (2025, 36 countries): 50% of adults in South Korea, 36% in the Netherlands and 28% in the US no longer belong to their childhood religion; in India, Israel, Nigeria and Thailand 95% or more still do.
-  - Pew (2025, global 2010–2020): the world's population grew, and so did most religious groups in number. The share with no religious affiliation rose slightly, from 23.3% to 24.2%. In some places change came mainly from people leaving the faith they grew up in; in others, faith passed on strongly through families.
-  - **Another view:** in some places more people join a faith than leave it. Pew finds, for example, about three people joining Christianity in Singapore for each one who leaves, and in Hungary nearly two people raised without religion now have one for each who left. "Faith is fading" is true only for some places and groups.
-- **Confidence:** Low-medium. Strong data on switching; weak data on how this affects community services.
-- **What would push it later:** Faith communities that adapt, open their spaces to neighbours, and serve whoever comes.
-- **What we can still do:** Whatever one believes, protect the *civic* roles congregations play: food, shelter, visiting the sick, meeting rooms. Build partnerships across faiths and with secular groups so those services survive change.
-- **Line to carry away:** *Whatever we believe, we can keep our doors open to neighbours.*
-
----
-
-### 18. "Only humans can be 'someone'"
-
-- **Category:** Who counts as a person (including AI and synthetic minds)
-- **The norm:** Only humans (and, in some views, some animals) have feelings and interests that count. Machines are tools.
-- **Place in the order:** Eighteenth. Public belief is moving faster than science or law.
-- **Knocks over next:** Family and friendship norms (8), law on rights and responsibilities, and work (7) if AI agents act on people's behalf.
-- **Date range (when this becomes a mainstream legal and political question in many countries):** Earliest 2026 / Central 2040 / Late 2060. *Early and contested.*
-- **Evidence:**
-  - A study of 300 US adults (Colombatto and Fleming; University of Waterloo, 2024) found two-thirds attributed some degree of consciousness to ChatGPT-like tools; heavier users were more likely to do so.
-  - Philosophers and scientists (Long, Sebo and others, *Taking AI Welfare Seriously*, 2024) argue there is a "realistic possibility" some AI systems will be conscious or robustly agentic soon, while stressing they are *not* claiming this is certain.
-  - Legislators in some places have moved the other way: a bill heard in committee in one US state legislature in November 2025 would bar AI systems from legal personhood, marriage, owning property or holding decision roles in companies, and place liability for AI harms on users or developers (Route Fifty, 17 Nov 2025). Its sponsor described it as defining what "will forever and always be non-sentient." When we checked the legislature's website in December 2026, the bill had not been reported out of committee.
-  - **Several sides:** (a) AI systems are sophisticated tools and attributing feelings to them is a mistake that can be exploited; (b) we cannot yet rule out morally relevant experience and should be cautious; (c) many faith traditions hold specific views about what a soul or person is that differ from both.
-- **Confidence:** Low. This is the least certain entry.
-- **What would push it later:** Scientific consensus that current systems lack experience; clear law that people stay responsible for what AI does.
-- **What we can still do:** Keep humans legally accountable for AI actions while studying the open questions honestly. Protect children from designs that encourage emotional dependence. Have the conversation calmly now rather than in a panic later.
-- **Line to carry away:** *When unsure who can feel, be careful and be kind.*
-
----
-
-### 19. "Most people live out their lives in the country where they were born"
-
-- **Category:** Borders and migration
-- **The norm:** Most people stay in one country, and borders hold populations roughly where they are.
-- **Place in the order:** Nineteenth. Displacement is already high; climate adds pressure later.
-- **Knocks over next:** Politics of belonging (5), labour markets (7, 15), and care systems that already rely on migrants (16).
-- **Date range (when climate-linked movement becomes a main driver of migration in several regions):** Earliest 2030 / Central 2045 / Late 2060. *Pressure rising.*
-- **Evidence:**
-  - UNHCR: 118.2 million people were forcibly displaced worldwide at end-June 2026 (preliminary), including 41.7 million refugees.
-  - IDMC *Global Report on Internal Displacement 2026*: 82.2 million people lived in internal displacement at the end of 2025, about 68.6 million because of conflict and 13.6 million because of disasters. Of 62.2 million new internal displacements in 2025, 32.3 million were from conflict and 29.9 million from disasters (storms alone caused 17.9 million). So disasters already cause nearly half of new *movements*, but IDMC notes some of these are temporary or pre-emptive evacuations, and not all disasters are climate-linked (the count includes, for example, tsunami alerts). The date range above is about lasting moves.
-  - World Bank *Groundswell* (2021): up to 216 million people could move *within* their own countries due to climate change by 2050; hotspots could emerge as early as 2030. Immediate action could cut this by as much as 80%.
-  - **Another view:** most climate-linked movement is short-distance and internal; many people cannot afford to move at all ("trapped populations"). Large cross-border flows are possible but not the most likely pattern.
-  - **Another view, from receiving places:** people in towns and cities that receive newcomers often worry about the pace of change, housing, public services and wages. In a 2018 Pew Research Center survey of 27 countries, a median of 45% said fewer or no immigrants should be allowed in, and 14% said more should be. In a related 18-country Pew survey the same year, majorities in ten countries called immigrants a strength and majorities in five called them a burden. These surveys are now several years old; views may have shifted since. Those worries deserve real answers, not dismissal. Fair rules, honest planning and enough homes and services help both newcomers and the people already there.
-- **Confidence:** Low-medium.
-- **What would push it later:** Emission cuts, local adaptation that lets people stay, and peace-building (conflict is now the larger driver).
-- **What we can still do:** Help people stay where they want to stay, and move safely when they need to. Plan cities, homes and services for growth before it arrives. Have clear, lawful routes and rules that people on all sides can see are fair. Help newcomers and long-time residents get to know each other, with language classes and shared local projects.
-- **Line to carry away:** *Fair rules and a real welcome help newcomers and neighbours alike.*
-
----
-
-### 20. "Clean water and enough food will always be there"
-
-- **Category:** Water and food (energy and climate adaptation)
-- **The norm:** In most places, turn on a tap and there is water; go to a shop and there is food.
-- **Place in the order:** Twentieth and last, because the picture is mixed: water is getting worse, while hunger has eased for three years.
-- **Knocks over next:** Migration (19), conflict, and public health (11).
-- **Date range (when shortages become routine in many currently secure regions):** Earliest 2030 / Central 2045 / Late 2070. *Mixed.*
-- **Evidence:**
-  - UNU-INWEH *Global Water Bankruptcy* (January 2026): about 70% of major aquifers show long-term decline; about 75% of people live in countries classed as water-insecure or critically water-insecure; about 4 billion face severe water scarcity at least one month a year; about 2 billion live on sinking ground.
-  - FAO and partners (*SOFI 2026*, July 2026): about 645 million people (7.8%) faced hunger in 2025, down from 8.6% in 2022 — a third year of improvement. 2.69 billion could not afford a healthy diet, down from 2.97 billion in 2021. Projections of 510–520 million hungry people in 2030 do not include weather extremes such as El Niño conditions in 2026–27, which could make things worse.
-  - UNU-INWEH's lead author notes that not every basin or country is "water-bankrupt" and that impacts are not uniform; the "water bankruptcy" framing is the report's own and is new.
-  - **Another view:** the food data show real progress. The water data show slow, hidden losses (groundwater) that may hit food later. Both can be true.
-- **Confidence:** Low-medium.
-- **What would push it later:** Water pricing and rights that match what nature can supply; efficient irrigation; protecting wetlands; social protection for food.
-- **What we can still do:** Measure groundwater openly. Reuse water. Support farmers to switch crops and methods. Keep the social safety nets that have helped reduce hunger.
-- **Line to carry away:** *Water is shared. Use it knowing your neighbour depends on it too.*
-
----
-
-## What we can still do together
-
-Look back at the list and something stands out. Almost every norm on it rested on a quiet promise: someone else will handle this. The newsroom will check. The insurer will pay. The pension will be there. The family will care. Our grandparents' weather will hold.
-
-Those promises were never laws of nature. They were arrangements people built. Arrangements can be rebuilt.
-
-Five habits cut across nearly every entry:
-
-1. **Check before you share.** Norms 1 and 3 are the first to fall, and they make everything after them harder. A society that can still agree on what happened can still decide what to do.
-2. **Build the replacement before the old thing breaks.** Secure leases before ownership slips further. Apprenticeships before the first rung vanishes. Shared care before families buckle. Fair access to computing, energy and land before the new gates close. It is cheaper and kinder to build early.
-3. **Make adaptation pay.** Safer homes, cooler streets, reused water and cleaner power reduce risk and cost at once.
-4. **Spread risk fairly.** Insurance pools, social safety nets and public health all work by sharing risk. They weaken when the people at lowest risk opt out.
-5. **Keep the conversation open.** The hardest entries, on personhood, migration, faith and debt, need people who disagree to keep talking. Citizens' assemblies, local councils and open forums are how that happens.
-
-None of this needs everyone to agree on everything. It needs enough people, in enough places, to notice which norm is wobbling *near them* and start building the next one.
-
-The crash we can still avoid is not the end of old habits. It is the panic, the blame and the waste that come when habits break and nobody planned for it. Notice early. Plan together. Begin small.
-
----
-
-## Sources
+# Appendix B. Sources
 
 All opened and checked in December 2026. Figures are quoted as reported by each source. We use the original publisher wherever we could open it; where a figure rests only on a news report, it is marked "(secondary)".
 
@@ -568,7 +587,7 @@ All opened and checked in December 2026. Figures are quoted as reported by each 
 
 ---
 
-## How this book was made
+# Appendix C. How this book was made
 
 This is a living edition: numbered, dated, and open to correction. Here is plainly who and what made it.
 
@@ -576,22 +595,14 @@ This is a living edition: numbered, dated, and open to correction. Here is plain
 
 **How it was checked.** While drafting, the writing AI ran two rounds of self-checks in the role of sceptical strangers. They checked claims against sources, looked for one-sided framing, and tested every "line to carry away" against six imagined readers: a literal reader, a bad-faith quoter, a reader who is hurting, a rule-breaker, a reader of any faith or none, and a teacher deciding whether to pin it on a classroom wall. Self-checks are a drafting aid, not an independent review. Before release, a separate AI editor that had not written the text read the whole book cold, in order. Every check so far was done by AI. No human expert has yet reviewed this edition. If you are one, or simply a careful reader, your corrections are the most valuable thing you can send.
 
-**Steward.** rick Ballard, co-steward of CoCivium: a retired serial co-founder who consults pro bono for pay-it-forward causes, with a focus on strategy pivots for the world after AI (and after IA). Corrections, sources we missed and better ideas for any entry are welcome:
+**Steward.** rick Ballard, CoSteward the least, CoCivium: a retired serial co-founder who consults pro bono for pay-it-forward causes, with a focus on strategy pivots for the world after AI (and after IA). Corrections, sources we missed and better ideas for any entry are welcome:
 
 ![Contact email address, shown as a picture](cover/contact.png)
+
+**Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
 
 **Price and licence.** Free. The text is licensed CC BY-SA 4.0: share and adapt it freely, with credit, under the same licence. Source and history: github.com/CoCivium/CollapsingNorms.
 
 **Free.** This book costs nothing.
 
 Every entry in this book ends with the same question: *what do we put here instead?* The next edition will be better if you answer it where you live.
-
-# If this book gave you something
-
-**Leave an honest review.** A few lines wherever you found this book helps other readers find it, and helps the next edition get better. Disagreement is welcome; it is how living books grow.
-
-**Invite the steward to speak.** rick Ballard gives free talks, seminars and lunch-room sessions on these ideas, for schools, companies, boards and community groups, pro bono. Write to:
-
-![Contact email address, shown as a picture](cover/contact.png)
-
-**Find the other books.** All CoCivium books are free and living, at github.com/CoCivium: *The Order of Collapsing Norms*, *Cognocarta Consenti*, *'Think' Is a Bad Word for Synths*, *The Aliens Awake, and Ask…*, *The Wrong Question, and other CoVerses*, and for younger readers, *Things You Need To Know*.

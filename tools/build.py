@@ -2,7 +2,7 @@ import pathlib
 meta = """---
 title: "The Order of Collapsing Norms"
 subtitle: "Before the Crash We Can Still Avoid"
-author: "CoCivium (written with AI help)"
+author: "rick Ballard, CoSteward the least, CoCivium"
 lang: en-CA
 rights: "Free living edition. Source and history: github.com/CoCivium/CollapsingNorms"
 cover-image: cover/cover.jpg
