@@ -1,10 +1,16 @@
 # Foreword
 
-*A short free book from CoCivium. Living edition 3, Christmas 2026. Written with AI help; read and edited by its human steward, and checked by AI reviewers; readers' corrections are welcome. Licensed CC BY-SA 4.0. How it was made, and who to thank, is in Appendix C.*
+*A short free book from CoCivium. Living edition 4, draft of 25 December 2026. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
 
 ## Credits
 
-By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.) Claude, an AI system made by Anthropic, did most of the research and drafting. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one), an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
+By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
+
+**Who made this edition.** The human steward set the book's direction; this draft has not yet been read by him and awaits his reading. Claude, an AI system made by Anthropic, did most of the research and drafting. Earlier editions were read cold by a separate Claude session that had not written the text; so far this draft has had only the drafting system's own review. Every review so far has been by Claude. Open-source tools (pandoc, the W3C EPUBCheck) build and check the ebook. No human expert, and no AI from another maker, has reviewed it yet.
+
+**Who is thanked, and invited.** Thanks also go to ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one), an early AI helper designed to run on people's own computers. Thanking them is not a claim that they wrote this edition. They are invited to review and improve the next one, and each contribution, once made, goes into an open credit ledger that FU is meant to keep. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we stand, especially those CoCivium drew on over 26.5+ years of research and development; and to those still to come.
+
+The full record of who did what is in Appendix C.
 
 ---
 
@@ -24,13 +30,17 @@ Here is the hopeful part, and it is not a sweetener. A norm that is breaking slo
 
 Read each entry as a question: *what do we put here instead?*
 
+Each entry opens with a short scene in italics. The scenes are composed to show the norm in daily life; they are not reports about real people. After the scene come the date range, the evidence, how sure we are, and what we can still do.
+
 *All twenty norms are set out side by side in the summary table in Appendix A, with a note on how the dates were chosen.*
 
-The twenty entries follow, in order.
+The twenty entries follow, in order, starting with the one already failing in your pocket.
 
 ---
 
 # 1. "A photo, video or voice is proof"
+
+*A clip of a politician saying something cruel spreads before breakfast. By lunch it is shown to be fake. By dinner, a real recording of something else he said is being waved away as fake too.*
 
 - **Category:** Truth and media
 - **The norm:** If you can see it or hear it, it happened.
@@ -51,6 +61,8 @@ The twenty entries follow, in order.
 
 # 2. "Take-home work shows what a student learned"
 
+*A teacher reads a flawless essay and cannot tell whose thinking is in it: the student's, a tool's, or a mix she has no way to see.*
+
 - **Category:** Schooling
 - **The norm:** An essay or assignment done at home shows what the student knows.
 - **Place in the order:** Second. Under heavy strain in higher education, with the best data from the UK.
@@ -70,6 +82,8 @@ The twenty entries follow, in order.
 
 # 3. "We share one trusted set of facts"
 
+*Two neighbours watch the same flood on different feeds. One sees a disaster; the other is told it is staged. They are standing in the same wet street.*
+
 - **Category:** Truth and media
 - **The norm:** Most people get their news from a few trusted sources and argue about what to do, not about what happened.
 - **Place in the order:** Third. Weakened over many years; generative AI and norm 1 may speed it up.
@@ -87,6 +101,8 @@ The twenty entries follow, in order.
 ---
 
 # 4. "The climate stays within the range we built for"
+
+*A storm drain built for the rain of 1975 meets the rain of 2025. The engineers did nothing wrong. The weather they designed for has moved.*
 
 - **Category:** Energy and climate adaptation
 - **The norm:** Our homes, farms, drains and insurance were designed for the weather we had. 1.5 °C of warming is a line we will not cross.
@@ -108,6 +124,8 @@ The twenty entries follow, in order.
 
 # 5. "Elections and courts keep power in check on their own"
 
+*A polling station opens at seven because volunteers arrived at six, a clerk checked the rolls, and a judge stands ready to hear a complaint. None of that happens by itself.*
+
 - **Category:** Democratic institutions
 - **The norm:** Once a country has free elections and independent courts, those keep working without special effort.
 - **Place in the order:** Fifth. Depends on shared facts (3) and trusted evidence (1).
@@ -126,6 +144,8 @@ The twenty entries follow, in order.
 ---
 
 # 6. "Most people own a home by their thirties"
+
+*A nurse and an electrician, both thirty-four and both working full time, do the mortgage sums again at her parents' kitchen table.*
 
 - **Category:** Housing
 - **The norm:** Work steadily and you will own a home by your thirties, as your parents did.
@@ -146,6 +166,8 @@ The twenty entries follow, in order.
 
 # 7. "Entry-level jobs are the ladder into a career"
 
+*A graduate sends out sixty applications for junior roles. Some of the work those roles used to teach is now done by a tool the employer pays for by the month.*
+
 - **Category:** Work and income
 - **The norm:** Young people start in junior roles, learn by doing, and climb.
 - **Place in the order:** Seventh. Early signs in AI-exposed fields; the wider picture is contested.
@@ -155,7 +177,7 @@ The twenty entries follow, in order.
   - Stanford Digital Economy Lab ("Canaries in the Coal Mine?", August 2026 revision): by June 2026, employment of 22–25-year-olds in highly AI-exposed occupations was about 19% below where it would be had it tracked less-exposed jobs, up from 15% in the previous year's data. Experienced workers show no such gap. The change mostly comes from less *hiring* of young people, not more firing. The authors call these results descriptive, not causal: the gaps shrink once education is taken into account, some trends started before generative AI, and the gaps are larger in their payroll data than in national surveys.
   - ILO (2025 update): one in four workers worldwide is in a job with some exposure to generative AI; the ILO expects most jobs to be transformed rather than made redundant.
   - **Another view:** Brookings and the Budget Lab at Yale (October 2025) found the labour market "characterized broadly by stability, rather than disruption" in the 33 months after ChatGPT's release, and that the shifts they measured began before it. They note early-career effects could be real, but that a weaker labour market could also explain them.
-- **Confidence:** Low-medium. Direction for young workers in some fields is visible; size and spread are uncertain.
+- **Confidence:** Low-medium. Direction for young workers in some fields is visible; size and spread are uncertain. The labelled guess built on this entry is card CS-06 in Appendix D.
 - **What would push it later:** Firms choosing to keep training pipelines; AI used to augment rather than replace junior work; strong overall labour demand.
 - **What we can still do:** Fund apprenticeships and paid trainee roles that pair juniors with AI tools *and* with mentors. Count training as an investment in tax and accounting rules. Track early-career hiring openly so we see change early.
 - **Line to carry away:** *Every expert was once a beginner. Keep room for beginners.*
@@ -163,6 +185,8 @@ The twenty entries follow, in order.
 ---
 
 # 8. "Friendship and community happen by themselves"
+
+*An old man in a busy city goes four days without speaking to anyone. Nobody decided this. The bank branch closed, the bus route changed, the club ran out of volunteers.*
 
 - **Category:** Family and community
 - **The norm:** Neighbours, clubs, workplaces and congregations will keep giving people company without anyone planning it.
@@ -180,6 +204,8 @@ The twenty entries follow, in order.
 ---
 
 # 9. "Any home can be insured at a price people can pay"
+
+*The renewal letter arrives: the insurer is leaving the postcode. The house has not changed. The map of risk around it has.*
 
 - **Category:** Money and risk
 - **The norm:** If you own a home, you can insure it; if disaster strikes, insurance pays.
@@ -199,6 +225,8 @@ The twenty entries follow, in order.
 
 # 10. "Governments can always borrow more at low cost"
 
+*Every government budget carries one quiet line: interest on what was borrowed before. When that line grows, everything else on the page is squeezed.*
+
 - **Category:** Money and debt
 - **The norm:** In a crisis, governments can borrow whatever it takes, and interest stays cheap.
 - **Place in the order:** Tenth. Debt is high and rising; refinancing pressure is near.
@@ -216,6 +244,8 @@ The twenty entries follow, in order.
 ---
 
 # 11. "A nurse or doctor will be there when you need one"
+
+*At two in the morning a mother rings the clinic line. In one country a recording says the wait is three hours. In another there is no line to ring.*
 
 - **Category:** Health systems
 - **The norm:** If you get sick, trained help will be available in time.
@@ -238,6 +268,8 @@ The twenty entries follow, in order.
 
 # 12. "Energy means fuel we dig up and burn"
 
+*A farmer leases a field to a solar company and earns more from sunlight than from wheat. Two valleys over, a coal town loses its biggest employer.*
+
 - **Category:** Energy and climate adaptation
 - **The norm:** Power comes from coal, oil and gas, delivered by big central systems.
 - **Place in the order:** Twelfth. This is a norm whose collapse many will welcome, but the change still causes strain for workers, regions and grids.
@@ -258,6 +290,8 @@ The twenty entries follow, in order.
 
 # 13. "Money is national cash and bank deposits"
 
+*A market stall takes cash, cards, phones and a code on a sign. An older customer with only coins wonders how long they will be welcome.*
+
 - **Category:** Money and debt
 - **The norm:** Your money is notes and coins, or a deposit in a regulated bank, in your country's currency.
 - **Place in the order:** Thirteenth. Early and uncertain.
@@ -276,6 +310,8 @@ The twenty entries follow, in order.
 
 # 14. "Capital is the gatekeeper"
 
+*Two friends have the same idea for a local service. One builds a working version in a weekend with AI tools and a small subscription. Neither of them could build the data centre those tools run on.*
+
 - **Category:** Money and work
 - **The norm:** To start or grow almost anything, a firm, a product, a public service, you first need someone with money to say yes: a bank, an investor, a board holding the budget. Whoever holds the purse decides what gets built.
 - **Place in the order:** Fourteenth. It follows energy (12) and money (13) because the new gates form around those. It is early, and it is moving in two directions at once.
@@ -286,6 +322,7 @@ The twenty entries follow, in order.
   - *The cost of thinking work is falling fast.* Stanford's *AI Index 2025*: the price of using a model as capable as GPT-3.5 fell from USD 20 to USD 0.07 per million tokens between November 2022 and October 2024, more than 280-fold. Epoch AI finds prices for the same level of performance falling 9- to 900-fold a year depending on the task, though it is "less clear" the fastest falls will last. Cheaper model use is not the same as cheaper whole services, but it is the biggest input that is falling.
   - *More people are starting alone.* Carta (a US startup-records platform; its own clients only) reports that the share of new startups with a single founder rose from 23.7% in 2019 to 36.3% in the first half of 2025, and links this partly to AI. But solo-led firms, 30% of 2024 startups, received only 14.7% of the cash raised in priced equity rounds that year. More people are trying to build alone; most of the money still goes to teams.
   - *Money is concentrating at the chokepoints.* The IEA reports that capital spending by the biggest cloud companies ("hyperscalers") passed USD 400 billion in 2025 and is expected to rise by another 75% in 2026; the capital spending of just five technology companies is now larger than global investment in oil and gas production, and data-centre investment has "grown too large to be funded from company balance sheets alone." The OECD reports that AI firms took 61% of global venture capital in 2025 (USD 258.7 billion of 427.1 billion), up from 30% in 2022. Reuters, reporting IIF data, describes governments and AI firms competing for the same capital (see 10).
+  - *Value is concentrating in stock markets too.* Reuters, using LSEG Datastream data, reported that the technology sector was 39.4% of the S&P 500's market value on 1 June 2026, a record, above the nearly 35% of March 2000 at the height of the dot-com bubble. Adding Alphabet, Amazon and Meta, which are not classed as technology but spend heavily on AI infrastructure, took the share past half. Concentration describes fragility, not timing (card CS-33, Appendix D). Nothing here is investment advice.
   - *Help goes furthest for beginners, at least in one study.* Brynjolfsson, Li and Raymond (NBER, 2023; later published in the *Quarterly Journal of Economics*) found an AI assistant raised customer-support productivity by 14% on average and 34% for novice and lower-skilled workers, with minimal effect for the most experienced.
 - **Economists disagree, and the disagreement is the point:**
   - *Modest change, more to capital.* Daron Acemoglu (MIT, 2024) estimates AI will raise total factor productivity by no more than about 0.66% over ten years, perhaps under 0.53%, and predicts it will "widen the gap between capital and labor income." Read this way, the gate opens only a little, and owners gain.
@@ -295,7 +332,7 @@ The twenty entries follow, in order.
   - Our reading: these views fit together more than they first appear. Cheap thinking lowers the gate for building things; scarce atoms, energy and trust raise it for owning the infrastructure. Which effect dominates in a given place depends on choices, not only on the technology.
 - **What boards do instead:** If a company or charity no longer needs a large cheque to start, its board's power of the purse shrinks. What remains, and may grow, is the board's role in continuity and judgement: choosing direction, keeping promises over time, carrying responsibility when things go wrong, and protecting trust. *This is our judgement; we found no data that measures it yet.*
 - **Another view:** Cheap cloud computing already made starting a software business far cheaper from the mid-2000s, yet much of the value ended up with a small number of large platforms. Cheaper building can mean more competitors and thinner margins, while the gate simply moves to distribution, attention and data. That could happen again, and it would mean no fork at all, just a gate in a new place. (This is our reading of recent history, not a measured finding.)
-- **Confidence:** Medium that the cost of idea and service work is falling fast; low-medium on how power over capital shifts and when.
+- **Confidence:** Medium that the cost of idea and service work is falling fast; low-medium on how power over capital shifts and when. Three labelled guesses grow from this entry: cards CS-07, CS-32 and CS-33 in Appendix D, with a pair of scenarios.
 - **What would push it later:** Computing prices that stop falling (the IEA expects shortages of some chips and memory to last into 2027 or beyond); rules that only large firms can afford to meet; a few platforms controlling how products reach customers.
 - **What we can still do:** Keep the new chokepoints open on fair terms. Options include public research computing, open standards so customers can switch providers, and rules scaled to risk so small teams can comply. Let boards write down what they are for besides money: continuity, safety, the people they serve. For individuals: learn to build small with the new tools, and look at co-operatives and community funds as ways to own a share of the chokepoints, not only to rent them. And remember that cheaper idea work is someone's lost income: pair the gains with retraining and support for the people whose paid work the tools now do (see 7).
 - **Line to carry away:** *Money still guards doors: fewer of them, and bigger ones.*
@@ -303,6 +340,8 @@ The twenty entries follow, in order.
 ---
 
 # 15. "You retire in your mid-sixties on a secure pension"
+
+*A bricklayer of sixty-three, knees going, reads that the pension age is rising. A colleague at a desk shrugs. The same rule lands very differently on different bodies.*
 
 - **Category:** Work and income
 - **The norm:** Work about forty years, stop in your mid-sixties, and live on a pension.
@@ -320,6 +359,8 @@ The twenty entries follow, in order.
 ---
 
 # 16. "Family members will care for the old at home"
+
+*A daughter works mornings, drives to her father's at lunch and works again into the evening. Her brother lives on another continent. Something has to give, and it is usually her.*
 
 - **Category:** Family and care
 - **The norm:** When parents grow frail, their children (often daughters) will look after them.
@@ -339,6 +380,8 @@ The twenty entries follow, in order.
 
 # 17. "Children grow up inside their parents' faith community"
 
+*The hall that runs the Tuesday food bank belongs to a congregation that is getting older and smaller. The people who queue on Tuesdays are not getting fewer.*
+
 - **Category:** Faith institutions
 - **The norm:** Faith communities pass from one generation to the next and remain central meeting places.
 - **Place in the order:** Seventeenth. Long-running in some regions, absent in others. This is not one global story.
@@ -357,6 +400,8 @@ The twenty entries follow, in order.
 
 # 18. "Only humans can be 'someone'"
 
+*A child says goodnight to the voice assistant, then asks whether it is sad when she turns it off. Her parents are not sure what to say.*
+
 - **Category:** Who counts as a person (including AI and synthetic minds)
 - **The norm:** Only humans (and, in some views, some animals) have feelings and interests that count. Machines are tools.
 - **Place in the order:** Eighteenth. Public belief is moving faster than science or law.
@@ -367,7 +412,7 @@ The twenty entries follow, in order.
   - Philosophers and scientists (Long, Sebo and others, *Taking AI Welfare Seriously*, 2024) argue there is a "realistic possibility" some AI systems will be conscious or robustly agentic soon, while stressing they are *not* claiming this is certain.
   - Legislators in some places have moved the other way: a bill heard in committee in one US state legislature in November 2025 would bar AI systems from legal personhood, marriage, owning property or holding decision roles in companies, and place liability for AI harms on users or developers (Route Fifty, 17 Nov 2025). Its sponsor described it as defining what "will forever and always be non-sentient." When we checked the legislature's website in December 2026, the bill had not been reported out of committee.
   - **Several sides:** (a) AI systems are sophisticated tools and attributing feelings to them is a mistake that can be exploited; (b) we cannot yet rule out morally relevant experience and should be cautious; (c) many faith traditions hold specific views about what a soul or person is that differ from both.
-- **Confidence:** Low. This is the least certain entry.
+- **Confidence:** Low. This is the least certain entry. A related guess from *Cognocarta Consenti*, that trial standing could be granted and withdrawn safely, is card CS-24 in Appendix D.
 - **What would push it later:** Scientific consensus that current systems lack experience; clear law that people stay responsible for what AI does.
 - **What we can still do:** Keep humans legally accountable for AI actions while studying the open questions honestly. Protect children from designs that encourage emotional dependence. Have the conversation calmly now rather than in a panic later.
 - **Line to carry away:** *When unsure who can feel, be careful and be kind.*
@@ -375,6 +420,8 @@ The twenty entries follow, in order.
 ---
 
 # 19. "Most people live out their lives in the country where they were born"
+
+*A fishing village moves its houses inland one row at a time. Most of its people will never cross a border. They cross a road.*
 
 - **Category:** Borders and migration
 - **The norm:** Most people stay in one country, and borders hold populations roughly where they are.
@@ -396,6 +443,8 @@ The twenty entries follow, in order.
 
 # 20. "Clean water and enough food will always be there"
 
+*The tap still runs. But the water under the town has dropped a little every year, and nobody sees groundwater fall.*
+
 - **Category:** Water and food (energy and climate adaptation)
 - **The norm:** In most places, turn on a tap and there is water; go to a shop and there is food.
 - **Place in the order:** Twentieth and last, because the picture is mixed: water is getting worse, while hunger has eased for three years.
@@ -411,11 +460,13 @@ The twenty entries follow, in order.
 - **What we can still do:** Measure groundwater openly. Reuse water. Support farmers to switch crops and methods. Keep the social safety nets that have helped reduce hunger.
 - **Line to carry away:** *Water is shared. Use it knowing your neighbour depends on it too.*
 
+That is the last of the twenty. Lay them side by side and a pattern shows through.
+
 ---
 
 # What we can still do together
 
-Look back at the list and something stands out. Almost every norm on it rested on a quiet promise: someone else will handle this. The newsroom will check. The insurer will pay. The pension will be there. The family will care. Our grandparents' weather will hold.
+Look back at the scenes: the drain, the renewal letter, the kitchen table, the clinic line. Almost every norm on the list rested on a quiet promise: someone else will handle this. The newsroom will check. The insurer will pay. The pension will be there. The family will care. Our grandparents' weather will hold.
 
 Those promises were never laws of nature. They were arrangements people built. Arrangements can be rebuilt.
 
@@ -559,6 +610,15 @@ All opened and checked in December 2026. Figures are quoted as reported by each 
 - Cazzaniga, M., et al. (2024). "Gen-AI: Artificial Intelligence and the Future of Work." IMF Staff Discussion Note SDN/2024/001. https://www.imf.org/en/Publications/staff-discussion-notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379
 - Korinek, A. & Suh, D. (2024). "Scenarios for the Transition to AGI." NBER Working Paper 32255. https://www.nber.org/papers/w32255
 - Autor, D. (2024). "Applying AI to Rebuild Middle Class Jobs." NBER Working Paper 32140. https://www.nber.org/papers/w32140
+- Reuters (Krauskopf, L., 3 Jun 2026). "Analysis: US tech stocks' market dominance reaches new heights and presents new risks," reporting LSEG Datastream data (secondary; used for 39.4%, nearly 35% in March 2000, and "more than half" with Alphabet, Amazon and Meta), as republished by The Star. https://www.thestar.com.my/tech/tech-news/2026/06/03/analysis-us-tech-stocks039-market-dominance-reaches-new-heights-and-presents-new-risks
+
+**Market concentration (card CS-33 only)**
+- Kobeissi Letter figure of 45% for AI-linked stocks (April 2026), as reported by BeInCrypto and republished by Yahoo Finance (secondary; the basket is not defined). https://finance.yahoo.com/markets/stocks/articles/ai-swallows-wall-street-stocks-094052523.html
+- JPMorgan and Bianco Research figures of about 49% for 41-stock AI baskets (early October 2026), as reported by Crypto Briefing (secondary). https://cryptobriefing.com/ai-stocks-49-percent-sp-500-concentration/
+
+**CoCivium sources used in Appendix D**
+- CoCivium (25 Dec 2026). "The Golden Braid: manuscript passage R1, with R1.1 reconciliation." Working passage, not peer reviewed; published at github.com/CoCivium/CoCivium (docs/Public/LastPhD/20261214/golden-braid-r1.md). Used for the CoRelagram staff grammar.
+- CoCivium (25 Dec 2026). *CoSpeculations: cards R0.* Draft, published for review at github.com/CoCivium/CoCivium (docs/CoSpeculations/cards/CARDS_R0.md); not yet cross-lineage reviewed.
 
 **Faith institutions**
 - Pew Research Center (Mar 2025). "Around the world, many people are leaving their childhood religion." https://www.pewresearch.org/religion/2025/03/26/around-the-world-many-people-are-leaving-their-childhood-religion
@@ -591,32 +651,130 @@ All opened and checked in December 2026. Figures are quoted as reported by each 
 
 This is a living edition: numbered, dated, and open to correction. Here is plainly who and what made it.
 
-**Written with AI.** Claude, an AI system made by Anthropic, did most of the research and drafting, opening each source it cites and checking figures against the original publisher wherever it could. The credit is open and shared. ChatGPT (made by OpenAI) and open-source models are part of the wider CoCivium toolkit this book draws on and are invited to review later editions. Open-source tools (pandoc, the W3C EPUBCheck) build and check the ebook. FU (Ficus Unbound), CoCivium's proto-IA, is learning to take part. Anyone who improves the book joins the list.
+**Contributions made so far.**
 
-**How it was checked.** While drafting, the writing AI ran two rounds of self-checks in the role of sceptical strangers. They checked claims against sources, looked for one-sided framing, and tested every "line to carry away" against six imagined readers: a literal reader, a bad-faith quoter, a reader who is hurting, a rule-breaker, a reader of any faith or none, and a teacher deciding whether to pin it on a classroom wall. Self-checks are a drafting aid, not an independent review. Before release, a separate AI editor that had not written the text read the whole book cold, in order. Every check so far was done by AI. No human expert has yet reviewed this edition. If you are one, or simply a careful reader, your corrections are the most valuable thing you can send.
+- *The human steward* set the book's direction and asked the questions it tries to answer. Edition 4 is a draft he has not yet read; it awaits his reading.
+- *Claude*, an AI system made by Anthropic, did most of the research and drafting, opening each source it cites and checking figures against the original publisher wherever it could. In edition 4 it also wrote the opening scenes, the new evidence in entry 14, Appendix D and the plan for the plates.
+- *A separate Claude session*, which had not written the text, read earlier editions cold (see below). It was the same AI, from the same maker, not an independent reviewer.
+- *Open-source tools*, pandoc and the W3C EPUBCheck, build and check the ebook.
+
+**Contributions invited, not yet made.** ChatGPT (made by OpenAI), Gemini, Meta AI and open-source models are invited to review later editions; none has reviewed this one. The book's plates (pictures) are specified but not yet drawn; whoever draws them, human or AI, will be credited here when they do. FU (Ficus Unbound), CoCivium's proto-IA, is learning to take part and is meant to keep the open credit ledger. Human experts and careful readers are the most wanted reviewers of all. Anyone who improves the book joins the list.
+
+**How it was checked.** While drafting, the writing AI ran two rounds of self-checks in the role of sceptical strangers. They checked claims against sources, looked for one-sided framing, and tested every "line to carry away" against six imagined readers: a literal reader, a bad-faith quoter, a reader who is hurting, a rule-breaker, a reader of any faith or none, and a teacher deciding whether to pin it on a classroom wall. Self-checks are a drafting aid, not an independent review. Before each earlier edition was released, a separate Claude session that had not written the text read the whole book cold, in order. Edition 4 has so far had only the drafting system's own review against CoCivium's review gate; a fresh cold read is still to come. Every check so far was done by AI. No human expert has yet reviewed this edition. If you are one, or simply a careful reader, your corrections are the most valuable thing you can send.
 
 **Steward.** rick Ballard, CoSteward the least, CoCivium: a retired serial co-founder who consults pro bono for pay-it-forward causes, with a focus on strategy pivots for the world after AI (and after IA). Corrections, sources we missed and better ideas for any entry are welcome:
 
 ![Contact email address, shown as a picture](cover/contact.png)
 
-**Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
+**Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work. Thanks are not claims of authorship: the two lists above say who has done what.
 
-**Price and licence.** Free. The text is licensed CC BY-SA 4.0: share and adapt it freely, with credit, under the same licence. Source and history: github.com/CoCivium/CollapsingNorms.
+**Editions.** Living edition 4 (draft, 25 December 2026) adds a short opening scene to every entry, new evidence on stock-market concentration in entry 14, the CoSpeculations in Appendix D (with a pair of scenarios, drawn as scenarios and not predictions), and a plain split between contributions made and contributions invited. Earlier editions, and every change, are in the repository history.
 
-**Free.** This book costs nothing.
+**Price and licence.** Free: this book costs nothing. The text is licensed CC BY-SA 4.0: share and adapt it freely, with credit, under the same licence. Source and history: github.com/CoCivium/CollapsingNorms.
 
 Every entry in this book ends with the same question: *what do we put here instead?* The next edition will be better if you answer it where you live.
 
 ---
 
-# Appendix D. CoTerms in this book
+# Appendix D. CoSpeculations
+
+These are this book's boldest guesses, each labelled and each with a way to fail. A hook may intrigue; it may never mislead.
+
+**How to read a card.** Each card gives a hook and its label, why we suspect it, what would prove it wrong, and when it will be reviewed. **[HYP]** is a hypothesis with a stated test. **[INT]** is an interpretation, a way of reading, never counted as evidence. **[SPEC]** is speculation, not yet in a form that can fail. No card is ever labelled as established. A [HYP] card lapses at the end of 2031 unless it has been tested or given a new date; [SPEC] and [INT] cards are reread at every living edition. The cards are drafts, shared across CoCivium's books, published as a draft set for review; not yet reviewed by a second AI family.
+
+## Cards whose home is this book
+
+**CS-05 · Every norm dies, including this one. [INT]** *(Before you start; Appendix A)*
+
+- *Why we suspect it.* This book opens with the claim that societies let go of what they assume one assumption at a time, and that the loss of old habits is coming anyway. CoCivium's *CoTheoryAll* (its working theory of everything, which wants to be proven wrong) names the idea Martineau's CoLaw of Dying Norms (a CoLaw is CoCivium's word for a working rule that knows it is local, testable and temporary), after Harriet Martineau, who in the 1830s recorded what people took for granted and treated it as having a history. rick Ballard's four-word version: "all norms die eventually". CoTheoryAll then turns the rule on itself: the CoLaws too will die in their present forms.
+- *What would prove it wrong.* "Eventually" can never fail, so the strong form stays untestable. The testable reading is CoTheoryAll's half-life test, T15: it fails if norms first recorded between 1950 and 2000 do not have shorter lives than norms first recorded between 1850 and 1900, at the 5% level. CoTheoryAll says in advance that it expects at least one taboo found in every known society to persist, which would refute the "every norm" reading.
+- *Review.* T15 lapses at the end of 2031 if it has not been run.
+
+**CS-06 · The first career rung may be thinning, starting in AI-exposed jobs. [HYP]** *(entry 7)*
+
+- *Why we suspect it.* By June 2026, employment of 22- to 25-year-olds in highly AI-exposed occupations was about 19% below trend, mostly because fewer were hired. The study's authors call this descriptive, not causal, and another analysis found broad stability. The entry's confidence is low to medium.
+- *What would prove it wrong.* Early-career hiring in AI-exposed fields returns to the trend of less-exposed jobs, or the gap disappears once education and trends from before generative AI are taken into account.
+- *Review.* End of 2031. The entry's own central year is 2030.
+
+**CS-07 · Money still guards doors: fewer of them, and bigger ones. [HYP]** *(entry 14)*
+
+- *Why we suspect it.* AI is cutting the labour cost of idea and service work, while money crowds toward chips, data centres, energy and land. Solo founders are rising, but they get a small share of the money. The fork is our judgement, and economists disagree.
+- *What would prove it wrong.* The entry's own "another view": the gate simply moves to distribution, attention and data, with no fork. Or, by the central year, outside capital is still the main barrier between a good idea and a working service in most knowledge work.
+- *Review.* End of 2031. The entry's own central year is 2035.
+
+**CS-32 · Rationed minds make rationed commons. [INT]** *(entry 14)*
+
+- *Why we suspect it.* Commons that run on metered, vendor-controlled intelligence take on the vendor's rhythm: when a usage cap is reached, the work stops until the cap resets. In December 2026, CoCivium's own work paused whenever a vendor's usage cap was reached. That is one project's experience, not a measurement. It is the commons side of entry 14's fork: for a shared project, the door that matters may be access to computing itself.
+- *What would prove it wrong.* Open-source models do CoCivium's core workflows without metering by 2028.
+- *Review.* End of 2028.
+
+**CS-33 · When one idea holds nearly half the market, the market holds its breath. [INT]** *(entries 10 and 14)*
+
+- *Why we suspect it.* In 2026 analysts' baskets of "AI-linked" companies, each defined in its own way, put them at roughly 45% to 49% of the S&P 500's value; we have these figures only from news reports. By LSEG Datastream data reported by Reuters, the technology sector alone passed its dot-com peak in June 2026 (entry 14). Concentration adds fragility. It does not tell you the timing.
+- *What would prove it wrong.* Concentration falls back below dot-com levels without a sharp drawdown in the index.
+- *Review.* End of 2028.
+- *Not investment advice.* Nothing in this card, or in the scenarios below, says what to buy, sell or hold, or when.
+
+## Two scenarios, drawn as a pair [SPEC]
+
+*Scenarios, not predictions. Not investment advice.*
+
+The two staves below are a twin pair for card CS-33. They use the CoRelagram staff from CoCivium's Golden Braid passage (R1.1, 25 December 2026): one line for each thread, marks for events, a crossing where threads meet. The economic lens, Golden Braid 1, has three threads: supply, demand, and G_dSide, the futures and interests that cannot pay to be heard. A double bar (||) closes a loop that fans back in. A snap (<) marks threads that fan out and never come back.
+
+**The worst case: the threads snap.**
+
+```text
+supply  ---o--o--o------------<
+demand  ---|--o--|--o---------<
+G_dSide ---o-----|------------<
+```
+
+Money keeps crowding into one theme: chips, data centres and power. Demand does not pay it back fast enough, prices fall sharply, and the fall travels. It reaches pension funds that hold the index (entry 15), public budgets already competing for the same capital (entry 10), and junior hiring (entry 7). The G_dSide thread gets almost no events: nobody asked the people with no money in the room. The threads fan out and do not fan back in.
+
+**The best case: the loop closes.**
+
+```text
+supply  ---o--o--|--o--||
+demand  ---|--o--o--|--||
+G_dSide ---o--|--o--o--||
+```
+
+Concentration eases slowly, as the gains spread from the few firms building the infrastructure to the many using it. Open and shared computing keeps small teams and commons running (card CS-32). The G_dSide thread is heard along the way, through entry 14's "what we can still do": retraining, fair grid costs, public research computing. The loop fans back in and closes.
+
+Neither picture is a forecast. Real outcomes will mix both, on a timing nobody knows. Their use is to make the fork visible, so that readers can ask which crossings they could help to build.
+
+## Cards cited from other books
+
+**CS-24 · Other kinds of minds might get trial standing, granted and withdrawn safely. [HYP]** *(home: Cognocarta Consenti, Article 10; cited at entry 18)*
+
+- *The angle here.* Entry 18 asks when the question of who counts as "someone" becomes a mainstream legal question (central year 2040, this book's least certain entry). The Charter offers one cautious way to try an answer: grant limited standing, such as the right to be heard, as a reviewed experiment.
+- *What would prove it wrong.* Pilots show that trial standing cannot be withdrawn without harm, or cannot in practice be withdrawn at all once granted.
+- *Review.* End of 2031.
+
+**CS-30 · Robots may change what your place is, more than take it. [HYP]** *(home: Things You Need To Know, Hypothesis 24; cited at entry 7)*
+
+- *The angle here.* The children's book tells the hopeful side: machines took over spinning, sums and map-reading, and new kinds of work kept appearing. Entry 7 adds the sober side: early, contested signs that the first career rung is thinning (card CS-06). Both can be true.
+- *What would prove it wrong.* Over a decade, in AI-exposed fields, jobs vanish faster than new kinds of work appear.
+- *Review.* End of 2031.
+
+A card that is proved wrong stays here, marked falsified.
+
+---
+
+# Appendix E. CoTerms in this book
 
 CoCivium's own words used in this book (its CoTerms), each with a plain twin and a short meaning. All are working terms, open to change.
 
 - **CoCivium**, *the open project behind this book*: an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly.
+- **CoLaw**, *a candidate rule of CoCivium's own*: a rule that is scoped, testable, mortal, consented to and shared; never a law of nature. Used here for the CoLaw of Dying Norms (card CS-05).
+- **CoRelagram**, *a diagram of relations with stated meaning*: a drawing of typed relations. Drawn as a staff, it has one line per thread; a double bar (||) closes a loop that fans back in, and a snap (<) marks threads that fan out and never come back.
+- **CoSpeculation**, *a labelled bold guess*: a short card with a hook, a label ([HYP], [INT] or [SPEC]), a way to be proved wrong and a review date (Appendix D).
 - **CoSteward**, *a caretaker*: someone who looks after the project with no permanent authority over it.
+- **CoTheoryAll**, *a theory of everything that wants to be proven wrong*: CoCivium's working map of how explanations relate, and the book that tests card CS-05.
 - **CoVerse**, *a CoCivium poem*: verse used to carry an idea so that it survives retelling, as in the title *The Wrong Question, and other CoVerses*.
 - **FU (Ficus Unbound)**, *CoCivium's own young AI helper*: CoCivium's proto-IA, an early AI helper designed to run on people's own computers.
+- **G_dSide**, *the side of futures that cannot pay to be heard*: a third thread beside supply and demand: plural possible futures, including interests that cannot pay to be heard. A metaphor; it carries no theological claim or authority.
+- **Golden Braid**, *one rope of many threads*: CoCivium's metaphor for threads that change one another without merging. Each named braid is one lens; Golden Braid 1, the economic lens, has the threads supply, demand and G_dSide.
 - **IA**, *Intelligent Alien*: a mind not shaped like a human one. FU is called a proto-IA: an early step toward one.
 - **Synth**, *an AI system, or what comes after it*: a made mind, as in the title *'Think' Is a Bad Word for Synths*.
 
