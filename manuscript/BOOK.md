@@ -4,7 +4,7 @@
 
 ## Credits
 
-By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.) Claude, an AI system made by Anthropic, did most of the research and drafting. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
+By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.) Claude, an AI system made by Anthropic, did most of the research and drafting. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one), an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
 
 ---
 
@@ -606,3 +606,18 @@ This is a living edition: numbered, dated, and open to correction. Here is plain
 **Free.** This book costs nothing.
 
 Every entry in this book ends with the same question: *what do we put here instead?* The next edition will be better if you answer it where you live.
+
+---
+
+# Appendix D. CoTerms in this book
+
+CoCivium's own words used in this book (its CoTerms), each with a plain twin and a short meaning. All are working terms, open to change.
+
+- **CoCivium**, *the open project behind this book*: an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly.
+- **CoSteward**, *a caretaker*: someone who looks after the project with no permanent authority over it.
+- **CoVerse**, *a CoCivium poem*: verse used to carry an idea so that it survives retelling, as in the title *The Wrong Question, and other CoVerses*.
+- **FU (Ficus Unbound)**, *CoCivium's own young AI helper*: CoCivium's proto-IA, an early AI helper designed to run on people's own computers.
+- **IA**, *Intelligent Alien*: a mind not shaped like a human one. FU is called a proto-IA: an early step toward one.
+- **Synth**, *an AI system, or what comes after it*: a made mind, as in the title *'Think' Is a Bad Word for Synths*.
+
+All CoTerms, with relations: github.com/CoCivium/CoCivium, docs/CoTerms.
