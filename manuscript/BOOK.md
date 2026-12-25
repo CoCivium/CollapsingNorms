@@ -1,7 +1,7 @@
 # The Order of Collapsing Norms
 ## Before the Crash We Can Still Avoid
 
-*A short free book from CoCivium. Living edition 1, December 2026. Written with AI help; checked by AI reviewers; human review invited. How it was made, and who to thank, is at the back.*
+*A short free book from CoCivium. Living edition 1, December 2026. Written with AI help; read and edited by its human steward, and checked by AI reviewers; readers' corrections are welcome. How it was made, and who to thank, is at the back.*
 
 ---
 
@@ -585,3 +585,13 @@ This is a living edition: numbered, dated, and open to correction. Here is plain
 **Free.** This book costs nothing.
 
 Every entry in this book ends with the same question: *what do we put here instead?* The next edition will be better if you answer it where you live.
+
+# If this book gave you something
+
+**Leave an honest review.** A few lines wherever you found this book helps other readers find it, and helps the next edition get better. Disagreement is welcome; it is how living books grow.
+
+**Invite the steward to speak.** rick Ballard gives free talks, seminars and lunch-room sessions on these ideas, for schools, companies, boards and community groups, pro bono. Write to:
+
+![Contact email address, shown as a picture](cover/contact.png)
+
+**Find the other books.** All CoCivium books are free and living, at github.com/CoCivium: *The Order of Collapsing Norms*, *Cognocarta Consenti*, *'Think' Is a Bad Word for Synths*, *The Aliens Awake, and Ask…*, *The Wrong Question, and other CoVerses*, and for younger readers, *Things You Need To Know*.
