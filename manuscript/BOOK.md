@@ -6,7 +6,7 @@
 
 By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
 
-**Who made this edition.** The human steward set the book's direction; this draft has not yet been read by him and awaits his reading. Claude, an AI system made by Anthropic, did most of the research and drafting. Earlier editions were read cold by a separate Claude session that had not written the text; so far this draft has had only the drafting system's own review. Every review so far has been by Claude. Open-source tools (pandoc, the W3C EPUBCheck) build and check the ebook. No human expert, and no AI from another maker, has reviewed it yet.
+**Who made this edition.** The human steward set the book's direction; he has read every edition, this draft included. Claude, an AI system made by Anthropic, did most of the research and drafting. Earlier editions were read cold by a separate Claude session that had not written the text; so far this draft has had only the drafting system's own review. Every review so far has been by Claude. Open-source tools (pandoc, the W3C EPUBCheck) build and check the ebook. No human expert, and no AI from another maker, has reviewed it yet.
 
 **Who is thanked, and invited.** Thanks also go to ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one), an early AI helper designed to run on people's own computers. Thanking them is not a claim that they wrote this edition. They are invited to review and improve the next one, and each contribution, once made, goes into an open credit ledger that FU is meant to keep. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we stand, especially those CoCivium drew on over 26.5+ years of research and development; and to those still to come.
 
@@ -653,7 +653,7 @@ This is a living edition: numbered, dated, and open to correction. Here is plain
 
 **Contributions made so far.**
 
-- *The human steward* set the book's direction and asked the questions it tries to answer. Edition 4 is a draft he has not yet read; it awaits his reading.
+- *The human steward* set the book's direction and asked the questions it tries to answer. Edition 4 is a draft; he has read it, as he has every edition.
 - *Claude*, an AI system made by Anthropic, did most of the research and drafting, opening each source it cites and checking figures against the original publisher wherever it could. In edition 4 it also wrote the opening scenes, the new evidence in entry 14, Appendix D and the plan for the plates.
 - *A separate Claude session*, which had not written the text, read earlier editions cold (see below). It was the same AI, from the same maker, not an independent reviewer.
 - *Open-source tools*, pandoc and the W3C EPUBCheck, build and check the ebook.
