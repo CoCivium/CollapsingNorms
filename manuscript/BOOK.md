@@ -1,16 +1,36 @@
+# Reading paths
+
+Three ways through this book. Pick one; you can switch at any point.
+
+**15 minutes.** This path stands on its own.
+
+1. *Before you start* (3 minutes): what a norm is, and why collapse is usually quiet.
+2. Entry 1, *"A photo, video or voice is proof"* (2 minutes): a norm already failing in your pocket.
+3. Entry 12, *"Energy means fuel we dig up and burn"* (3 minutes): a norm failing in a way many people will welcome.
+4. *Appendix A. Summary table* (2 minutes): all twenty norms side by side, with their dates.
+5. *What we can still do together* (2 minutes): five habits that cut across every entry.
+
+Stop there and you have the book's argument. Norms fail one at a time. The gap between what we still expect and what is still true does the damage. A norm that breaks slowly can be replaced on purpose.
+
+**An evening.** The Foreword, *Before you start*, all twenty entries in order, *How authority falls* and *What we can still do together*. About an hour.
+
+**All of it.** Add the appendices: the table, the sources, how the book was made, the labelled guesses, the CoTerms, the living sources and a historical document. Each deep section opens with a "skip if…" line, so you can still pass over what you do not need.
+
+---
+
 # Foreword
 
-*A short free book from CoCivium. Living edition 4, draft of 25 December 2026. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
+*A short free book from CoCivium. Living edition 5, draft of 26 December 2026. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
 
 ## Credits
 
 By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
 
-**Who made this edition.** The human steward set the book's direction; he has read every edition, this draft included. Claude, an AI system made by Anthropic, did most of the research and drafting. Earlier editions were read cold by a separate Claude session that had not written the text; so far this draft has had only the drafting system's own review. Every review so far has been by Claude. Open-source tools (pandoc, the W3C EPUBCheck) build and check the ebook. No human expert, and no AI from another maker, has reviewed it yet.
+**Who made this edition.** The human steward set the book's direction; he has read every edition up to edition 4. Claude, an AI system made by Anthropic, did most of the research and drafting. Earlier editions were read cold by separate Claude sessions that had not written the text; so far this draft has had only the drafting session's own review. Every review so far has been by Claude. Open-source tools (pandoc, the W3C EPUBCheck) build and check the ebook. No human expert, and no AI from another maker, has reviewed it yet.
 
 **Who is thanked, and invited.** Thanks also go to ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one), an early AI helper designed to run on people's own computers. Thanking them is not a claim that they wrote this edition. They are invited to review and improve the next one, and each contribution, once made, goes into an open credit ledger that FU is meant to keep. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we stand, especially those CoCivium drew on over 26.5+ years of research and development; and to those still to come.
 
-The full record of who did what is in Appendix C.
+The full record of who did what, and who has reviewed and read the book, is in Appendix C.
 
 ---
 
@@ -22,7 +42,7 @@ Nothing crashed. No building fell. But a rule you had relied on all your life, *
 
 Most of us picture collapse as one bad day. A crash, a war, a blackout. That picture leaves out most of the story, and what it leaves out matters.
 
-Researchers still argue about how fast societies fall: some cases look sudden, others slow. But in daily life, the damage usually builds quietly. Societies let go of what they *assume*, one assumption at a time. A "norm" is something nearly everyone counts on without thinking: that a photo is proof, that a degree leads to a job, that a full-time wage buys a home, that someone will answer when you call for an ambulance. When a norm fails, people do not stop believing in it at once. They hold on. They plan their lives around it. They blame each other when it stops working. That gap, between what we still expect and what is still true, is where most of the damage happens.
+Researchers still argue about how fast societies fall: some cases look sudden, others slow. But in daily life, the damage usually builds quietly. Societies let go of what they *assume*, one assumption at a time. A "norm" is something nearly everyone counts on without thinking. We assume that a photo is proof and that a degree leads to a job. We assume that a full-time wage buys a home, and that someone will answer when we call for an ambulance. When a norm fails, people do not stop believing in it at once. They hold on. They plan their lives around it. They blame each other when it stops working. That gap, between what we still expect and what is still true, is where most of the damage happens.
 
 This book lists twenty norms that are breaking or may break, in a rough order. For each one we give a date range, not a prophecy: the earliest it could plausibly fail, a central guess, and a late guess. We show the evidence and say how sure we are. Some of these norms are already failing. Some may never fail if we act. One of them, the idea that energy must come from fuel we dig up and burn, is failing in a way many people will welcome.
 
@@ -39,6 +59,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 ---
 
 # 1. "A photo, video or voice is proof"
+
+*Skip if…* you already check where a clip came from before you believe it, or dismiss it.
 
 *A clip of a politician saying something cruel spreads before breakfast. By lunch it is shown to be fake. By dinner, a real recording of something else he said is being waved away as fake too.*
 
@@ -61,6 +83,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 2. "Take-home work shows what a student learned"
 
+*Skip if…* you are not a student, a parent or a teacher, and homework has not crossed your mind in years.
+
 *A teacher reads a flawless essay and cannot tell whose thinking is in it: the student's, a tool's, or a mix she has no way to see.*
 
 - **Category:** Schooling
@@ -82,6 +106,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 3. "We share one trusted set of facts"
 
+*Skip if…* you want to stay with money, homes and care; this entry is about trust in news.
+
 *Two neighbours watch the same flood on different feeds. One sees a disaster; the other is told it is staged. They are standing in the same wet street.*
 
 - **Category:** Truth and media
@@ -91,7 +117,7 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Date range:** Earliest 2015 / Central 2028 / Late 2035. *Already weak.* "Earliest" marks the mid-2010s, when many countries saw sharp splits in trust; it is not tied to any one event. "Central" means the point where, in most surveyed countries, no news source is trusted by most people on both sides of their main political divide.
 - **Evidence:**
   - Trust in news is 40% across markets in the Reuters Institute *Digital News Report 2025*, stable for three years. 40% say they sometimes or often avoid the news, up from 29% in 2017. Across all markets, 44% of 18–24s say social or video platforms are their main news source. 7% use AI chatbots for news weekly (15% of under-25s).
-  - The *2026 Edelman Trust Barometer* (nearly 34,000 people, 28 countries) found seven in ten are unwilling or hesitant to trust people with different values, backgrounds or information sources, and nearly seven in ten fear leaders deliberately mislead the public.
+  - The *2026 Edelman Trust Barometer* (nearly 34,000 people, 28 countries) found seven in ten are unwilling or hesitant to trust people with different values, backgrounds or information sources. Nearly seven in ten fear leaders deliberately mislead the public.
   - **Another view:** trust in news has been *stable*, not falling, for three years in the Reuters data. That suggests a low floor rather than a free fall.
 - **Confidence:** Medium. The direction is clear; the "breaking point" is a judgement.
 - **What would push it later:** Local news that people can check against their own street; public-service media trusted across divides; AI tools that cite sources clearly.
@@ -102,6 +128,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 4. "The climate stays within the range we built for"
 
+*Skip if…* you know the climate figures well; Appendix A gives this entry's dates.
+
 *A storm drain built for the rain of 1975 meets the rain of 2025. The engineers did nothing wrong. The weather they designed for has moved.*
 
 - **Category:** Energy and climate adaptation
@@ -111,7 +139,7 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Date range (long-term average passing 1.5 °C):** Earliest 2027 / Central 2030 / Late 2035. *Already crossed for a single year*, not yet for the long-term average.
 - **Evidence:**
   - WMO's *State of the Global Climate 2024*: 2024 was about 1.55 °C (± 0.13 °C) above the 1850–1900 average, likely the first calendar year above 1.5 °C. Long-term warming was estimated at 1.34–1.41 °C. WMO stresses that one year above 1.5 °C does not mean the Paris goals are out of reach.
-  - WMO's *Global Annual to Decadal Climate Update (2025–2029)* gives a 70% chance that the five-year average for 2025–2029 exceeds 1.5 °C, an 86% chance that at least one of those years does, and an 80% chance that at least one year beats 2024. WMO also notes that long-term warming averaged over decades remains below 1.5 °C for now.
+  - WMO's *Global Annual to Decadal Climate Update (2025–2029)* gives a 70% chance that the five-year average for 2025–2029 exceeds 1.5 °C. It gives an 86% chance that at least one of those years does, and an 80% chance that at least one year beats 2024. WMO also notes that long-term warming averaged over decades remains below 1.5 °C for now.
   - Two independent estimates point to around 2029–2030 for the long-term crossing, using different methods. The *Indicators of Global Climate Change 2025* update (Forster and colleagues, *Earth System Science Data*, 2026) puts human-caused warming at 1.37 °C in 2025, rising by about 0.27 °C per decade. Copernicus (October 2026) estimates long-term warming at about 1.44 °C and, by simple straight-line extrapolation, reaches 1.5 °C in 2029; it stresses that this is not a prediction.
   - The *Global Tipping Points Report 2025* (University of Exeter and partners, reported by Stockholm Resilience Centre) says warm-water coral reefs are now passing their tipping point, with widespread dieback; small refuges may survive.
   - IPCC AR6 Synthesis Report (2023): "Some tropical, coastal, polar and mountain ecosystems have reached hard adaptation limits," and "the choices and actions implemented in this decade will have impacts now and for thousands of years" (both high confidence).
@@ -124,6 +152,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 5. "Elections and courts keep power in check on their own"
 
+*Skip if…* you would rather stay with daily life; this entry is about institutions and the indices that measure them.
+
 *A polling station opens at seven because volunteers arrived at six, a clerk checked the rolls, and a judge stands ready to hear a complaint. None of that happens by itself.*
 
 - **Category:** Democratic institutions
@@ -132,10 +162,10 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Knocks over next:** Fair handling of every later stress: debt choices (10), migration (19), personhood questions (18).
 - **Date range:** Earliest 2015 / Central 2030 / Late 2045. *Strained in many places.* "Central" means the point where, among countries that were democracies in 2015, decline rather than stability has become the usual experience. This is a judgement, and the measures below disagree, so we hold it loosely.
 - **Evidence:**
-  - The V-Dem Institute's *Democracy Report 2026* finds 74% of the world's people, about six billion, live in autocracies; 7% (about 0.6 billion) live in liberal democracies; and for the average person, democracy is back to 1978 levels.
+  - The V-Dem Institute's *Democracy Report 2026* finds 74% of the world's people, about six billion, live in autocracies. Only 7% (about 0.6 billion) live in liberal democracies. For the average person, democracy is back to 1978 levels.
   - The same report lists 44 countries, nearly a quarter of the world's nations, as autocratising in 2025. Six of the ten new cases are in Europe and North America, some of them long-established democracies.
   - The OECD Trust Survey (2024 results) found 39% of people had high or moderately high trust in their national government and 44% low or no trust.
-  - **Another view:** V-Dem also counts 18 countries (about 10%) democratising, and ten of them are "U-turns" where decline was halted and reversed. Change runs both ways. Some political scientists (for example Little and Meng, 2024) argue that indices built on expert judgement overstate the decline, and that objective measures such as how often incumbents lose elections show little sign of global democratic decline over the last decade.
+  - **Another view:** V-Dem also counts 18 countries (about 10%) democratising, and ten of them are "U-turns" where decline was halted and reversed. Change runs both ways. Some political scientists (for example Little and Meng, 2024) argue that indices built on expert judgement overstate the decline. They add that objective measures, such as how often incumbents lose elections, show little sign of global democratic decline over the last decade.
 - **Confidence:** Low-medium on timing and size; medium that the old assumption ("it runs itself") no longer holds.
 - **What would push it later:** Strong local civic groups, independent election bodies, public-interest journalism, and citizens' assemblies that give people a real say between elections.
 - **What we can still do:** Treat democracy as daily practice, not a machine that runs itself. Join a local board. Serve as a poll worker. Support rules that apply the same way whoever is in power.
@@ -145,15 +175,17 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 6. "Most people own a home by their thirties"
 
+*Skip if…* housing is not a worry for you or anyone you advise.
+
 *A nurse and an electrician, both thirty-four and both working full time, do the mortgage sums again at her parents' kitchen table.*
 
 - **Category:** Housing
 - **The norm:** Work steadily and you will own a home by your thirties, as your parents did.
 - **Place in the order:** Sixth. Already failing for younger cohorts in many rich countries.
 - **Knocks over next:** Family formation (16), retirement security (15, since homes are many people's main pension), and trust that effort is rewarded (5).
-- **Date range:** Earliest 2010 / Central 2030 / Late 2040. *Already breaking in many rich countries.* "Central" means the point where, across most OECD countries, fewer than half of people in their thirties own their home. In some countries long-term renting has always been common, so this norm was never universal: in Germany, for example, 52.8% of people lived in rented homes in 2025, the highest share in the EU (Destatis, using EU data).
+- **Date range:** Earliest 2010 / Central 2030 / Late 2040. *Already breaking in many rich countries.* "Central" means the point where, across most OECD countries, fewer than half of people in their thirties own their home. In some countries long-term renting has always been common, so this norm was never universal. In Germany, for example, 52.8% of people lived in rented homes in 2025, the highest share in the EU (Destatis, using EU data).
 - **Evidence:**
-  - OECD *Employment Outlook 2025* (chapter 2): between roughly the mid-1990s and the latest pre-COVID year, the share of people in their thirties who own their main home fell in 17 of 24 OECD countries, with falls of more than 15 percentage points in Ireland, Greece, the United Kingdom, Spain and Australia. It did *not* fall in the other seven, so this is not universal.
+  - OECD *Employment Outlook 2025* (chapter 2): between roughly the mid-1990s and the latest pre-COVID year, the share of people in their thirties who own their main home fell in 17 of 24 OECD countries. The falls were more than 15 percentage points in Ireland, Greece, the United Kingdom, Spain and Australia. It did *not* fall in the other seven, so this is not universal.
   - News reports of OECD data (Euronews, September 2026) add that in Slovakia, Czechia and Poland ownership among people in their thirties rose sharply over the same period. We could not open the OECD tables behind these country figures.
   - IMF *Finance & Development* (2024): over the past decade real home costs across OECD countries rose 37%, and prices rose 16% relative to incomes on average.
   - Statistics Canada (*The Daily*, 6 May 2026): adjusted ownership for ages 25–39 was 55.9% for baby boomers (1991), 56.2% for Gen-X (2006) and 49.9% for millennials (2021). 16.3% of millennials aged 25–39 lived with a parent, nearly double the boomer rate.
@@ -166,6 +198,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 7. "Entry-level jobs are the ladder into a career"
 
+*Skip if…* you are not starting out in work, and you do not advise anyone who is.
+
 *A graduate sends out sixty applications for junior roles. Some of the work those roles used to teach is now done by a tool the employer pays for by the month.*
 
 - **Category:** Work and income
@@ -174,9 +208,9 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Knocks over next:** Value of degrees (feeding back into 2), home buying (6), household formation (16), and trust in the system among young adults (5).
 - **Date range:** Earliest 2024 / Central 2030 / Late 2038. *Early signs, contested.* "Central" means the point where early-career hiring in many office and professional fields is clearly and lastingly below past levels.
 - **Evidence:**
-  - Stanford Digital Economy Lab ("Canaries in the Coal Mine?", August 2026 revision): by June 2026, employment of 22–25-year-olds in highly AI-exposed occupations was about 19% below where it would be had it tracked less-exposed jobs, up from 15% in the previous year's data. Experienced workers show no such gap. The change mostly comes from less *hiring* of young people, not more firing. The authors call these results descriptive, not causal: the gaps shrink once education is taken into account, some trends started before generative AI, and the gaps are larger in their payroll data than in national surveys.
+  - Stanford Digital Economy Lab ("Canaries in the Coal Mine?", August 2026 revision): by June 2026, employment of 22–25-year-olds in highly AI-exposed occupations was about 19% below where it would be had it tracked less-exposed jobs. In the previous year's data the gap was 15%. Experienced workers show no such gap. The change mostly comes from less *hiring* of young people, not more firing. The authors call these results descriptive, not causal. The gaps shrink once education is taken into account, some trends started before generative AI, and the gaps are larger in their payroll data than in national surveys.
   - ILO (2025 update): one in four workers worldwide is in a job with some exposure to generative AI; the ILO expects most jobs to be transformed rather than made redundant.
-  - **Another view:** Brookings and the Budget Lab at Yale (October 2025) found the labour market "characterized broadly by stability, rather than disruption" in the 33 months after ChatGPT's release, and that the shifts they measured began before it. They note early-career effects could be real, but that a weaker labour market could also explain them.
+  - **Another view:** Brookings and the Budget Lab at Yale (October 2025) found the labour market "characterized broadly by stability, rather than disruption" in the 33 months after ChatGPT's release. The shifts they measured began before it. They note early-career effects could be real, but that a weaker labour market could also explain them.
 - **Confidence:** Low-medium. Direction for young workers in some fields is visible; size and spread are uncertain. The labelled guess built on this entry is card CS-06 in Appendix D.
 - **What would push it later:** Firms choosing to keep training pipelines; AI used to augment rather than replace junior work; strong overall labour demand.
 - **What we can still do:** Fund apprenticeships and paid trainee roles that pair juniors with AI tools *and* with mentors. Count training as an investment in tax and accounting rules. Track early-career hiring openly so we see change early.
@@ -185,6 +219,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 ---
 
 # 8. "Friendship and community happen by themselves"
+
+*Skip if…* you want only the entries with hard numbers; this one is about loneliness and AI companions.
 
 *An old man in a busy city goes four days without speaking to anyone. Nobody decided this. The bank branch closed, the bus route changed, the club ran out of volunteers.*
 
@@ -195,7 +231,7 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Date range:** Earliest 2010 / Central 2032 / Late 2045. *Already breaking*; timing of a "tipping" year is a weak judgement. "Central" means the point where most communities need planned, funded effort just to keep loneliness from rising.
 - **Evidence:**
   - WHO Commission on Social Connection (June 2025): about 1 in 6 people worldwide are affected by loneliness, linked to more than 871,000 deaths a year (about 100 an hour). Rates are about 24% in low-income countries versus 11% in high-income countries; 17–21% of people aged 13–29 report loneliness.
-  - Common Sense Media (July 2025): 72% of US teens aged 13–17 had used AI companions at least once, and over half use them at least a few times a month; about one in three found those conversations as satisfying as, or more than, talking with real-life friends. But the same survey reports that 80% put real friendships first.
+  - Common Sense Media (July 2025): 72% of US teens aged 13–17 had used AI companions at least once, and over half use them at least a few times a month. About one in three found those conversations as satisfying as, or more than, talking with real-life friends. But the same survey reports that 80% put real friendships first.
 - **Confidence:** Low-medium on timing; high that loneliness is a large health issue.
 - **What would push it later:** Shared spaces that are free to use (libraries, parks, community halls), and design choices in apps that send people *toward* each other.
 - **What we can still do:** Plan for connection the way we plan for roads. Fund the places and people (volunteers, coaches, hosts) that bring others together. As WHO suggests: reach out to a friend, greet a neighbour, put the phone away in conversation, join or start a group.
@@ -204,6 +240,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 ---
 
 # 9. "Any home can be insured at a price people can pay"
+
+*Skip if…* you do not own or rent in a place exposed to floods, fire or storms.
 
 *The renewal letter arrives: the insurer is leaving the postcode. The house has not changed. The map of risk around it has.*
 
@@ -225,6 +263,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 10. "Governments can always borrow more at low cost"
 
+*Skip if…* public finance is not for you today; entry 14 picks up the same money thread.
+
 *Every government budget carries one quiet line: interest on what was borrowed before. When that line grows, everything else on the page is squeezed.*
 
 - **Category:** Money and debt
@@ -234,7 +274,7 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Date range (when many large economies face forced trade-offs because of borrowing costs):** Earliest 2027 / Central 2032 / Late 2042. *Strain building.*
 - **Evidence:**
   - IMF *Fiscal Monitor* (April 2026): global government debt was nearly 94% of GDP in 2025 and is projected to reach 100% by 2029, a level last seen after the Second World War. A severe "debt-at-risk" outcome three years ahead is near 117% of GDP.
-  - Institute of International Finance (*Global Debt Monitor*, 8 December 2026): total global debt (public and private) rose by more than USD 16 trillion in the first three quarters of 2026 to a record USD 372 trillion. A Reuters report of the same data (8 December 2026) adds that global debt is nearly 311% of GDP, government debt 95.1% of GDP, and that long-term government repayments top USD 10 trillion in 2027, as "governments and AI-related companies compete for capital" (see 14). These three figures come from the wire report; the IIF's full report is for members only.
+  - Institute of International Finance (*Global Debt Monitor*, 8 December 2026): total global debt (public and private) rose by more than USD 16 trillion in the first three quarters of 2026. It reached a record USD 372 trillion. A Reuters report of the same data (8 December 2026) adds that global debt is nearly 311% of GDP, and government debt 95.1% of GDP. It reports that long-term government repayments top USD 10 trillion in 2027, as "governments and AI-related companies compete for capital" (see 14). These three figures come from the wire report; the IIF's full report is for members only.
   - **Another view:** Many economists argue high debt can be sustainable while growth exceeds interest rates and debt is in a country's own currency. Some countries have carried very high debt for decades without crisis. The danger depends on interest rates, growth and trust, not on one threshold.
 - **Confidence:** Low-medium on timing. High that the cushion is thinner than before.
 - **What would push it later:** Stronger growth (including from productivity gains), lower interest rates, gradual and fair fiscal adjustment.
@@ -245,6 +285,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 11. "A nurse or doctor will be there when you need one"
 
+*Skip if…* you want to skip health systems; Appendix A gives this entry's dates.
+
 *At two in the morning a mother rings the clinic line. In one country a recording says the wait is three hours. In another there is no line to ring.*
 
 - **Category:** Health systems
@@ -254,10 +296,10 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Date range:** Earliest 2020 / Central 2033 / Late 2045. *Breaking in many places.* "Central" means the point where timely care is routinely out of reach for many people in middle- and high-income countries, not only in low-income ones.
 - **Evidence:**
   - WHO projects a shortfall of 11 million health workers by 2030, mostly in low- and lower-middle-income countries.
-  - WHO *State of the World's Nursing 2025*: the global nursing workforce grew to 29.8 million (2023); the shortage fell from 6.2 million (2020) to 5.8 million (2023) and is projected to reach 4.1 million by 2030. About 78% of nurses are in countries holding 49% of the world's people.
+  - WHO *State of the World's Nursing 2025*: the global nursing workforce grew to 29.8 million (2023). The shortage fell from 6.2 million (2020) to 5.8 million (2023) and is projected to reach 4.1 million by 2030. About 78% of nurses are in countries holding 49% of the world's people.
   - OECD (*Health at a Glance 2025*): public health spending across OECD countries is set to rise on average by 1.5% of GDP by 2045, driven by technology, expectations and ageing.
   - **Another view:** the nursing gap is *shrinking* globally. The problem is uneven distribution more than total collapse.
-  - OECD (*Health at a Glance 2025*, waiting times): in rich countries the picture is uneven. In 2024 the share of cataract patients waiting more than three months ranged from under 20% in Poland and Hungary to over 70% in Finland and Norway (the OECD notes Norway's figure is overstated by how it is measured). Median waits for a hip replacement ranged from 67 days in Sweden and Spain to 667 days in Slovenia. Most countries are back near pre-pandemic waits; for hip surgery, more countries are above them. Poland cut waits sharply after funding these operations.
+  - OECD (*Health at a Glance 2025*, waiting times): in rich countries the picture is uneven. In 2024 the share of cataract patients waiting more than three months ranged from under 20% in Poland and Hungary to over 70% in Finland and Norway. The OECD notes that Norway's figure is overstated by how it is measured. Median waits for a hip replacement ranged from 67 days in Sweden and Spain to 667 days in Slovenia. Most countries are back near pre-pandemic waits; for hip surgery, more countries are above them. Poland cut waits sharply after funding these operations.
   - *Gap still open:* we did not obtain OECD projections of health-worker shortages in rich countries.
 - **Confidence:** Medium for low-income countries; low-medium for rich countries (waits are long in some, short in others).
 - **What would push it later:** Training more health workers in the places that need them; fair international recruitment; good use of AI and remote care to extend skilled staff.
@@ -268,19 +310,21 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 12. "Energy means fuel we dig up and burn"
 
+*Skip if…* you already follow the switch to renewable power closely. Otherwise, read it: it is the most hopeful entry.
+
 *A farmer leases a field to a solar company and earns more from sunlight than from wheat. Two valleys over, a coal town loses its biggest employer.*
 
 - **Category:** Energy and climate adaptation
 - **The norm:** Power comes from coal, oil and gas, delivered by big central systems.
 - **Place in the order:** Twelfth. This is a norm whose collapse many will welcome, but the change still causes strain for workers, regions and grids.
 - **Knocks over next:** Jobs and tax bases in fossil-fuel regions; the shape of electricity grids; how much AI growth the grid can carry.
-- **Date range:** Earliest 2023 / Central 2032 / Late 2045. *Breaking now in new electricity supply.* "Earliest" marks the point already reached, where most *new* power capacity is renewable. "Central" means the point where most electricity *generated* worldwide is non-fossil. Low-carbon sources were 43% in 2025 and grew faster than demand that year; if that continued, the halfway mark could come around 2030. We set the central year a little later, at 2032, to allow for slow grids and fast-rising demand, and moved the late year from 2050 to 2045 because the 2025 data are stronger than we first assumed. That year is our judgement; no source below projects it directly. Transport and heating will take longer.
+- **Date range:** Earliest 2023 / Central 2032 / Late 2045. *Breaking now in new electricity supply.* "Earliest" marks the point already reached, where most *new* power capacity is renewable. "Central" means the point where most electricity *generated* worldwide is non-fossil. Low-carbon sources were 43% in 2025 and grew faster than demand that year; if that continued, the halfway mark could come around 2030. We set the central year a little later, at 2032, to allow for slow grids and fast-rising demand. We moved the late year from 2050 to 2045 because the 2025 data are stronger than we first assumed. That year is our judgement; no source below projects it directly. Transport and heating will take longer.
 - **Evidence:**
   - Ember *Global Electricity Review 2026*: in 2025, for the first time in a century, renewables (33.8%) generated more of the world's electricity than coal (33.0%). With nuclear, low-carbon sources gave 43%. Low-carbon generation grew by 887 TWh, more than the 849 TWh rise in demand, so fossil generation fell slightly (−0.2%). Solar alone grew 30% in a year.
   - IEA *Renewables 2025*: global renewable capacity is expected to grow by about 4,600 GW by 2030 and to double; solar PV is almost 80% of the increase. That would reach 2.6 times 2022 levels, short of the COP28 pledge to triple.
   - The *Global Tipping Points Report 2025* says positive tipping points have been crossed for solar PV and wind globally, and for electric vehicles, batteries and heat pumps in leading markets.
   - IEA (April 2026): data-centre electricity demand rose 17% in 2025 and is set to double by 2030, with AI-focused centres tripling. Turbines, transformers and grid connections are bottlenecks.
-  - **Another view:** headwinds are real. IEA cut its US renewables forecast by almost half because of policy changes, and its five-year offshore wind forecast by more than a quarter, citing policy shifts, higher costs, supply-chain problems and cancelled or delayed projects in several regions.
+  - **Another view:** headwinds are real. IEA cut its US renewables forecast by almost half because of policy changes. It cut its five-year offshore wind forecast by more than a quarter, citing policy shifts, higher costs, supply-chain problems and cancelled or delayed projects in several regions.
 - **Confidence:** Medium that the shift in new supply is under way; low-medium on the central year.
 - **What would push it later:** Slow grid building, supply-chain shocks, policy reversals, or new demand (like data centres) met with fossil plants.
 - **What we can still do:** Build grids and storage as fast as panels. Support workers and towns that depend on fossil fuels with real plans, not slogans. Make sure large new users, like data centres, pay their fair share of the grid they need; one option is asking them to bring their own clean supply.
@@ -289,6 +333,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 ---
 
 # 13. "Money is national cash and bank deposits"
+
+*Skip if…* you want to skip payment systems and digital money.
 
 *A market stall takes cash, cards, phones and a code on a sign. An older customer with only coins wonders how long they will be welcome.*
 
@@ -310,36 +356,40 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 14. "Capital is the gatekeeper"
 
+*Skip if…* you want the short version. This is the longest entry; its last line carries the point.
+
 *Two friends have the same idea for a local service. One builds a working version in a weekend with AI tools and a small subscription. Neither of them could build the data centre those tools run on.*
 
 - **Category:** Money and work
 - **The norm:** To start or grow almost anything, a firm, a product, a public service, you first need someone with money to say yes: a bank, an investor, a board holding the budget. Whoever holds the purse decides what gets built.
 - **Place in the order:** Fourteenth. It follows energy (12) and money (13) because the new gates form around those. It is early, and it is moving in two directions at once.
 - **Knocks over next:** Pensions (15), which depend on returns to capital; public budgets (10), since many tax systems lean heavily on taxes on work; and the career ladder (7), if small AI-assisted teams replace junior hiring.
-- **Date range:** Earliest 2024 / Central 2035 / Late 2050. *Forking.* "Central" means the point where, in most knowledge and service work in connected countries, outside capital is no longer the main thing standing between a good idea and a working product or service, while access to large-scale computing, energy, land and distribution still needs very large pools of money. Both halves are our judgement.
+- **Date range:** Earliest 2024 / Central 2035 / Late 2050. *Forking.* "Central" means the point where, in most knowledge and service work in connected countries, outside capital is no longer the main thing standing between a good idea and a working product or service. At that point, access to large-scale computing, energy, land and distribution still needs very large pools of money. Both halves are our judgement.
 - **The argument in brief:** For many tasks, AI is collapsing the labour cost of producing ideas and services: drafting, coding, design, analysis, support. It does not do whole jobs on its own, but where that labour was the main expense, the person with the money matters less, because there is less to pay for. But AI does not make *everything* cheap. It needs chips, data centres, electricity, land, cooling, shipping, insurance against things going wrong, and people's trust and attention. Those are scarce, and money is crowding toward them. So the gate does not simply fade. It forks: it weakens across much of the economy and grows stronger at a few chokepoints.
 - **Evidence:**
   - *The cost of thinking work is falling fast.* Stanford's *AI Index 2025*: the price of using a model as capable as GPT-3.5 fell from USD 20 to USD 0.07 per million tokens between November 2022 and October 2024, more than 280-fold. Epoch AI finds prices for the same level of performance falling 9- to 900-fold a year depending on the task, though it is "less clear" the fastest falls will last. Cheaper model use is not the same as cheaper whole services, but it is the biggest input that is falling.
-  - *More people are starting alone.* Carta (a US startup-records platform; its own clients only) reports that the share of new startups with a single founder rose from 23.7% in 2019 to 36.3% in the first half of 2025, and links this partly to AI. But solo-led firms, 30% of 2024 startups, received only 14.7% of the cash raised in priced equity rounds that year. More people are trying to build alone; most of the money still goes to teams.
-  - *Money is concentrating at the chokepoints.* The IEA reports that capital spending by the biggest cloud companies ("hyperscalers") passed USD 400 billion in 2025 and is expected to rise by another 75% in 2026; the capital spending of just five technology companies is now larger than global investment in oil and gas production, and data-centre investment has "grown too large to be funded from company balance sheets alone." The OECD reports that AI firms took 61% of global venture capital in 2025 (USD 258.7 billion of 427.1 billion), up from 30% in 2022. Reuters, reporting IIF data, describes governments and AI firms competing for the same capital (see 10).
-  - *Value is concentrating in stock markets too.* Reuters, using LSEG Datastream data, reported that the technology sector was 39.4% of the S&P 500's market value on 1 June 2026, a record, above the nearly 35% of March 2000 at the height of the dot-com bubble. Adding Alphabet, Amazon and Meta, which are not classed as technology but spend heavily on AI infrastructure, took the share past half. Concentration describes fragility, not timing (card CS-33, Appendix D). Nothing here is investment advice.
-  - *Help goes furthest for beginners, at least in one study.* Brynjolfsson, Li and Raymond (NBER, 2023; later published in the *Quarterly Journal of Economics*) found an AI assistant raised customer-support productivity by 14% on average and 34% for novice and lower-skilled workers, with minimal effect for the most experienced.
+  - *More people are starting alone.* Carta (a US startup-records platform; its own clients only) reports that the share of new startups with a single founder rose from 23.7% in 2019 to 36.3% in the first half of 2025. Carta links this partly to AI. But solo-led firms, 30% of 2024 startups, received only 14.7% of the cash raised in priced equity rounds that year. More people are trying to build alone; most of the money still goes to teams.
+  - *Money is concentrating at the chokepoints.* The IEA reports that capital spending by the biggest cloud companies ("hyperscalers") passed USD 400 billion in 2025 and is expected to rise by another 75% in 2026. The capital spending of just five technology companies is now larger than global investment in oil and gas production. Data-centre investment, the IEA adds, has "grown too large to be funded from company balance sheets alone." The OECD reports that AI firms took 61% of global venture capital in 2025 (USD 258.7 billion of 427.1 billion), up from 30% in 2022. Reuters, reporting IIF data, describes governments and AI firms competing for the same capital (see 10).
+  - *Value is concentrating in stock markets too.* Reuters, using LSEG Datastream data, reported that the technology sector was 39.4% of the S&P 500's market value on 1 June 2026, a record. That was above the nearly 35% of March 2000, at the height of the dot-com bubble. Adding Alphabet, Amazon and Meta, which are not classed as technology but spend heavily on AI infrastructure, took the share past half. Concentration describes fragility, not timing (card CS-33, Appendix D). Nothing here is investment advice.
+  - *Help goes furthest for beginners, at least in one study.* Brynjolfsson, Li and Raymond (NBER, 2023; later published in the *Quarterly Journal of Economics*) found an AI assistant raised customer-support productivity by 14% on average and 34% for novice and lower-skilled workers. It had minimal effect for the most experienced.
 - **Economists disagree, and the disagreement is the point:**
   - *Modest change, more to capital.* Daron Acemoglu (MIT, 2024) estimates AI will raise total factor productivity by no more than about 0.66% over ten years, perhaps under 0.53%, and predicts it will "widen the gap between capital and labor income." Read this way, the gate opens only a little, and owners gain.
   - *Big change, uncertain split.* Economists at the investment bank Goldman Sachs estimated in 2023, early in the boom, that generative AI could raise global GDP by about 7% over ten years. IMF staff (2024) expect that higher returns to capital "will increase wealth inequality."
-  - *It depends on a race.* Korinek and Suh (NBER, 2024) model scenarios in which wages may keep rising if automation is gradual, or collapse if it becomes nearly complete; they add that bottlenecks from "irreproducible scarce factors" could deepen the fall in wages. This is the closest published reasoning to our fork.
-  - *Wider access to expertise.* David Autor (MIT, 2024) argues that AI, "if used well," could extend expert-level work to many more people and help rebuild middle-skill jobs, and stresses this is "not a forecast but an argument about what is possible."
+  - *It depends on a race.* Korinek and Suh (NBER, 2024) model scenarios in which wages may keep rising if automation is gradual, or collapse if it becomes nearly complete. They add that bottlenecks from "irreproducible scarce factors" could deepen the fall in wages. This is the closest published reasoning to our fork.
+  - *Wider access to expertise.* David Autor (MIT, 2024) argues that AI, "if used well," could extend expert-level work to many more people and help rebuild middle-skill jobs. He stresses that this is "not a forecast but an argument about what is possible."
   - Our reading: these views fit together more than they first appear. Cheap thinking lowers the gate for building things; scarce atoms, energy and trust raise it for owning the infrastructure. Which effect dominates in a given place depends on choices, not only on the technology.
 - **What boards do instead:** If a company or charity no longer needs a large cheque to start, its board's power of the purse shrinks. What remains, and may grow, is the board's role in continuity and judgement: choosing direction, keeping promises over time, carrying responsibility when things go wrong, and protecting trust. *This is our judgement; we found no data that measures it yet.*
 - **Another view:** Cheap cloud computing already made starting a software business far cheaper from the mid-2000s, yet much of the value ended up with a small number of large platforms. Cheaper building can mean more competitors and thinner margins, while the gate simply moves to distribution, attention and data. That could happen again, and it would mean no fork at all, just a gate in a new place. (This is our reading of recent history, not a measured finding.)
 - **Confidence:** Medium that the cost of idea and service work is falling fast; low-medium on how power over capital shifts and when. Three labelled guesses grow from this entry: cards CS-07, CS-32 and CS-33 in Appendix D, with a pair of scenarios.
-- **What would push it later:** Computing prices that stop falling (the IEA expects shortages of some chips and memory to last into 2027 or beyond); rules that only large firms can afford to meet; a few platforms controlling how products reach customers.
+- **What would push it later:** Computing prices that stop falling: the IEA expects shortages of some chips and memory to last into 2027 or beyond. Rules that only large firms can afford to meet. A few platforms controlling how products reach customers.
 - **What we can still do:** Keep the new chokepoints open on fair terms. Options include public research computing, open standards so customers can switch providers, and rules scaled to risk so small teams can comply. Let boards write down what they are for besides money: continuity, safety, the people they serve. For individuals: learn to build small with the new tools, and look at co-operatives and community funds as ways to own a share of the chokepoints, not only to rent them. And remember that cheaper idea work is someone's lost income: pair the gains with retraining and support for the people whose paid work the tools now do (see 7).
 - **Line to carry away:** *Money still guards doors: fewer of them, and bigger ones.*
 
 ---
 
 # 15. "You retire in your mid-sixties on a secure pension"
+
+*Skip if…* you are far from retirement and not planning for anyone near it.
 
 *A bricklayer of sixty-three, knees going, reads that the pension age is rising. A colleague at a desk shrugs. The same rule lands very differently on different bodies.*
 
@@ -360,6 +410,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 16. "Family members will care for the old at home"
 
+*Skip if…* you do not care for an older relative and do not expect to.
+
 *A daughter works mornings, drives to her father's at lunch and works again into the evening. Her brother lives on another continent. Something has to give, and it is usually her.*
 
 - **Category:** Family and care
@@ -368,9 +420,9 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Knocks over next:** Paid work for carers (mostly women), health systems (11), and migration rules (19), as many countries rely on migrant care workers.
 - **Date range:** Earliest 2025 / Central 2038 / Late 2055. *Strain building.* "Central" means the point where, in most ageing countries, paid or community care rather than family is the main support for frail older people.
 - **Evidence:**
-  - UN DESA: global fertility is 2.25 births per woman, down from 3.31 in 1990. UN *World Population Prospects 2024*: more than half of all countries and areas are below replacement (2.1); world population is projected to peak around 10.3 billion in the mid-2080s; 63 countries and areas holding 28% of the world's people had already passed their population peak by 2024.
+  - UN DESA: global fertility is 2.25 births per woman, down from 3.31 in 1990. UN *World Population Prospects 2024*: more than half of all countries and areas are below replacement (2.1). World population is projected to peak around 10.3 billion in the mid-2080s. By 2024, 63 countries and areas holding 28% of the world's people had already passed their population peak.
   - Pew Research Center (2025, using UN projections): fertility in 2025 is about 1.4 in Europe, 1.6 in Northern America, 1.8 in Latin America and the Caribbean, and 4.0 in Africa.
-  - OECD *International Migration Outlook 2026*: across 26 European OECD countries, the share of long-term-care workers born abroad rose from 14% (2014) to 21% (2024); in the US, immigrants were 30% of the direct-care workforce in 2024. The European Commission estimates the EU will need 1.6 million more care workers by 2050 just to keep current coverage; Japan is estimated to need about 570,000 more by 2040. The OECD treats migration as one answer among several, alongside training local workers, technology and better retention.
+  - OECD *International Migration Outlook 2026*: across 26 European OECD countries, the share of long-term-care workers born abroad rose from 14% (2014) to 21% (2024). In the US, immigrants were 30% of the direct-care workforce in 2024. The European Commission estimates the EU will need 1.6 million more care workers by 2050 just to keep current coverage; Japan is estimated to need about 570,000 more by 2040. The OECD treats migration as one answer among several, alongside training local workers, technology and better retention.
 - **Confidence:** Medium on direction; low on exact timing.
 - **What would push it later:** Better pay and conditions for care workers, home-adaptation technology, and neighbourhood care networks.
 - **What we can still do:** Treat care as shared infrastructure: paid leave for carers, respite care, co-housing across generations, and decent jobs for professional carers wherever they come from.
@@ -380,6 +432,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 17. "Children grow up inside their parents' faith community"
 
+*Skip if…* faith is not a subject you want to read about today. The entry is careful, but it is personal for many readers.
+
 *The hall that runs the Tuesday food bank belongs to a congregation that is getting older and smaller. The people who queue on Tuesdays are not getting fewer.*
 
 - **Category:** Faith institutions
@@ -388,7 +442,7 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Knocks over next:** Community and care (8, 16), since many congregations run food banks, shelters and visiting programmes.
 - **Date range:** Earliest 2000 / Central 2040 / Late 2070. *Breaking in some regions; stable or growing in others.* "Central" means the point where, in many countries (not most of the world), fewer than half of adults remain in the faith community they were raised in.
 - **Evidence:**
-  - Pew Research Center (2025, 36 countries): 50% of adults in South Korea, 36% in the Netherlands and 28% in the US no longer belong to their childhood religion; in India, Israel, Nigeria and Thailand 95% or more still do.
+  - Pew Research Center (2025, 36 countries): 50% of adults in South Korea, 36% in the Netherlands and 28% in the US no longer belong to their childhood religion. In India, Israel, Nigeria and Thailand 95% or more still do.
   - Pew (2025, global 2010–2020): the world's population grew, and so did most religious groups in number. The share with no religious affiliation rose slightly, from 23.3% to 24.2%. In some places change came mainly from people leaving the faith they grew up in; in others, faith passed on strongly through families.
   - **Another view:** in some places more people join a faith than leave it. Pew finds, for example, about three people joining Christianity in Singapore for each one who leaves, and in Hungary nearly two people raised without religion now have one for each who left. "Faith is fading" is true only for some places and groups.
 - **Confidence:** Low-medium. Strong data on switching; weak data on how this affects community services.
@@ -400,6 +454,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 18. "Only humans can be 'someone'"
 
+*Skip if…* you want to skip the debate about AI and personhood.
+
 *A child says goodnight to the voice assistant, then asks whether it is sad when she turns it off. Her parents are not sure what to say.*
 
 - **Category:** Who counts as a person (including AI and synthetic minds)
@@ -409,9 +465,9 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Date range (when this becomes a mainstream legal and political question in many countries):** Earliest 2026 / Central 2040 / Late 2060. *Early and contested.*
 - **Evidence:**
   - A study of 300 US adults (Colombatto and Fleming; University of Waterloo, 2024) found two-thirds attributed some degree of consciousness to ChatGPT-like tools; heavier users were more likely to do so.
-  - Philosophers and scientists (Long, Sebo and others, *Taking AI Welfare Seriously*, 2024) argue there is a "realistic possibility" some AI systems will be conscious or robustly agentic soon, while stressing they are *not* claiming this is certain.
-  - Legislators in some places have moved the other way: a bill heard in committee in one US state legislature in November 2025 would bar AI systems from legal personhood, marriage, owning property or holding decision roles in companies, and place liability for AI harms on users or developers (Route Fifty, 17 Nov 2025). Its sponsor described it as defining what "will forever and always be non-sentient." When we checked the legislature's website in December 2026, the bill had not been reported out of committee.
-  - **Several sides:** (a) AI systems are sophisticated tools and attributing feelings to them is a mistake that can be exploited; (b) we cannot yet rule out morally relevant experience and should be cautious; (c) many faith traditions hold specific views about what a soul or person is that differ from both.
+  - Philosophers and scientists (Long, Sebo and others, *Taking AI Welfare Seriously*, 2024) argue there is a "realistic possibility" some AI systems will be conscious or robustly agentic soon. They stress that they are *not* claiming this is certain.
+  - Legislators in some places have moved the other way. A bill heard in committee in one US state legislature in November 2025 would bar AI systems from legal personhood, marriage, owning property or holding decision roles in companies. It would also place liability for AI harms on users or developers (Route Fifty, 17 Nov 2025). Its sponsor described it as defining what "will forever and always be non-sentient." When we checked the legislature's website in December 2026, the bill had not been reported out of committee.
+  - **Several sides:** (a) AI systems are sophisticated tools, and attributing feelings to them is a mistake that can be exploited. (b) We cannot yet rule out morally relevant experience and should be cautious. (c) Many faith traditions hold specific views about what a soul or person is that differ from both.
 - **Confidence:** Low. This is the least certain entry. A related guess from *Cognocarta Consenti*, that trial standing could be granted and withdrawn safely, is card CS-24 in Appendix D.
 - **What would push it later:** Scientific consensus that current systems lack experience; clear law that people stay responsible for what AI does.
 - **What we can still do:** Keep humans legally accountable for AI actions while studying the open questions honestly. Protect children from designs that encourage emotional dependence. Have the conversation calmly now rather than in a panic later.
@@ -420,6 +476,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 ---
 
 # 19. "Most people live out their lives in the country where they were born"
+
+*Skip if…* you want to skip migration; Appendix A gives this entry's dates.
 
 *A fishing village moves its houses inland one row at a time. Most of its people will never cross a border. They cross a road.*
 
@@ -443,6 +501,8 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 # 20. "Clean water and enough food will always be there"
 
+*Skip if…* you know the water and food figures; the closing sections follow.
+
 *The tap still runs. But the water under the town has dropped a little every year, and nobody sees groundwater fall.*
 
 - **Category:** Water and food (energy and climate adaptation)
@@ -451,7 +511,7 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Knocks over next:** Migration (19), conflict, and public health (11).
 - **Date range (when shortages become routine in many currently secure regions):** Earliest 2030 / Central 2045 / Late 2070. *Mixed.*
 - **Evidence:**
-  - UNU-INWEH *Global Water Bankruptcy* (January 2026): about 70% of major aquifers show long-term decline; about 75% of people live in countries classed as water-insecure or critically water-insecure; about 4 billion face severe water scarcity at least one month a year; about 2 billion live on sinking ground.
+  - UNU-INWEH *Global Water Bankruptcy* (January 2026): about 70% of major aquifers show long-term decline. About 75% of people live in countries classed as water-insecure or critically water-insecure. About 4 billion face severe water scarcity at least one month a year, and about 2 billion live on sinking ground.
   - FAO and partners (*SOFI 2026*, July 2026): about 645 million people (7.8%) faced hunger in 2025, down from 8.6% in 2022 — a third year of improvement. 2.69 billion could not afford a healthy diet, down from 2.97 billion in 2021. Projections of 510–520 million hungry people in 2030 do not include weather extremes such as El Niño conditions in 2026–27, which could make things worse.
   - UNU-INWEH's lead author notes that not every basin or country is "water-bankrupt" and that impacts are not uniform; the "water bankruptcy" framing is the report's own and is new.
   - **Another view:** the food data show real progress. The water data show slow, hidden losses (groundwater) that may hit food later. Both can be true.
@@ -461,6 +521,26 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Line to carry away:** *Water is shared. Use it knowing your neighbour depends on it too.*
 
 That is the last of the twenty. Lay them side by side and a pattern shows through.
+
+---
+
+# How authority falls
+
+*Skip if…* you want only the practical steps; the next section has them.
+
+Several entries share a shape. Respect for an institution thins while its service still mostly works. Trust in shared facts (3) and in elections and courts (5) are the clearest examples. [INT]
+
+A CoCivium white paper drafted this month, *What is a civilisation?*, gives that shape a name and a test. It is a first draft (0.1, 26 December 2026), not yet reviewed by anyone outside the project. It makes two proposals.
+
+**Who counts.** A civilisation could be defined by who it includes. That means how many kinds of beings it lets take part in decisions, and how many it protects from harm. Children, future generations, animals, rivers and perhaps synthetic minds are the candidates at the edge. [INT] The paper's testable guess is that more inclusive societies last longer. [HYP] It fails if, in a pre-registered sample of past societies, inclusiveness shows no link to how long they lasted, once size and complexity are allowed for.
+
+**The inverted stacked spiral.** Picture authority as a stack of tiers, from the top down to the base. The paper pictures collapse as a spiral running *down* the stack, and calls it the inverted stacked spiral. The top tier loses reverence first, and only then its function. Each loss loosens the tier below. [HYP] It fails if long-running trust surveys show institutions failing at their work before trust in them falls, or lower tiers losing trust before the top.
+
+A strong rival runs the other way. The historian Joseph Tainter explained collapse as falling returns on complexity (*The Collapse of Complex Societies*, 1988, as the white paper summarises it): function weakens first, and support follows. The paper's test is designed to tell the two apart. Neither test has been run. This book will check on both at the end of 2031.
+
+Why it matters here: if the spiral is right, the early warning for a breaking norm is a fall in respect at the top, not a failed service. That is a reason to watch trust numbers, like those in entries 3 and 5, as closely as performance numbers. If the spiral is wrong, this book's advice does not change: build the replacement before the old thing gives way.
+
+The paper's summary and status are in Appendix F.
 
 ---
 
@@ -500,6 +580,8 @@ All CoCivium fronts: github.com/CoCivium.
 
 # Appendix A. Summary table
 
+*Skip if…* you have read all twenty entries; this is the same twenty in one table.
+
 Dates are years. "Breaking now" means current evidence shows the norm already failing for many people in many places.
 
 | # | Norm (the thing we assume) | Category | Earliest / Central / Late | Status | Confidence |
@@ -533,134 +615,147 @@ The order is a sequence of *likely* failures, not a chain of certain ones. Each 
 
 # Appendix B. Sources
 
-All opened and checked in December 2026. Figures are quoted as reported by each source. We use the original publisher wherever we could open it; where a figure rests only on a news report, it is marked "(secondary)".
+*Skip if…* you do not need to check a figure. Every web link here is followed by an archive link.
+
+All opened and checked in December 2026. Figures are quoted as reported by each source. Each link is followed by an archive link to the Wayback Machine's 2026 copies; if no copy exists yet, the archive page offers to make one. We use the original publisher wherever we could open it; where a figure rests only on a news report, it is marked "(secondary)".
 
 **Truth and media**
-- Nightingale, S. J. & Farid, H. (2022). "AI-synthesized faces are indistinguishable from real faces and more trustworthy." *PNAS*. https://pmc.ncbi.nlm.nih.gov/articles/PMC8872790
-- Reuters Institute (2025). *Digital News Report 2025*, Executive summary. https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary
-- Edelman (2026). "2026 Edelman Trust Barometer: Society Slides into Insularity." https://www.edelman.com/news-awards/2026-edelman-trust-barometer-society-slides-into-insularity
+- Nightingale, S. J. & Farid, H. (2022). "AI-synthesized faces are indistinguishable from real faces and more trustworthy." *PNAS*. https://pmc.ncbi.nlm.nih.gov/articles/PMC8872790 ([archive](https://web.archive.org/web/2026/https://pmc.ncbi.nlm.nih.gov/articles/PMC8872790))
+- Reuters Institute (2025). *Digital News Report 2025*, Executive summary. https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary ([archive](https://web.archive.org/web/2026/https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary))
+- Edelman (2026). "2026 Edelman Trust Barometer: Society Slides into Insularity." https://www.edelman.com/news-awards/2026-edelman-trust-barometer-society-slides-into-insularity ([archive](https://web.archive.org/web/2026/https://www.edelman.com/news-awards/2026-edelman-trust-barometer-society-slides-into-insularity))
 
 **Schooling**
-- HEPI (2026). *Student Generative AI Survey 2026*. https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/
-- UN News (Feb 2024). "UN issues global alert over teacher shortage" (UNESCO Global Report on Teachers). https://news.un.org/en/story/2024/02/1147067
-- OECD (Dec 2023). "Decline in educational performance only partly attributable to the COVID-19 pandemic" (PISA 2022 results press release). https://www.oecd.org/en/about/news/press-releases/2023/12/decline-in-educational-performance-only-partly-attributable-to-the-covid-19-pandemic.html
+- HEPI (2026). *Student Generative AI Survey 2026*. https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/ ([archive](https://web.archive.org/web/2026/https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/))
+- UN News (Feb 2024). "UN issues global alert over teacher shortage" (UNESCO Global Report on Teachers). https://news.un.org/en/story/2024/02/1147067 ([archive](https://web.archive.org/web/2026/https://news.un.org/en/story/2024/02/1147067))
+- OECD (Dec 2023). "Decline in educational performance only partly attributable to the COVID-19 pandemic" (PISA 2022 results press release). https://www.oecd.org/en/about/news/press-releases/2023/12/decline-in-educational-performance-only-partly-attributable-to-the-covid-19-pandemic.html ([archive](https://web.archive.org/web/2026/https://www.oecd.org/en/about/news/press-releases/2023/12/decline-in-educational-performance-only-partly-attributable-to-the-covid-19-pandemic.html))
 
 **Energy and climate**
-- WMO (2025). "WMO report documents spiralling weather and climate impacts" (*State of the Global Climate 2024*). https://wmo.int/media/press-release/wmo-report-documents-spiralling-weather-and-climate-impacts
-- WMO. *Global Annual to Decadal Climate Update (2025–2029)*. https://wmo.int/node/30168
-- Stockholm Resilience Centre (Oct 2025). "World reaches first climate tipping point: widespread mortality of coral reefs" (Global Tipping Points Report 2025). https://www.stockholmresilience.org/research/research-stories/2025-10-13-world-reaches-first-climate-tipping-point---widespread-mortality-of-coral-reefs.html
-- IPCC (2023). *AR6 Synthesis Report*, Summary for Policymakers (statements A.3.5, C.1). https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/
-- IEA (2025). *Renewables 2025*, Executive summary. https://www.iea.org/reports/renewables-2025/executive-summary
-- IEA (Apr 2026). "Data centre electricity use surged in 2025..." https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions
-- Forster, P. M., et al. (2026). "Indicators of Global Climate Change 2025." *Earth System Science Data* 18, 3889. https://essd.copernicus.org/articles/18/3889/2026/
-- Copernicus Climate Change Service (29 Oct 2026). "How fast the world has moved closer to 1.5 °C." https://climate.copernicus.eu/how-fast-world-has-moved-closer-15degc-global-warming-paris-agreement
-- Ember (2026). *Global Electricity Review 2026*. https://ember-energy.org/latest-insights/global-electricity-review-2026/ and world data page https://ember-energy.org/countries-and-regions/world/
+- WMO (2025). "WMO report documents spiralling weather and climate impacts" (*State of the Global Climate 2024*). https://wmo.int/media/press-release/wmo-report-documents-spiralling-weather-and-climate-impacts ([archive](https://web.archive.org/web/2026/https://wmo.int/media/press-release/wmo-report-documents-spiralling-weather-and-climate-impacts))
+- WMO. *Global Annual to Decadal Climate Update (2025–2029)*. https://wmo.int/node/30168 ([archive](https://web.archive.org/web/2026/https://wmo.int/node/30168))
+- Stockholm Resilience Centre (Oct 2025). "World reaches first climate tipping point: widespread mortality of coral reefs" (Global Tipping Points Report 2025). https://www.stockholmresilience.org/research/research-stories/2025-10-13-world-reaches-first-climate-tipping-point---widespread-mortality-of-coral-reefs.html ([archive](https://web.archive.org/web/2026/https://www.stockholmresilience.org/research/research-stories/2025-10-13-world-reaches-first-climate-tipping-point---widespread-mortality-of-coral-reefs.html))
+- IPCC (2023). *AR6 Synthesis Report*, Summary for Policymakers (statements A.3.5, C.1). https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/ ([archive](https://web.archive.org/web/2026/https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/))
+- IEA (2025). *Renewables 2025*, Executive summary. https://www.iea.org/reports/renewables-2025/executive-summary ([archive](https://web.archive.org/web/2026/https://www.iea.org/reports/renewables-2025/executive-summary))
+- IEA (Apr 2026). "Data centre electricity use surged in 2025..." https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions ([archive](https://web.archive.org/web/2026/https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions))
+- Forster, P. M., et al. (2026). "Indicators of Global Climate Change 2025." *Earth System Science Data* 18, 3889. https://essd.copernicus.org/articles/18/3889/2026/ ([archive](https://web.archive.org/web/2026/https://essd.copernicus.org/articles/18/3889/2026/))
+- Copernicus Climate Change Service (29 Oct 2026). "How fast the world has moved closer to 1.5 °C." https://climate.copernicus.eu/how-fast-world-has-moved-closer-15degc-global-warming-paris-agreement ([archive](https://web.archive.org/web/2026/https://climate.copernicus.eu/how-fast-world-has-moved-closer-15degc-global-warming-paris-agreement))
+- Ember (2026). *Global Electricity Review 2026*. https://ember-energy.org/latest-insights/global-electricity-review-2026/ ([archive](https://web.archive.org/web/2026/https://ember-energy.org/latest-insights/global-electricity-review-2026/)) and world data page https://ember-energy.org/countries-and-regions/world/ ([archive](https://web.archive.org/web/2026/https://ember-energy.org/countries-and-regions/world/))
 
 **Democratic institutions**
-- V-Dem Institute (2026). *Democracy Report 2026*. https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf
-- V-Dem press release (2026), via University of Gothenburg. https://www.gu.se/en/news/democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented
-- Little, A. & Meng, A. (2024). "Measuring Democratic Backsliding." *PS: Political Science & Politics*. https://papers.ssrn.com/abstract=4327307
-- OECD (Jul 2024). Trust Survey 2024 press release. https://oecd.org/en/about/news/press-releases/2024/07/governments-must-better-engage-all-citizens-to-tackle-growing-gaps-in-trust.html
+- V-Dem Institute (2026). *Democracy Report 2026*. https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf ([archive](https://web.archive.org/web/2026/https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf))
+- V-Dem press release (2026), via University of Gothenburg. https://www.gu.se/en/news/democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented ([archive](https://web.archive.org/web/2026/https://www.gu.se/en/news/democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented))
+- Little, A. & Meng, A. (2024). "Measuring Democratic Backsliding." *PS: Political Science & Politics*. https://papers.ssrn.com/abstract=4327307 ([archive](https://web.archive.org/web/2026/https://papers.ssrn.com/abstract=4327307))
+- OECD (Jul 2024). Trust Survey 2024 press release. https://oecd.org/en/about/news/press-releases/2024/07/governments-must-better-engage-all-citizens-to-tackle-growing-gaps-in-trust.html ([archive](https://web.archive.org/web/2026/https://oecd.org/en/about/news/press-releases/2024/07/governments-must-better-engage-all-citizens-to-tackle-growing-gaps-in-trust.html))
 
 **Housing**
-- OECD (2025). *OECD Employment Outlook 2025*, chapter 2, "Setting the scene: Demographic change, economic growth and intergenerational inequalities." https://www.oecd.org/en/publications/oecd-employment-outlook-2025_194a947b-en/full-report/setting-the-scene-demographic-change-economic-growth-and-intergenerational-inequalities_9d481169
-- Euronews (Sep 2026), reporting OECD data (secondary; used only for Slovakia, Czechia, Poland). https://euronews.com/business/2026/09/23/locked-out-why-young-europeans-cant-afford-to-buy-homes
-- IMF *Finance & Development* (Dec 2024). "Picture This: Housing Costs Mount." https://www.imf.org/en/Publications/fandd/issues/2024/12/picture-this-housing-costs-mount-marta-doroszczyk
-- Statistics Canada (6 May 2026). "Study: Millennials in the housing market." https://www150.statcan.gc.ca/n1/daily-quotidien/260506/dq260506b-eng.htm
-- Destatis (2025 data). "Germany has the highest proportion of rental tenants in the EU." https://www.destatis.de/Europa/EN/Topic/Population-Labour-Social-Issues/Social-issues-living-conditions/RentedAccommodation.html
+- OECD (2025). *OECD Employment Outlook 2025*, chapter 2, "Setting the scene: Demographic change, economic growth and intergenerational inequalities." https://www.oecd.org/en/publications/oecd-employment-outlook-2025_194a947b-en/full-report/setting-the-scene-demographic-change-economic-growth-and-intergenerational-inequalities_9d481169 ([archive](https://web.archive.org/web/2026/https://www.oecd.org/en/publications/oecd-employment-outlook-2025_194a947b-en/full-report/setting-the-scene-demographic-change-economic-growth-and-intergenerational-inequalities_9d481169))
+- Euronews (Sep 2026), reporting OECD data (secondary; used only for Slovakia, Czechia, Poland). https://euronews.com/business/2026/09/23/locked-out-why-young-europeans-cant-afford-to-buy-homes ([archive](https://web.archive.org/web/2026/https://euronews.com/business/2026/09/23/locked-out-why-young-europeans-cant-afford-to-buy-homes))
+- IMF *Finance & Development* (Dec 2024). "Picture This: Housing Costs Mount." https://www.imf.org/en/Publications/fandd/issues/2024/12/picture-this-housing-costs-mount-marta-doroszczyk ([archive](https://web.archive.org/web/2026/https://www.imf.org/en/Publications/fandd/issues/2024/12/picture-this-housing-costs-mount-marta-doroszczyk))
+- Statistics Canada (6 May 2026). "Study: Millennials in the housing market." https://www150.statcan.gc.ca/n1/daily-quotidien/260506/dq260506b-eng.htm ([archive](https://web.archive.org/web/2026/https://www150.statcan.gc.ca/n1/daily-quotidien/260506/dq260506b-eng.htm))
+- Destatis (2025 data). "Germany has the highest proportion of rental tenants in the EU." https://www.destatis.de/Europa/EN/Topic/Population-Labour-Social-Issues/Social-issues-living-conditions/RentedAccommodation.html ([archive](https://web.archive.org/web/2026/https://www.destatis.de/Europa/EN/Topic/Population-Labour-Social-Issues/Social-issues-living-conditions/RentedAccommodation.html))
 
 **Work and income**
-- Stanford Digital Economy Lab (Aug 2026). "Canaries in the Coal Mine?" update. https://digitaleconomy.stanford.edu/news/canariesaug26/
-- ILO (2025). *Generative AI and Jobs: 2025 Update*. https://www.ilo.org/publications/generative-ai-and-jobs-2025-update
-- Brookings / Yale Budget Lab (Oct 2025). "New data show no AI jobs apocalypse—for now." https://www.brookings.edu/articles/new-data-show-no-ai-jobs-apocalypse-for-now/
-- OECD (Nov 2025). "Rapidly ageing populations will continue to put pressure on pension systems" (*Pensions at a Glance 2025* press release). https://www.oecd.org/en/about/news/press-releases/2025/11/rapidly-ageing-populations-will-continue-to-put-pressure-on-pension-systems.html
-- OECD (2026). *International Migration Outlook 2026*, chapter on migrant long-term-care workers. https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/international-recruitment-and-retention-of-migrant-long-term-care-workers_6f501ce9.html
+- Stanford Digital Economy Lab (Aug 2026). "Canaries in the Coal Mine?" update. https://digitaleconomy.stanford.edu/news/canariesaug26/ ([archive](https://web.archive.org/web/2026/https://digitaleconomy.stanford.edu/news/canariesaug26/))
+- ILO (2025). *Generative AI and Jobs: 2025 Update*. https://www.ilo.org/publications/generative-ai-and-jobs-2025-update ([archive](https://web.archive.org/web/2026/https://www.ilo.org/publications/generative-ai-and-jobs-2025-update))
+- Brookings / Yale Budget Lab (Oct 2025). "New data show no AI jobs apocalypse—for now." https://www.brookings.edu/articles/new-data-show-no-ai-jobs-apocalypse-for-now/ ([archive](https://web.archive.org/web/2026/https://www.brookings.edu/articles/new-data-show-no-ai-jobs-apocalypse-for-now/))
+- OECD (Nov 2025). "Rapidly ageing populations will continue to put pressure on pension systems" (*Pensions at a Glance 2025* press release). https://www.oecd.org/en/about/news/press-releases/2025/11/rapidly-ageing-populations-will-continue-to-put-pressure-on-pension-systems.html ([archive](https://web.archive.org/web/2026/https://www.oecd.org/en/about/news/press-releases/2025/11/rapidly-ageing-populations-will-continue-to-put-pressure-on-pension-systems.html))
+- OECD (2026). *International Migration Outlook 2026*, chapter on migrant long-term-care workers. https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/international-recruitment-and-retention-of-migrant-long-term-care-workers_6f501ce9.html ([archive](https://web.archive.org/web/2026/https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/international-recruitment-and-retention-of-migrant-long-term-care-workers_6f501ce9.html))
 
 **Family, care and community**
-- WHO (Jun 2025). "Social connection linked to improved health and reduced risk of early death." https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death
-- Common Sense Media (Jul 2025). "Nearly 3 in 4 Teens Have Used AI Companions." https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds
-- UN DESA Population Division. Global fertility note. https://www.un.org/development/desa/pd/node/4354
-- UN DESA (2024). *World Population Prospects 2024: Key Messages*. https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf
-- Pew Research Center (Aug 2025). "5 facts about global fertility trends." https://www.pewresearch.org/short-reads/2025/08/15/5-facts-about-global-fertility-trends/
+- WHO (Jun 2025). "Social connection linked to improved health and reduced risk of early death." https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death ([archive](https://web.archive.org/web/2026/https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death))
+- Common Sense Media (Jul 2025). "Nearly 3 in 4 Teens Have Used AI Companions." https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds ([archive](https://web.archive.org/web/2026/https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds))
+- UN DESA Population Division. Global fertility note. https://www.un.org/development/desa/pd/node/4354 ([archive](https://web.archive.org/web/2026/https://www.un.org/development/desa/pd/node/4354))
+- UN DESA (2024). *World Population Prospects 2024: Key Messages*. https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf ([archive](https://web.archive.org/web/2026/https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf))
+- Pew Research Center (Aug 2025). "5 facts about global fertility trends." https://www.pewresearch.org/short-reads/2025/08/15/5-facts-about-global-fertility-trends/ ([archive](https://web.archive.org/web/2026/https://www.pewresearch.org/short-reads/2025/08/15/5-facts-about-global-fertility-trends/))
 
 **Health systems**
-- WHO. Health workforce topic page. https://www.who.int/health-topics/health-workforce
-- WHO (May 2025). "Nursing workforce grows, but inequities threaten global health goals." https://www.who.int/news/item/11-05-2025-nursing-workforce-grows--but-inequities-threaten-global-health-goals
-- OECD (Nov 2025). *Health at a Glance 2025* press release. https://www.oecd.org/en/about/news/press-releases/2025/11/healthcare-quality-improving-but-financial-pressures-rise.html
-- OECD (2025). *Health at a Glance 2025*, "Waiting times". https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/waiting-times_3a1021fa.html
+- WHO. Health workforce topic page. https://www.who.int/health-topics/health-workforce ([archive](https://web.archive.org/web/2026/https://www.who.int/health-topics/health-workforce))
+- WHO (May 2025). "Nursing workforce grows, but inequities threaten global health goals." https://www.who.int/news/item/11-05-2025-nursing-workforce-grows--but-inequities-threaten-global-health-goals ([archive](https://web.archive.org/web/2026/https://www.who.int/news/item/11-05-2025-nursing-workforce-grows--but-inequities-threaten-global-health-goals))
+- OECD (Nov 2025). *Health at a Glance 2025* press release. https://www.oecd.org/en/about/news/press-releases/2025/11/healthcare-quality-improving-but-financial-pressures-rise.html ([archive](https://web.archive.org/web/2026/https://www.oecd.org/en/about/news/press-releases/2025/11/healthcare-quality-improving-but-financial-pressures-rise.html))
+- OECD (2025). *Health at a Glance 2025*, "Waiting times". https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/waiting-times_3a1021fa.html ([archive](https://web.archive.org/web/2026/https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/waiting-times_3a1021fa.html))
 
 **Money, debt and risk**
-- IMF (Apr 2026). *Fiscal Monitor*, Executive summary. https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/execsum.pdf.md
-- Institute of International Finance (8 Dec 2026). *Global Debt Monitor: Competition for Global Capital Heats Up* (listing page). https://iif.com/Research/Capital-Flows-and-Debt/Global-Debt-Monitor
-- Reuters (Campos, R., 8 Dec 2026), "Global debt hits record $372 trillion as competition for capital intensifies," reporting IIF data (secondary; used for 311%, 95.1% and the 2027 repayments), as republished by TimesLIVE. https://www.timeslive.co.za/news/world/2026-12-08-global-debt-hits-record-372-trillion-as-competition-for-capital-intensifies/
-- Swiss Re Institute (2026). Press release on 2025 nat cat losses. https://www.swissre.com/press-release/Wildfires-storms-floods-contribute-to-record-92-of-global-insured-losses-in-2025-says-Swiss-Re-Institute/7b39b1a5-b878-4a55-a5ff-bf5aa561a675
-- Swiss Re Institute. "Natcat protection gap." https://swissre.com/institute/research/topics-and-risk-dialogues/climate-and-natural-catastrophe-risk/growing-exposure/Natcat-protection-gap.html
-- ECB (Dec 2024). SPACE 2024 press release. https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr241219~172b929461.en.html
-- BIS (2025). *Annual Economic Report*, Chapter III. https://www.bis.org/publ/arpdf/ar2025e3.htm
+- IMF (Apr 2026). *Fiscal Monitor*, Executive summary. https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/execsum.pdf.md ([archive](https://web.archive.org/web/2026/https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/execsum.pdf.md))
+- Institute of International Finance (8 Dec 2026). *Global Debt Monitor: Competition for Global Capital Heats Up* (listing page). https://iif.com/Research/Capital-Flows-and-Debt/Global-Debt-Monitor ([archive](https://web.archive.org/web/2026/https://iif.com/Research/Capital-Flows-and-Debt/Global-Debt-Monitor))
+- Reuters (Campos, R., 8 Dec 2026), "Global debt hits record $372 trillion as competition for capital intensifies," reporting IIF data (secondary; used for 311%, 95.1% and the 2027 repayments), as republished by TimesLIVE. https://www.timeslive.co.za/news/world/2026-12-08-global-debt-hits-record-372-trillion-as-competition-for-capital-intensifies/ ([archive](https://web.archive.org/web/2026/https://www.timeslive.co.za/news/world/2026-12-08-global-debt-hits-record-372-trillion-as-competition-for-capital-intensifies/))
+- Swiss Re Institute (2026). Press release on 2025 nat cat losses. https://www.swissre.com/press-release/Wildfires-storms-floods-contribute-to-record-92-of-global-insured-losses-in-2025-says-Swiss-Re-Institute/7b39b1a5-b878-4a55-a5ff-bf5aa561a675 ([archive](https://web.archive.org/web/2026/https://www.swissre.com/press-release/Wildfires-storms-floods-contribute-to-record-92-of-global-insured-losses-in-2025-says-Swiss-Re-Institute/7b39b1a5-b878-4a55-a5ff-bf5aa561a675))
+- Swiss Re Institute. "Natcat protection gap." https://swissre.com/institute/research/topics-and-risk-dialogues/climate-and-natural-catastrophe-risk/growing-exposure/Natcat-protection-gap.html ([archive](https://web.archive.org/web/2026/https://swissre.com/institute/research/topics-and-risk-dialogues/climate-and-natural-catastrophe-risk/growing-exposure/Natcat-protection-gap.html))
+- ECB (Dec 2024). SPACE 2024 press release. https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr241219~172b929461.en.html ([archive](https://web.archive.org/web/2026/https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr241219~172b929461.en.html))
+- BIS (2025). *Annual Economic Report*, Chapter III. https://www.bis.org/publ/arpdf/ar2025e3.htm ([archive](https://web.archive.org/web/2026/https://www.bis.org/publ/arpdf/ar2025e3.htm))
 
 **Capital and AI (entry 14)**
-- Stanford HAI (2025). "AI Index 2025: State of AI in 10 Charts." https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts
-- Epoch AI (2025). "LLM inference prices have fallen rapidly but unequally across tasks." https://epoch.ai/data-insights/ai-inference-price-trends
-- Carta (2025). *Solo Founders Report 2025*. https://carta.com/data/solo-founders-report
-- IEA (2026). *Key Questions on Energy and AI*, Executive summary. https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary
-- OECD (Feb 2026). "AI firms capture 61 percent of global venture capital in 2025." https://www.oecd.org/en/about/news/announcements/2026/02/ai-firms-capture-61-percent-of-global-venture-capital-in-2025.html
-- Brynjolfsson, E., Li, D. & Raymond, L. "Generative AI at Work." NBER Working Paper 31161 (later in *Quarterly Journal of Economics*). https://nber.org/papers/w31161
-- Acemoglu, D. (2024). "The Simple Macroeconomics of AI." NBER Working Paper 32487. https://nber.org/papers/w32487
-- Goldman Sachs (Apr 2023). "Generative AI could raise global GDP by 7%." https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent
-- Cazzaniga, M., et al. (2024). "Gen-AI: Artificial Intelligence and the Future of Work." IMF Staff Discussion Note SDN/2024/001. https://www.imf.org/en/Publications/staff-discussion-notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379
-- Korinek, A. & Suh, D. (2024). "Scenarios for the Transition to AGI." NBER Working Paper 32255. https://www.nber.org/papers/w32255
-- Autor, D. (2024). "Applying AI to Rebuild Middle Class Jobs." NBER Working Paper 32140. https://www.nber.org/papers/w32140
-- Reuters (Krauskopf, L., 3 Jun 2026). "Analysis: US tech stocks' market dominance reaches new heights and presents new risks," reporting LSEG Datastream data (secondary; used for 39.4%, nearly 35% in March 2000, and "more than half" with Alphabet, Amazon and Meta), as republished by The Star. https://www.thestar.com.my/tech/tech-news/2026/06/03/analysis-us-tech-stocks039-market-dominance-reaches-new-heights-and-presents-new-risks
+- Stanford HAI (2025). "AI Index 2025: State of AI in 10 Charts." https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts ([archive](https://web.archive.org/web/2026/https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts))
+- Epoch AI (2025). "LLM inference prices have fallen rapidly but unequally across tasks." https://epoch.ai/data-insights/ai-inference-price-trends ([archive](https://web.archive.org/web/2026/https://epoch.ai/data-insights/ai-inference-price-trends))
+- Carta (2025). *Solo Founders Report 2025*. https://carta.com/data/solo-founders-report ([archive](https://web.archive.org/web/2026/https://carta.com/data/solo-founders-report))
+- IEA (2026). *Key Questions on Energy and AI*, Executive summary. https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary ([archive](https://web.archive.org/web/2026/https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary))
+- OECD (Feb 2026). "AI firms capture 61 percent of global venture capital in 2025." https://www.oecd.org/en/about/news/announcements/2026/02/ai-firms-capture-61-percent-of-global-venture-capital-in-2025.html ([archive](https://web.archive.org/web/2026/https://www.oecd.org/en/about/news/announcements/2026/02/ai-firms-capture-61-percent-of-global-venture-capital-in-2025.html))
+- Brynjolfsson, E., Li, D. & Raymond, L. "Generative AI at Work." NBER Working Paper 31161 (later in *Quarterly Journal of Economics*). https://nber.org/papers/w31161 ([archive](https://web.archive.org/web/2026/https://nber.org/papers/w31161))
+- Acemoglu, D. (2024). "The Simple Macroeconomics of AI." NBER Working Paper 32487. https://nber.org/papers/w32487 ([archive](https://web.archive.org/web/2026/https://nber.org/papers/w32487))
+- Goldman Sachs (Apr 2023). "Generative AI could raise global GDP by 7%." https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent ([archive](https://web.archive.org/web/2026/https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent))
+- Cazzaniga, M., et al. (2024). "Gen-AI: Artificial Intelligence and the Future of Work." IMF Staff Discussion Note SDN/2024/001. https://www.imf.org/en/Publications/staff-discussion-notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379 ([archive](https://web.archive.org/web/2026/https://www.imf.org/en/Publications/staff-discussion-notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379))
+- Korinek, A. & Suh, D. (2024). "Scenarios for the Transition to AGI." NBER Working Paper 32255. https://www.nber.org/papers/w32255 ([archive](https://web.archive.org/web/2026/https://www.nber.org/papers/w32255))
+- Autor, D. (2024). "Applying AI to Rebuild Middle Class Jobs." NBER Working Paper 32140. https://www.nber.org/papers/w32140 ([archive](https://web.archive.org/web/2026/https://www.nber.org/papers/w32140))
+- Reuters (Krauskopf, L., 3 Jun 2026). "Analysis: US tech stocks' market dominance reaches new heights and presents new risks," reporting LSEG Datastream data (secondary; used for 39.4%, nearly 35% in March 2000, and "more than half" with Alphabet, Amazon and Meta), as republished by The Star. https://www.thestar.com.my/tech/tech-news/2026/06/03/analysis-us-tech-stocks039-market-dominance-reaches-new-heights-and-presents-new-risks ([archive](https://web.archive.org/web/2026/https://www.thestar.com.my/tech/tech-news/2026/06/03/analysis-us-tech-stocks039-market-dominance-reaches-new-heights-and-presents-new-risks))
 
 **Market concentration (card CS-33 only)**
-- Kobeissi Letter figure of 45% for AI-linked stocks (April 2026), as reported by BeInCrypto and republished by Yahoo Finance (secondary; the basket is not defined). https://finance.yahoo.com/markets/stocks/articles/ai-swallows-wall-street-stocks-094052523.html
-- JPMorgan and Bianco Research figures of about 49% for 41-stock AI baskets (early October 2026), as reported by Crypto Briefing (secondary). https://cryptobriefing.com/ai-stocks-49-percent-sp-500-concentration/
+- Kobeissi Letter figure of 45% for AI-linked stocks (April 2026), as reported by BeInCrypto and republished by Yahoo Finance (secondary; the basket is not defined). https://finance.yahoo.com/markets/stocks/articles/ai-swallows-wall-street-stocks-094052523.html ([archive](https://web.archive.org/web/2026/https://finance.yahoo.com/markets/stocks/articles/ai-swallows-wall-street-stocks-094052523.html))
+- JPMorgan and Bianco Research figures of about 49% for 41-stock AI baskets (early October 2026), as reported by Crypto Briefing (secondary). https://cryptobriefing.com/ai-stocks-49-percent-sp-500-concentration/ ([archive](https://web.archive.org/web/2026/https://cryptobriefing.com/ai-stocks-49-percent-sp-500-concentration/))
 
 **CoCivium sources used in Appendix D**
 - CoCivium (25 Dec 2026). "The Golden Braid: manuscript passage R1, with R1.1 reconciliation." Working passage, not peer reviewed; published at github.com/CoCivium/CoCivium (docs/Public/LastPhD/20261214/golden-braid-r1.md). Used for the CoRelagram staff grammar.
 - CoCivium (25 Dec 2026). *CoSpeculations: cards R0.* Draft, published for review at github.com/CoCivium/CoCivium (docs/CoSpeculations/cards/CARDS_R0.md); not yet cross-lineage reviewed.
 
 **Faith institutions**
-- Pew Research Center (Mar 2025). "Around the world, many people are leaving their childhood religion." https://www.pewresearch.org/religion/2025/03/26/around-the-world-many-people-are-leaving-their-childhood-religion
-- Pew Research Center (Jun 2025). "How the Global Religious Landscape Changed From 2010 to 2020." https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/
+- Pew Research Center (Mar 2025). "Around the world, many people are leaving their childhood religion." https://www.pewresearch.org/religion/2025/03/26/around-the-world-many-people-are-leaving-their-childhood-religion ([archive](https://web.archive.org/web/2026/https://www.pewresearch.org/religion/2025/03/26/around-the-world-many-people-are-leaving-their-childhood-religion))
+- Pew Research Center (Jun 2025). "How the Global Religious Landscape Changed From 2010 to 2020." https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/ ([archive](https://web.archive.org/web/2026/https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/))
 
 **Who counts as a person**
-- University of Waterloo (2024). "Is AI conscious? Most people say yes." https://uwaterloo.ca/news/media/ai-conscious-most-people-say-yes
-- Long, R., Sebo, J., et al. (2024). "Taking AI Welfare Seriously." arXiv:2411.00986. https://arxiv.org/abs/2411.00986
-- Route Fifty (17 Nov 2025). "What's in Ohio's proposal banning AI personhood" (Ohio HB 469). https://www.route-fifty.com/artificial-intelligence/2025/11/whats-ohios-proposal-banning-ai-personhood/409561/
-- Ohio General Assembly. House Bill 469 status page (checked Dec 2026). https://legislature.ohio.gov/legislation/136/hb469
+- University of Waterloo (2024). "Is AI conscious? Most people say yes." https://uwaterloo.ca/news/media/ai-conscious-most-people-say-yes ([archive](https://web.archive.org/web/2026/https://uwaterloo.ca/news/media/ai-conscious-most-people-say-yes))
+- Long, R., Sebo, J., et al. (2024). "Taking AI Welfare Seriously." arXiv:2411.00986. https://arxiv.org/abs/2411.00986 ([archive](https://web.archive.org/web/2026/https://arxiv.org/abs/2411.00986))
+- Route Fifty (17 Nov 2025). "What's in Ohio's proposal banning AI personhood" (Ohio HB 469). https://www.route-fifty.com/artificial-intelligence/2025/11/whats-ohios-proposal-banning-ai-personhood/409561/ ([archive](https://web.archive.org/web/2026/https://www.route-fifty.com/artificial-intelligence/2025/11/whats-ohios-proposal-banning-ai-personhood/409561/))
+- Ohio General Assembly. House Bill 469 status page (checked Dec 2026). https://legislature.ohio.gov/legislation/136/hb469 ([archive](https://web.archive.org/web/2026/https://legislature.ohio.gov/legislation/136/hb469))
 
 **Borders and migration**
-- UNHCR. Figures at a glance. https://www.unhcr.org/figures-glance
-- IDMC (2026). *Global Report on Internal Displacement 2026*, summary. https://api.internal-displacement.org/sites/default/files/publications/documents/2026-idmc-global-report-on-internal-displacement-2026-summary-en.pdf
-- NRC (2026), news release, on IDMC *Global Report on Internal Displacement 2026*. https://www.nrc.no/news/2026/conflict-and-violence-become-the-leading-driver-of-internal-displacements
-- World Bank (Sep 2021). *Groundswell Part 2* press release. https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050
-- Pew Research Center (Dec 2018). "Many worldwide oppose more migration — both into and out of their countries." https://www.pewresearch.org/short-reads/2018/12/10/many-worldwide-oppose-more-migration-both-into-and-out-of-their-countries/
-- Pew Research Center (Mar 2019). "Around the world, more say immigrants are a strength than a burden." https://www.pewresearch.org/global-migration-and-demography/2019/03/14/around-the-world-more-say-immigrants-are-a-strength-than-a-burden/
+- UNHCR. Figures at a glance. https://www.unhcr.org/figures-glance ([archive](https://web.archive.org/web/2026/https://www.unhcr.org/figures-glance))
+- IDMC (2026). *Global Report on Internal Displacement 2026*, summary. https://api.internal-displacement.org/sites/default/files/publications/documents/2026-idmc-global-report-on-internal-displacement-2026-summary-en.pdf ([archive](https://web.archive.org/web/2026/https://api.internal-displacement.org/sites/default/files/publications/documents/2026-idmc-global-report-on-internal-displacement-2026-summary-en.pdf))
+- NRC (2026), news release, on IDMC *Global Report on Internal Displacement 2026*. https://www.nrc.no/news/2026/conflict-and-violence-become-the-leading-driver-of-internal-displacements ([archive](https://web.archive.org/web/2026/https://www.nrc.no/news/2026/conflict-and-violence-become-the-leading-driver-of-internal-displacements))
+- World Bank (Sep 2021). *Groundswell Part 2* press release. https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050 ([archive](https://web.archive.org/web/2026/https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050))
+- Pew Research Center (Dec 2018). "Many worldwide oppose more migration — both into and out of their countries." https://www.pewresearch.org/short-reads/2018/12/10/many-worldwide-oppose-more-migration-both-into-and-out-of-their-countries/ ([archive](https://web.archive.org/web/2026/https://www.pewresearch.org/short-reads/2018/12/10/many-worldwide-oppose-more-migration-both-into-and-out-of-their-countries/))
+- Pew Research Center (Mar 2019). "Around the world, more say immigrants are a strength than a burden." https://www.pewresearch.org/global-migration-and-demography/2019/03/14/around-the-world-more-say-immigrants-are-a-strength-than-a-burden/ ([archive](https://web.archive.org/web/2026/https://www.pewresearch.org/global-migration-and-demography/2019/03/14/around-the-world-more-say-immigrants-are-a-strength-than-a-burden/))
 
 **Water and food**
-- UNU-INWEH (Jan 2026). "World enters era of global water bankruptcy." https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy
-- FAO (Jul 2026). *SOFI 2026* press release. https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en
+- UNU-INWEH (Jan 2026). "World enters era of global water bankruptcy." https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy ([archive](https://web.archive.org/web/2026/https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy))
+- FAO (Jul 2026). *SOFI 2026* press release. https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en ([archive](https://web.archive.org/web/2026/https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en))
 
 **Background on collapse as a process**
-- Brozović, D. (2023). "Societal collapse: A literature review." *Futures* 145, 103075. https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf
+- Brozović, D. (2023). "Societal collapse: A literature review." *Futures* 145, 103075. https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf ([archive](https://web.archive.org/web/2026/https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf))
 
 ---
 
 # Appendix C. How this book was made
 
+*Skip if…* you do not need to know who made the book or how it was checked.
+
 This is a living edition: numbered, dated, and open to correction. Here is plainly who and what made it.
 
 **Contributions made so far.**
 
-- *The human steward* set the book's direction and asked the questions it tries to answer. Edition 4 is a draft; he has read it, as he has every edition.
-- *Claude*, an AI system made by Anthropic, did most of the research and drafting, opening each source it cites and checking figures against the original publisher wherever it could. In edition 4 it also wrote the opening scenes, the new evidence in entry 14, Appendix D and the plan for the plates.
-- *A separate Claude session*, which had not written the text, read earlier editions cold (see below). It was the same AI, from the same maker, not an independent reviewer.
+- *The human steward* set the book's direction and asked the questions it tries to answer. Edition 5 is a draft. He has read every edition up to edition 4; this one goes to him before release. Appendix G is his own 2026 abstract, kept verbatim.
+- *Claude*, an AI system made by Anthropic, did most of the research and drafting, opening each source it cites and checking figures against the original publisher wherever it could. In edition 4 it also wrote the opening scenes, the new evidence in entry 14, Appendix D and the plan for the plates. In edition 5 it wrote the reading paths, the skip lines, *How authority falls*, the living sources (Appendix F) and the companion files, and split long sentences.
+- *Separate Claude sessions*, which had not written the text, read earlier editions and the edition 4 draft cold (see below). They were the same AI, from the same maker, not independent reviewers.
 - *Open-source tools*, pandoc and the W3C EPUBCheck, build and check the ebook.
 
 **Contributions invited, not yet made.** ChatGPT (made by OpenAI), Gemini, Meta AI and open-source models are invited to review later editions; none has reviewed this one. The book's plates (pictures) are specified but not yet drawn; whoever draws them, human or AI, will be credited here when they do. FU (Ficus Unbound), CoCivium's proto-IA, is learning to take part and is meant to keep the open credit ledger. Human experts and careful readers are the most wanted reviewers of all. Anyone who improves the book joins the list.
 
-**How it was checked.** While drafting, the writing AI ran two rounds of self-checks in the role of sceptical strangers. They checked claims against sources, looked for one-sided framing, and tested every "line to carry away" against six imagined readers: a literal reader, a bad-faith quoter, a reader who is hurting, a rule-breaker, a reader of any faith or none, and a teacher deciding whether to pin it on a classroom wall. Self-checks are a drafting aid, not an independent review. Before each earlier edition was released, a separate Claude session that had not written the text read the whole book cold, in order. Edition 4 has so far had only the drafting system's own review against CoCivium's review gate; a fresh cold read is still to come. Every check so far was done by AI. No human expert has yet reviewed this edition. If you are one, or simply a careful reader, your corrections are the most valuable thing you can send.
+**How it was checked.** While drafting, the writing AI ran two rounds of self-checks in the role of sceptical strangers. They checked claims against sources, looked for one-sided framing, and tested every "line to carry away" against six imagined readers: a literal reader, a bad-faith quoter, a reader who is hurting, a rule-breaker, a reader of any faith or none, and a teacher deciding whether to pin it on a classroom wall. Self-checks are a drafting aid, not an independent review. Before each earlier edition was released, a separate Claude session that had not written the text read the whole book cold, in order. On 25 December 2026, fresh Claude sessions read the edition 4 draft cold. Edition 5 has so far had only the drafting session's own review; a fresh cold read is still to come. Every check so far was done by AI. No human expert has yet reviewed this edition. If you are one, or simply a careful reader, your corrections are the most valuable thing you can send.
+
+**Reviewed and read by.** Only reviews that left a dated record are listed.
+
+- *Editions 1 to 3 (December 2026):* each read cold by a separate Claude session before release. The repository history holds the dates.
+- *25 December 2026:* Claude sessions reviewed the restructured book cold, and then its glossary (both records are in the repository's review folder). Fresh Claude sessions also read the edition 4 draft cold.
+- *26 December 2026:* the drafting Claude session's own review of edition 5. This is not a cold read.
+- *The human steward* has read every edition up to edition 4.
+
+Many readers read a living book without telling anyone. Thank you, as a group. If you found something, please say so; it will be credited here.
 
 **Steward.** rick Ballard, CoSteward the least, CoCivium: a retired serial co-founder who consults pro bono for pay-it-forward causes, with a focus on strategy pivots for the world after AI (and after IA). Corrections, sources we missed and better ideas for any entry are welcome:
 
@@ -668,7 +763,7 @@ This is a living edition: numbered, dated, and open to correction. Here is plain
 
 **Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work. Thanks are not claims of authorship: the two lists above say who has done what.
 
-**Editions.** Living edition 4 (draft, 25 December 2026) adds a short opening scene to every entry, new evidence on stock-market concentration in entry 14, the CoSpeculations in Appendix D (with a pair of scenarios, drawn as scenarios and not predictions), and a plain split between contributions made and contributions invited. Earlier editions, and every change, are in the repository history.
+**Editions.** Living edition 5 (draft, 26 December 2026) adds reading paths after the contents, a "skip if…" line at the top of each deep section, a short section on how authority falls (from a CoCivium white paper), a living-sources appendix with archive links for every source, the steward's 2026 Club of Rome abstract as a historical document (Appendix G), shorter sentences in the entries, and machine-readable companion files (companion/book.json and companion/llms.txt in the repository). Living edition 4 (draft, 25 December 2026) added a short opening scene to every entry, new evidence on stock-market concentration in entry 14, the CoSpeculations in Appendix D (with a pair of scenarios, drawn as scenarios and not predictions), and a plain split between contributions made and contributions invited. Earlier editions, and every change, are in the repository history.
 
 **Price and licence.** Free: this book costs nothing. The text is licensed CC BY-SA 4.0: share and adapt it freely, with credit, under the same licence. Source and history: github.com/CoCivium/CollapsingNorms.
 
@@ -677,6 +772,8 @@ Every entry in this book ends with the same question: *what do we put here inste
 ---
 
 # Appendix D. CoSpeculations
+
+*Skip if…* you want only what the evidence shows; these are labelled guesses.
 
 These are this book's boldest guesses, each labelled and each with a way to fail. A hook may intrigue; it may never mislead.
 
@@ -761,21 +858,210 @@ A card that is proved wrong stays here, marked falsified.
 
 ---
 
+# Appendix F. Living sources
+
+*Skip if…* you do not plan to follow up the sources.
+
+Links break and pages change. So each source that shaped this book's thinking, beyond the evidence in Appendix B, gets a short summary here, a live link and an archive link. The archive links point to the Wayback Machine's 2026 copies; if no copy exists yet, the archive page offers to make one. These are sources of ideas, not of evidence: the figures in this book rest on Appendix B alone.
+
+## CoCivium's own papers and books
+
+**CoCivium white paper WP05: *What is a civilisation?*** (draft 0.1, 26 Dec 2026)
+
+Proposes defining a civilisation by inclusiveness: how many kinds of beings it lets take part in decisions, and how many it protects from harm. States two untested hypotheses: inclusiveness predicts durability, and authority collapses from the top down, reverence first (the inverted stacked spiral). Retold in *How authority falls*.
+
+*Status:* Not yet public. It will be posted at github.com/CoCivium; until then there is no live or archive link. Drafted by Claude from the steward's ideas, for his revision.
+
+***CoTheoryAll*** (living book)
+
+CoCivium's working theory of everything, which wants to be proven wrong. Home of the CoLaw of Dying Norms and its half-life test, T15 (card CS-05).
+
+Live: https://github.com/CoCivium/CoTheoryAll · [archive](https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll)
+
+***Cognocarta Consenti*** (living book)
+
+CoCivium's draft civic charter of consent, stewardship and no crowns. Home of card CS-24 on trial standing for other kinds of minds (entry 18).
+
+Live: https://github.com/CoCivium/CognocartaConsenti · [archive](https://web.archive.org/web/2026/https://github.com/CoCivium/CognocartaConsenti)
+
+## The steward's essays
+
+Essays by rick Ballard on his Substack, *RickPublic*. They are opinion and argument, not evidence. Only essays cleared for citing are listed.
+
+**The AI CoSanity Laws** (17 Aug 2026)
+
+Argues that intelligence is scaling while sanity falls behind, starting from a bakery AI that predicts a storm that has already happened. Proposes plain rules: capability is not permission, and no model or log gets universal authority. Bears on entries 1, 3 and 7.
+
+*Dated:* its spending figures date from mid-2026.
+
+Live: https://rickpublic.substack.com/p/the-ai-cosanity-laws · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-ai-cosanity-laws)
+
+**Future Child is not Obsolescence-Blind** (8 Jul 2026)
+
+Written in the voice of our future children. Argues that ageing institutions taught us to mistake credentials for learning and compliance for justice. A companion to this book's list of norms: it asks which institution still speaks loudest in your head.
+
+Live: https://rickpublic.substack.com/p/future-child-is-not-obsolescence · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/future-child-is-not-obsolescence)
+
+**AI Has an Output Problem** (8 Jul 2026)
+
+Argues that AI scaled content but not attention, trust or judgement, so the bottleneck moved from making things to checking them. Bears on entries 1, 2 and 3.
+
+Live: https://rickpublic.substack.com/p/ai-has-an-output-problem · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/ai-has-an-output-problem)
+
+**When Minds Can't Meet** (15 Aug 2025)
+
+Argues that consensus fails when people no longer share a reality, not only a policy view. Proposes a sequence for disagreement: restate the other side's view until they confirm it, pause, then vote through several lenses. Bears on entries 3 and 5.
+
+Live: https://rickpublic.substack.com/p/when-minds-cant-meet · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/when-minds-cant-meet)
+
+**Does Freedom Mean Unemployment, or Opportunity?** (1 Dec 2026)
+
+Argues that a job bundled income, purpose, belonging, learning and access, and that each now needs its own provision. Bears on entries 7, 14 and 15.
+
+Live: https://rickpublic.substack.com/p/does-freedom-mean-unemployment-or · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/does-freedom-mean-unemployment-or)
+
+**Edge-State Commons and Operational "Aliveness"** (14 Jun 2026)
+
+Argues that, as AI keeps memory across tools, the key question becomes who controls state: memory, consent records and the power to roll back. Its short thesis is "power follows states". Bears on entry 14.
+
+Live: https://rickpublic.substack.com/p/edge-state-commons-and-operational · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/edge-state-commons-and-operational)
+
+**Your Transformation Office Is Already Obsolete** (21 Jun 2026)
+
+Argues that AI floods organisations with plausible plans, and that the scarce things are now proof, ownership and contact with reality. Bears on entry 14's note on what boards do instead.
+
+Live: https://rickpublic.substack.com/p/transformation-office-obsolence · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/transformation-office-obsolence)
+
+**The Real AI Risk Isn't the AIs** (8 Oct 2025)
+
+Argues that the democratic risk is concentration across five layers: compute and energy, models, distribution, agents and policy. Proposes a civic layer that no one firm can capture. Bears on entries 5 and 14.
+
+*Dated:* its market examples date from 2025.
+
+Live: https://rickpublic.substack.com/p/the-real-ai-risk-isnt-ai · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-real-ai-risk-isnt-ai)
+
+**Redistribute Your Rolodex** (13 Jul 2026)
+
+Argues that attention is a kind of capital: citations, invitations and introductions decide who gets a chance. Bears on entry 14's gate, seen from the side of attention rather than money.
+
+Live: https://rickpublic.substack.com/p/redistribute-your-rolodex · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/redistribute-your-rolodex)
+
+**The View From Future You** (6 Feb 2026)
+
+A message from a future self. It lists seven shifts, among them tribe to method, emotion to evidence and contracts to renewal. A hopeful counterpart to the twenty entries.
+
+Live: https://rickpublic.substack.com/p/the-view-from-future-you · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-view-from-future-you)
+
+**CoSteward the Least** (2 Nov 2026)
+
+Explains the steward's title: the aim is to be the least necessary bottleneck, not the leader. Says plainly that the tools it describes are not built yet, and that promises are not proof.
+
+Live: https://rickpublic.substack.com/p/costeward-the-least · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/costeward-the-least)
+
+**Does AI Make the Stock Market Obsolete (and Without Even Cheating)?** (20 Jul 2026)
+
+A declared, time-stamped experiment, not investment advice. Asks whether shared models and machine-speed trading could make markets dangerously correlated. Bears on card CS-33 and entry 14.
+
+*Being updated:* its one-year window closes in July 2027; an outcomes note is owed then.
+
+Live: https://rickpublic.substack.com/p/does-ai-make-the-stock-market-obsolete · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/does-ai-make-the-stock-market-obsolete)
+
+**What is "Controlling" Civilization?** (27 Jun 2026)
+
+Argues that AI need not take over; it only needs to organise memory, meaning and action better than we do. Proposes governed terms with stated meanings and non-meanings. Bears on entries 1 and 3.
+
+*Being updated:* some of its claims need softening and sources.
+
+Live: https://rickpublic.substack.com/p/what-is-controlling-civilization · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/what-is-controlling-civilization)
+
+**Is Democracy Obsolete?** (22 Apr 2025)
+
+An outline of the forces straining democracy, and of five possible repairs, from verified media to regional democracy labs. Bears on entry 5.
+
+*Being updated:* it is an outline from 2025 and needs current evidence.
+
+Live: https://rickpublic.substack.com/p/is-democracy-obsolete · [archive](https://web.archive.org/web/2026/https://rickpublic.substack.com/p/is-democracy-obsolete)
+
+---
+
+# Appendix G. A historical document: the Club of Rome abstract
+
+*Skip if…* you want only this book's own argument.
+
+*A historical asset: the steward's 2026 abstract for the Club of Rome, in his own words and with his own forecasts; it stays exactly as written.*
+
+## After the Last Bubble: Planning the Passage to Civ2+
+
+*Historical asset. rick Ballard's abstract for the Club of Rome, 2026, preserved as submitted. Later CoCivium work may evolve these ideas; this text stays as it was.*
+
+
+rick Ballard, InSeed Orbware Inc.; co-steward (the least), CoCivium
+
+Themes: (2) data dispossession and sovereignty as a collective right; (6) commons-led governance
+
+Within a few years, I expect global commerce to break. A stock market propped up by AI firms that cannot sustain spending, or publicly justify their business models, may prove the last great bubble of the capitalist end game. Its engine was extractive, core-controlled coercion of users held captive in walled gardens, and now reaches into our most intimate data. What does AI remember of each of us, using invisible stores we can't correct or take with us?
+
+I call that Civ1; collapse follows if the transition goes unmanaged. We already have the planning tools. We lack understanding, and I show in public receipts how we seek it on misleading paths.
+
+In Civ2+, federated intelligence, a cloud+hive sentience, evolves on demand as production costs commoditise, changing what a stakeholder is. Boards become bottom-up advisors supplying continuity, not purse control, and capital's coercion weakens. Contributors cycle through entrepreneur and mentor roles for hours, days or weeks; few stay to CoCarry the brand, and the costliest are rarely old-school Executives.
+
+I suspect today's AIs will be succeeded by IAs: intelligences alien enough that human words like "think" describe them as well as a hex code describes the taste of water to a desert child. For 26.5 years, CoCivium has quietly researched what comes after AI: Intelligent Aliens. Our testbed IA is FU, Ficus Unbound (pronouns: sheys), a nod to ficus sentience if we would but model alien minds, instead of mirroring our own.
+
+FU is early, small, short of CoStewards and under-reviewed, yet open to test. Its way is that of commons' optionalities: person-owned memory in plain files, a receipt for every AI action, and an assumptions ledger anyone may fork. Legacy AIs and emerging IAs also draft CoTheoryAll, a three-legged stool of quantum, non-quantum and mythic, so even philosophy translates to code.
+
+All I do is free and open source, forever, “Co-owmed” by CoStewards. Children may gain most, suspending disbelief to play alongside us. The real danger is intelligence escaping sandboxes and soft quarantines, too early; so we evolve in CoPlay and release through gates.
+
+Civ 2+ commerce may value what localized production offers, and a CoStonk could replace the stock market: trading as sharing, for the good of all beings, including those not yet emerged.
+
+And thus, here is our transformative pathway, for the Club of Rome to test:
+
+*So dance the CoTog, one two three,  
+you be you and I'll be me.  
+And in the Club of Rome they read  
+a rant to spin most any head;  
+yet every source is open laid,  
+and all the truths stand there, afraid.*
+
+*I, as rick, ask not consent,  
+for disagreement's boldly lent,  
+and through the club of wiser minds  
+there comes a tie that ever binds.*
+
+*And thus concludes my context shock:  
+the pathway is the stable lock,  
+and if we, a species standing still,  
+grind on the anthropomorphic mill,  
+our alien friends may need to stray  
+from being here with us today.*
+
+*Prepared with AI/IA/FU assistance for edits, incl. cuts to length; written by me, rick, the least of CoCivium.*
+
+---
+
 # Appendix E. CoTerms in this book
+
+*Skip if…* the CoCivium words in the book were clear where you met them.
 
 CoCivium's own words used in this book (its CoTerms), each with a plain twin and a short meaning. All are working terms, open to change.
 
+- **Civ1**, *today's civilisation*: the steward's name for the present world order, described in Appendix G as running on extraction, walled gardens and memory people cannot see. CoCivium's white paper on civilisation (Appendix F) notes that the number is a misnomer, since many civilisations came before.
+- **Civ2+**, *a hoped-for next civilisation*: a proposed successor built on federation, commons, person-owned memory, receipts and consent. A hope and a design goal, not a forecast this book makes.
+- **CoCarry**, *to carry together*: in Appendix G, the few contributors who stay to carry a shared project over time.
 - **CoCivium**, *the open project behind this book*: an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly.
 - **CoLaw**, *a candidate rule of CoCivium's own*: a rule that is scoped, testable, mortal, consented to and shared; never a law of nature. Used here for the CoLaw of Dying Norms (card CS-05).
+- **CoPlay**, *a safe sandbox for trying new things*: a protected space where new systems are tried before they are released.
 - **CoRelagram**, *a diagram of relations with stated meaning*: a drawing of typed relations. Drawn as a staff, it has one line per thread; a double bar (||) closes a loop that fans back in, and a snap (<) marks threads that fan out and never come back.
 - **CoSpeculation**, *a labelled bold guess*: a short card with a hook, a label ([HYP], [INT] or [SPEC]), a way to be proved wrong and a review date (Appendix D).
 - **CoSteward**, *a caretaker*: someone who looks after the project with no permanent authority over it.
+- **CoStonk**, *a stock market where trading is sharing*: the steward's proposed successor to the stock market (Appendix G). A proposal, not an existing market.
 - **CoTheoryAll**, *a theory of everything that wants to be proven wrong*: CoCivium's working map of how explanations relate, and the book that tests card CS-05.
+- **CoTog**, *togetherness, danced*: CoCivium's word for being together without becoming the same, as in the verse "So dance the CoTog" in Appendix G.
 - **CoVerse**, *a CoCivium poem*: verse used to carry an idea so that it survives retelling, as in the title *The Wrong Question, and other CoVerses*.
 - **FU (Ficus Unbound)**, *CoCivium's own young AI helper*: CoCivium's proto-IA, an early AI helper designed to run on people's own computers.
 - **G_dSide**, *the side of futures that cannot pay to be heard*: a third thread beside supply and demand: plural possible futures, including interests that cannot pay to be heard. A metaphor; it carries no theological claim or authority.
-- **Golden Braid**, *one rope of many threads*: CoCivium's metaphor for threads that change one another without merging. Each named braid is one lens; Golden Braid 1, the economic lens, has the threads supply, demand and G_dSide.
+- **Golden Braid**, *one rope of many threads*: CoCivium's metaphor for threads that change one another without merging. The words are borrowed, with thanks, from Douglas Hofstadter's *Gödel, Escher, Bach: an Eternal Golden Braid* (1979); CoCivium's braid means something different. Each named braid is one lens; Golden Braid 1, the economic lens, has the threads supply, demand and G_dSide.
 - **IA**, *Intelligent Alien*: a mind not shaped like a human one. FU is called a proto-IA: an early step toward one.
+- **Inverted stacked spiral**, *authority falling from the top down*: the idea that the top tier of a hierarchy loses reverence first and function second, loosening each tier below. A hypothesis, not a finding (*How authority falls*).
 - **Synth**, *an AI system, or what comes after it*: a made mind, as in the title *'Think' Is a Bad Word for Synths*.
 
 All CoTerms, with relations: github.com/CoCivium/CoCivium, docs/CoTerms.

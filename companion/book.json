@@ -1,0 +1,691 @@
+{
+ "schema": "cocivium-book-companion/0.1",
+ "title": "The Order of Collapsing Norms",
+ "subtitle": "Before the Crash We Can Still Avoid",
+ "edition": "Living edition 5 (draft)",
+ "edition_date": "2026-12-26",
+ "author": "rick Ballard, CoSteward the least, CoCivium",
+ "made_with": "Drafted mostly by Claude (Anthropic) under the steward's direction; every AI review so far by Claude sessions; credit left open (see the book's 'How this book was made').",
+ "licence": "CC BY-SA 4.0",
+ "source": "https://github.com/CoCivium/CollapsingNorms",
+ "label_key": {
+  "EST": "established in the cited literature",
+  "HYP": "hypothesis with a stated falsifier and a review date",
+  "INT": "interpretation, a way of reading; never evidence",
+  "SPEC": "speculation, not yet in a form that can fail"
+ },
+ "labels_used": {
+  "INT": 8,
+  "HYP": 9,
+  "SPEC": 4
+ },
+ "cospeculation_cards": [
+  {
+   "id": "CS-05",
+   "hook": "Every norm dies, including this one",
+   "label": "INT",
+   "where": "Before you start; Appendix A"
+  },
+  {
+   "id": "CS-06",
+   "hook": "The first career rung may be thinning, starting in AI-exposed jobs",
+   "label": "HYP",
+   "where": "entry 7"
+  },
+  {
+   "id": "CS-07",
+   "hook": "Money still guards doors: fewer of them, and bigger ones",
+   "label": "HYP",
+   "where": "entry 14"
+  },
+  {
+   "id": "CS-32",
+   "hook": "Rationed minds make rationed commons",
+   "label": "INT",
+   "where": "entry 14"
+  },
+  {
+   "id": "CS-33",
+   "hook": "When one idea holds nearly half the market, the market holds its breath",
+   "label": "INT",
+   "where": "entries 10 and 14"
+  },
+  {
+   "id": "CS-24",
+   "hook": "Other kinds of minds might get trial standing, granted and withdrawn safely",
+   "label": "HYP",
+   "where": "home: Cognocarta Consenti, Article 10; cited at entry 18"
+  },
+  {
+   "id": "CS-30",
+   "hook": "Robots may change what your place is, more than take it",
+   "label": "HYP",
+   "where": "home: Things You Need To Know, Hypothesis 24; cited at entry 7"
+  }
+ ],
+ "coterms": [
+  {
+   "term": "Civ1",
+   "plain_twin": "today's civilisation",
+   "meaning": "the steward's name for the present world order, described in Appendix G as running on extraction, walled gardens and memory people cannot see. CoCivium's white paper on civilisation (Appendix F) notes that the number is a misnomer, since many civilisations came before."
+  },
+  {
+   "term": "Civ2+",
+   "plain_twin": "a hoped-for next civilisation",
+   "meaning": "a proposed successor built on federation, commons, person-owned memory, receipts and consent. A hope and a design goal, not a forecast this book makes."
+  },
+  {
+   "term": "CoCarry",
+   "plain_twin": "to carry together",
+   "meaning": "in Appendix G, the few contributors who stay to carry a shared project over time."
+  },
+  {
+   "term": "CoCivium",
+   "plain_twin": "the open project behind this book",
+   "meaning": "an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly."
+  },
+  {
+   "term": "CoLaw",
+   "plain_twin": "a candidate rule of CoCivium's own",
+   "meaning": "a rule that is scoped, testable, mortal, consented to and shared; never a law of nature. Used here for the CoLaw of Dying Norms (card CS-05)."
+  },
+  {
+   "term": "CoPlay",
+   "plain_twin": "a safe sandbox for trying new things",
+   "meaning": "a protected space where new systems are tried before they are released."
+  },
+  {
+   "term": "CoRelagram",
+   "plain_twin": "a diagram of relations with stated meaning",
+   "meaning": "a drawing of typed relations. Drawn as a staff, it has one line per thread; a double bar (||) closes a loop that fans back in, and a snap (<) marks threads that fan out and never come back."
+  },
+  {
+   "term": "CoSpeculation",
+   "plain_twin": "a labelled bold guess",
+   "meaning": "a short card with a hook, a label ([HYP], [INT] or [SPEC]), a way to be proved wrong and a review date (Appendix D)."
+  },
+  {
+   "term": "CoSteward",
+   "plain_twin": "a caretaker",
+   "meaning": "someone who looks after the project with no permanent authority over it."
+  },
+  {
+   "term": "CoStonk",
+   "plain_twin": "a stock market where trading is sharing",
+   "meaning": "the steward's proposed successor to the stock market (Appendix G). A proposal, not an existing market."
+  },
+  {
+   "term": "CoTheoryAll",
+   "plain_twin": "a theory of everything that wants to be proven wrong",
+   "meaning": "CoCivium's working map of how explanations relate, and the book that tests card CS-05."
+  },
+  {
+   "term": "CoTog",
+   "plain_twin": "togetherness, danced",
+   "meaning": "CoCivium's word for being together without becoming the same, as in the verse \"So dance the CoTog\" in Appendix G."
+  },
+  {
+   "term": "CoVerse",
+   "plain_twin": "a CoCivium poem",
+   "meaning": "verse used to carry an idea so that it survives retelling, as in the title *The Wrong Question, and other CoVerses*."
+  },
+  {
+   "term": "FU (Ficus Unbound)",
+   "plain_twin": "CoCivium's own young AI helper",
+   "meaning": "CoCivium's proto-IA, an early AI helper designed to run on people's own computers."
+  },
+  {
+   "term": "G_dSide",
+   "plain_twin": "the side of futures that cannot pay to be heard",
+   "meaning": "a third thread beside supply and demand: plural possible futures, including interests that cannot pay to be heard. A metaphor; it carries no theological claim or authority."
+  },
+  {
+   "term": "Golden Braid",
+   "plain_twin": "one rope of many threads",
+   "meaning": "CoCivium's metaphor for threads that change one another without merging. Each named braid is one lens; Golden Braid 1, the economic lens, has the threads supply, demand and G_dSide."
+  },
+  {
+   "term": "IA",
+   "plain_twin": "Intelligent Alien",
+   "meaning": "a mind not shaped like a human one. FU is called a proto-IA: an early step toward one."
+  },
+  {
+   "term": "Inverted stacked spiral",
+   "plain_twin": "authority falling from the top down",
+   "meaning": "the idea that the top tier of a hierarchy loses reverence first and function second, loosening each tier below. A hypothesis, not a finding (*How authority falls*)."
+  },
+  {
+   "term": "Synth",
+   "plain_twin": "an AI system, or what comes after it",
+   "meaning": "a made mind, as in the title *'Think' Is a Bad Word for Synths*."
+  }
+ ],
+ "sources": [
+  {
+   "cite": "Nightingale, S. J. & Farid, H. (2022). \"AI-synthesized faces are indistinguishable from real faces and more trustworthy.\" *PNAS*.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8872790",
+   "archive": "https://web.archive.org/web/2026/https://pmc.ncbi.nlm.nih.gov/articles/PMC8872790"
+  },
+  {
+   "cite": "Reuters Institute (2025). *Digital News Report 2025*, Executive summary.",
+   "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary",
+   "archive": "https://web.archive.org/web/2026/https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary"
+  },
+  {
+   "cite": "Edelman (2026). \"2026 Edelman Trust Barometer: Society Slides into Insularity.\"",
+   "url": "https://www.edelman.com/news-awards/2026-edelman-trust-barometer-society-slides-into-insularity",
+   "archive": "https://web.archive.org/web/2026/https://www.edelman.com/news-awards/2026-edelman-trust-barometer-society-slides-into-insularity"
+  },
+  {
+   "cite": "HEPI (2026). *Student Generative AI Survey 2026*.",
+   "url": "https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/",
+   "archive": "https://web.archive.org/web/2026/https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/"
+  },
+  {
+   "cite": "UN News (Feb 2024). \"UN issues global alert over teacher shortage\" (UNESCO Global Report on Teachers).",
+   "url": "https://news.un.org/en/story/2024/02/1147067",
+   "archive": "https://web.archive.org/web/2026/https://news.un.org/en/story/2024/02/1147067"
+  },
+  {
+   "cite": "OECD (Dec 2023). \"Decline in educational performance only partly attributable to the COVID-19 pandemic\" (PISA 2022 results press release).",
+   "url": "https://www.oecd.org/en/about/news/press-releases/2023/12/decline-in-educational-performance-only-partly-attributable-to-the-covid-19-pandemic.html",
+   "archive": "https://web.archive.org/web/2026/https://www.oecd.org/en/about/news/press-releases/2023/12/decline-in-educational-performance-only-partly-attributable-to-the-covid-19-pandemic.html"
+  },
+  {
+   "cite": "WMO (2025). \"WMO report documents spiralling weather and climate impacts\" (*State of the Global Climate 2024*).",
+   "url": "https://wmo.int/media/press-release/wmo-report-documents-spiralling-weather-and-climate-impacts",
+   "archive": "https://web.archive.org/web/2026/https://wmo.int/media/press-release/wmo-report-documents-spiralling-weather-and-climate-impacts"
+  },
+  {
+   "cite": "WMO. *Global Annual to Decadal Climate Update (2025–2029)*.",
+   "url": "https://wmo.int/node/30168",
+   "archive": "https://web.archive.org/web/2026/https://wmo.int/node/30168"
+  },
+  {
+   "cite": "Stockholm Resilience Centre (Oct 2025). \"World reaches first climate tipping point: widespread mortality of coral reefs\" (Global Tipping Points Report 2025).",
+   "url": "https://www.stockholmresilience.org/research/research-stories/2025-10-13-world-reaches-first-climate-tipping-point---widespread-mortality-of-coral-reefs.html",
+   "archive": "https://web.archive.org/web/2026/https://www.stockholmresilience.org/research/research-stories/2025-10-13-world-reaches-first-climate-tipping-point---widespread-mortality-of-coral-reefs.html"
+  },
+  {
+   "cite": "IPCC (2023). *AR6 Synthesis Report*, Summary for Policymakers (statements A.3.5, C.1).",
+   "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+   "archive": "https://web.archive.org/web/2026/https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/"
+  },
+  {
+   "cite": "IEA (2025). *Renewables 2025*, Executive summary.",
+   "url": "https://www.iea.org/reports/renewables-2025/executive-summary",
+   "archive": "https://web.archive.org/web/2026/https://www.iea.org/reports/renewables-2025/executive-summary"
+  },
+  {
+   "cite": "IEA (Apr 2026). \"Data centre electricity use surged in 2025...\"",
+   "url": "https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions",
+   "archive": "https://web.archive.org/web/2026/https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions"
+  },
+  {
+   "cite": "Forster, P. M., et al. (2026). \"Indicators of Global Climate Change 2025.\" *Earth System Science Data* 18, 3889.",
+   "url": "https://essd.copernicus.org/articles/18/3889/2026/",
+   "archive": "https://web.archive.org/web/2026/https://essd.copernicus.org/articles/18/3889/2026/"
+  },
+  {
+   "cite": "Copernicus Climate Change Service (29 Oct 2026). \"How fast the world has moved closer to 1.5 °C.\"",
+   "url": "https://climate.copernicus.eu/how-fast-world-has-moved-closer-15degc-global-warming-paris-agreement",
+   "archive": "https://web.archive.org/web/2026/https://climate.copernicus.eu/how-fast-world-has-moved-closer-15degc-global-warming-paris-agreement"
+  },
+  {
+   "cite": "Ember (2026). *Global Electricity Review 2026*. and world data page",
+   "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/",
+   "archive": "https://web.archive.org/web/2026/https://ember-energy.org/latest-insights/global-electricity-review-2026/"
+  },
+  {
+   "cite": "V-Dem Institute (2026). *Democracy Report 2026*.",
+   "url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
+   "archive": "https://web.archive.org/web/2026/https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf"
+  },
+  {
+   "cite": "V-Dem press release (2026), via University of Gothenburg.",
+   "url": "https://www.gu.se/en/news/democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented",
+   "archive": "https://web.archive.org/web/2026/https://www.gu.se/en/news/democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented"
+  },
+  {
+   "cite": "Little, A. & Meng, A. (2024). \"Measuring Democratic Backsliding.\" *PS: Political Science & Politics*.",
+   "url": "https://papers.ssrn.com/abstract=4327307",
+   "archive": "https://web.archive.org/web/2026/https://papers.ssrn.com/abstract=4327307"
+  },
+  {
+   "cite": "OECD (Jul 2024). Trust Survey 2024 press release.",
+   "url": "https://oecd.org/en/about/news/press-releases/2024/07/governments-must-better-engage-all-citizens-to-tackle-growing-gaps-in-trust.html",
+   "archive": "https://web.archive.org/web/2026/https://oecd.org/en/about/news/press-releases/2024/07/governments-must-better-engage-all-citizens-to-tackle-growing-gaps-in-trust.html"
+  },
+  {
+   "cite": "OECD (2025). *OECD Employment Outlook 2025*, chapter 2, \"Setting the scene: Demographic change, economic growth and intergenerational inequalities.\"",
+   "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2025_194a947b-en/full-report/setting-the-scene-demographic-change-economic-growth-and-intergenerational-inequalities_9d481169",
+   "archive": "https://web.archive.org/web/2026/https://www.oecd.org/en/publications/oecd-employment-outlook-2025_194a947b-en/full-report/setting-the-scene-demographic-change-economic-growth-and-intergenerational-inequalities_9d481169"
+  },
+  {
+   "cite": "Euronews (Sep 2026), reporting OECD data (secondary; used only for Slovakia, Czechia, Poland).",
+   "url": "https://euronews.com/business/2026/09/23/locked-out-why-young-europeans-cant-afford-to-buy-homes",
+   "archive": "https://web.archive.org/web/2026/https://euronews.com/business/2026/09/23/locked-out-why-young-europeans-cant-afford-to-buy-homes"
+  },
+  {
+   "cite": "IMF *Finance & Development* (Dec 2024). \"Picture This: Housing Costs Mount.\"",
+   "url": "https://www.imf.org/en/Publications/fandd/issues/2024/12/picture-this-housing-costs-mount-marta-doroszczyk",
+   "archive": "https://web.archive.org/web/2026/https://www.imf.org/en/Publications/fandd/issues/2024/12/picture-this-housing-costs-mount-marta-doroszczyk"
+  },
+  {
+   "cite": "Statistics Canada (6 May 2026). \"Study: Millennials in the housing market.\"",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260506/dq260506b-eng.htm",
+   "archive": "https://web.archive.org/web/2026/https://www150.statcan.gc.ca/n1/daily-quotidien/260506/dq260506b-eng.htm"
+  },
+  {
+   "cite": "Destatis (2025 data). \"Germany has the highest proportion of rental tenants in the EU.\"",
+   "url": "https://www.destatis.de/Europa/EN/Topic/Population-Labour-Social-Issues/Social-issues-living-conditions/RentedAccommodation.html",
+   "archive": "https://web.archive.org/web/2026/https://www.destatis.de/Europa/EN/Topic/Population-Labour-Social-Issues/Social-issues-living-conditions/RentedAccommodation.html"
+  },
+  {
+   "cite": "Stanford Digital Economy Lab (Aug 2026). \"Canaries in the Coal Mine?\" update.",
+   "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+   "archive": "https://web.archive.org/web/2026/https://digitaleconomy.stanford.edu/news/canariesaug26/"
+  },
+  {
+   "cite": "ILO (2025). *Generative AI and Jobs: 2025 Update*.",
+   "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+   "archive": "https://web.archive.org/web/2026/https://www.ilo.org/publications/generative-ai-and-jobs-2025-update"
+  },
+  {
+   "cite": "Brookings / Yale Budget Lab (Oct 2025). \"New data show no AI jobs apocalypse—for now.\"",
+   "url": "https://www.brookings.edu/articles/new-data-show-no-ai-jobs-apocalypse-for-now/",
+   "archive": "https://web.archive.org/web/2026/https://www.brookings.edu/articles/new-data-show-no-ai-jobs-apocalypse-for-now/"
+  },
+  {
+   "cite": "OECD (Nov 2025). \"Rapidly ageing populations will continue to put pressure on pension systems\" (*Pensions at a Glance 2025* press release).",
+   "url": "https://www.oecd.org/en/about/news/press-releases/2025/11/rapidly-ageing-populations-will-continue-to-put-pressure-on-pension-systems.html",
+   "archive": "https://web.archive.org/web/2026/https://www.oecd.org/en/about/news/press-releases/2025/11/rapidly-ageing-populations-will-continue-to-put-pressure-on-pension-systems.html"
+  },
+  {
+   "cite": "OECD (2026). *International Migration Outlook 2026*, chapter on migrant long-term-care workers.",
+   "url": "https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/international-recruitment-and-retention-of-migrant-long-term-care-workers_6f501ce9.html",
+   "archive": "https://web.archive.org/web/2026/https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/international-recruitment-and-retention-of-migrant-long-term-care-workers_6f501ce9.html"
+  },
+  {
+   "cite": "WHO (Jun 2025). \"Social connection linked to improved health and reduced risk of early death.\"",
+   "url": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+   "archive": "https://web.archive.org/web/2026/https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death"
+  },
+  {
+   "cite": "Common Sense Media (Jul 2025). \"Nearly 3 in 4 Teens Have Used AI Companions.\"",
+   "url": "https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds",
+   "archive": "https://web.archive.org/web/2026/https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds"
+  },
+  {
+   "cite": "UN DESA Population Division. Global fertility note.",
+   "url": "https://www.un.org/development/desa/pd/node/4354",
+   "archive": "https://web.archive.org/web/2026/https://www.un.org/development/desa/pd/node/4354"
+  },
+  {
+   "cite": "UN DESA (2024). *World Population Prospects 2024: Key Messages*.",
+   "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf",
+   "archive": "https://web.archive.org/web/2026/https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+  },
+  {
+   "cite": "Pew Research Center (Aug 2025). \"5 facts about global fertility trends.\"",
+   "url": "https://www.pewresearch.org/short-reads/2025/08/15/5-facts-about-global-fertility-trends/",
+   "archive": "https://web.archive.org/web/2026/https://www.pewresearch.org/short-reads/2025/08/15/5-facts-about-global-fertility-trends/"
+  },
+  {
+   "cite": "WHO. Health workforce topic page.",
+   "url": "https://www.who.int/health-topics/health-workforce",
+   "archive": "https://web.archive.org/web/2026/https://www.who.int/health-topics/health-workforce"
+  },
+  {
+   "cite": "WHO (May 2025). \"Nursing workforce grows, but inequities threaten global health goals.\"",
+   "url": "https://www.who.int/news/item/11-05-2025-nursing-workforce-grows--but-inequities-threaten-global-health-goals",
+   "archive": "https://web.archive.org/web/2026/https://www.who.int/news/item/11-05-2025-nursing-workforce-grows--but-inequities-threaten-global-health-goals"
+  },
+  {
+   "cite": "OECD (Nov 2025). *Health at a Glance 2025* press release.",
+   "url": "https://www.oecd.org/en/about/news/press-releases/2025/11/healthcare-quality-improving-but-financial-pressures-rise.html",
+   "archive": "https://web.archive.org/web/2026/https://www.oecd.org/en/about/news/press-releases/2025/11/healthcare-quality-improving-but-financial-pressures-rise.html"
+  },
+  {
+   "cite": "OECD (2025). *Health at a Glance 2025*, \"Waiting times\".",
+   "url": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/waiting-times_3a1021fa.html",
+   "archive": "https://web.archive.org/web/2026/https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/waiting-times_3a1021fa.html"
+  },
+  {
+   "cite": "IMF (Apr 2026). *Fiscal Monitor*, Executive summary.",
+   "url": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/execsum.pdf.md",
+   "archive": "https://web.archive.org/web/2026/https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/execsum.pdf.md"
+  },
+  {
+   "cite": "Institute of International Finance (8 Dec 2026). *Global Debt Monitor: Competition for Global Capital Heats Up* (listing page).",
+   "url": "https://iif.com/Research/Capital-Flows-and-Debt/Global-Debt-Monitor",
+   "archive": "https://web.archive.org/web/2026/https://iif.com/Research/Capital-Flows-and-Debt/Global-Debt-Monitor"
+  },
+  {
+   "cite": "Reuters (Campos, R., 8 Dec 2026), \"Global debt hits record $372 trillion as competition for capital intensifies,\" reporting IIF data (secondary; used for 311%, 95.1% and the 2027 repayments), as republished by TimesLIVE.",
+   "url": "https://www.timeslive.co.za/news/world/2026-12-08-global-debt-hits-record-372-trillion-as-competition-for-capital-intensifies/",
+   "archive": "https://web.archive.org/web/2026/https://www.timeslive.co.za/news/world/2026-12-08-global-debt-hits-record-372-trillion-as-competition-for-capital-intensifies/"
+  },
+  {
+   "cite": "Swiss Re Institute (2026). Press release on 2025 nat cat losses.",
+   "url": "https://www.swissre.com/press-release/Wildfires-storms-floods-contribute-to-record-92-of-global-insured-losses-in-2025-says-Swiss-Re-Institute/7b39b1a5-b878-4a55-a5ff-bf5aa561a675",
+   "archive": "https://web.archive.org/web/2026/https://www.swissre.com/press-release/Wildfires-storms-floods-contribute-to-record-92-of-global-insured-losses-in-2025-says-Swiss-Re-Institute/7b39b1a5-b878-4a55-a5ff-bf5aa561a675"
+  },
+  {
+   "cite": "Swiss Re Institute. \"Natcat protection gap.\"",
+   "url": "https://swissre.com/institute/research/topics-and-risk-dialogues/climate-and-natural-catastrophe-risk/growing-exposure/Natcat-protection-gap.html",
+   "archive": "https://web.archive.org/web/2026/https://swissre.com/institute/research/topics-and-risk-dialogues/climate-and-natural-catastrophe-risk/growing-exposure/Natcat-protection-gap.html"
+  },
+  {
+   "cite": "ECB (Dec 2024). SPACE 2024 press release.",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr241219~172b929461.en.html",
+   "archive": "https://web.archive.org/web/2026/https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr241219~172b929461.en.html"
+  },
+  {
+   "cite": "BIS (2025). *Annual Economic Report*, Chapter III.",
+   "url": "https://www.bis.org/publ/arpdf/ar2025e3.htm",
+   "archive": "https://web.archive.org/web/2026/https://www.bis.org/publ/arpdf/ar2025e3.htm"
+  },
+  {
+   "cite": "Stanford HAI (2025). \"AI Index 2025: State of AI in 10 Charts.\"",
+   "url": "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts",
+   "archive": "https://web.archive.org/web/2026/https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts"
+  },
+  {
+   "cite": "Epoch AI (2025). \"LLM inference prices have fallen rapidly but unequally across tasks.\"",
+   "url": "https://epoch.ai/data-insights/ai-inference-price-trends",
+   "archive": "https://web.archive.org/web/2026/https://epoch.ai/data-insights/ai-inference-price-trends"
+  },
+  {
+   "cite": "Carta (2025). *Solo Founders Report 2025*.",
+   "url": "https://carta.com/data/solo-founders-report",
+   "archive": "https://web.archive.org/web/2026/https://carta.com/data/solo-founders-report"
+  },
+  {
+   "cite": "IEA (2026). *Key Questions on Energy and AI*, Executive summary.",
+   "url": "https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+   "archive": "https://web.archive.org/web/2026/https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+  },
+  {
+   "cite": "OECD (Feb 2026). \"AI firms capture 61 percent of global venture capital in 2025.\"",
+   "url": "https://www.oecd.org/en/about/news/announcements/2026/02/ai-firms-capture-61-percent-of-global-venture-capital-in-2025.html",
+   "archive": "https://web.archive.org/web/2026/https://www.oecd.org/en/about/news/announcements/2026/02/ai-firms-capture-61-percent-of-global-venture-capital-in-2025.html"
+  },
+  {
+   "cite": "Brynjolfsson, E., Li, D. & Raymond, L. \"Generative AI at Work.\" NBER Working Paper 31161 (later in *Quarterly Journal of Economics*).",
+   "url": "https://nber.org/papers/w31161",
+   "archive": "https://web.archive.org/web/2026/https://nber.org/papers/w31161"
+  },
+  {
+   "cite": "Acemoglu, D. (2024). \"The Simple Macroeconomics of AI.\" NBER Working Paper 32487.",
+   "url": "https://nber.org/papers/w32487",
+   "archive": "https://web.archive.org/web/2026/https://nber.org/papers/w32487"
+  },
+  {
+   "cite": "Goldman Sachs (Apr 2023). \"Generative AI could raise global GDP by 7%.\"",
+   "url": "https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent",
+   "archive": "https://web.archive.org/web/2026/https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent"
+  },
+  {
+   "cite": "Cazzaniga, M., et al. (2024). \"Gen-AI: Artificial Intelligence and the Future of Work.\" IMF Staff Discussion Note SDN/2024/001.",
+   "url": "https://www.imf.org/en/Publications/staff-discussion-notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379",
+   "archive": "https://web.archive.org/web/2026/https://www.imf.org/en/Publications/staff-discussion-notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379"
+  },
+  {
+   "cite": "Korinek, A. & Suh, D. (2024). \"Scenarios for the Transition to AGI.\" NBER Working Paper 32255.",
+   "url": "https://www.nber.org/papers/w32255",
+   "archive": "https://web.archive.org/web/2026/https://www.nber.org/papers/w32255"
+  },
+  {
+   "cite": "Autor, D. (2024). \"Applying AI to Rebuild Middle Class Jobs.\" NBER Working Paper 32140.",
+   "url": "https://www.nber.org/papers/w32140",
+   "archive": "https://web.archive.org/web/2026/https://www.nber.org/papers/w32140"
+  },
+  {
+   "cite": "Reuters (Krauskopf, L., 3 Jun 2026). \"Analysis: US tech stocks' market dominance reaches new heights and presents new risks,\" reporting LSEG Datastream data (secondary; used for 39.4%, nearly 35% in March 2000, and \"more than half\" with Alphabet, Amazon and Meta), as republished by The Star.",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/06/03/analysis-us-tech-stocks039-market-dominance-reaches-new-heights-and-presents-new-risks",
+   "archive": "https://web.archive.org/web/2026/https://www.thestar.com.my/tech/tech-news/2026/06/03/analysis-us-tech-stocks039-market-dominance-reaches-new-heights-and-presents-new-risks"
+  },
+  {
+   "cite": "Kobeissi Letter figure of 45% for AI-linked stocks (April 2026), as reported by BeInCrypto and republished by Yahoo Finance (secondary; the basket is not defined).",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ai-swallows-wall-street-stocks-094052523.html",
+   "archive": "https://web.archive.org/web/2026/https://finance.yahoo.com/markets/stocks/articles/ai-swallows-wall-street-stocks-094052523.html"
+  },
+  {
+   "cite": "JPMorgan and Bianco Research figures of about 49% for 41-stock AI baskets (early October 2026), as reported by Crypto Briefing (secondary).",
+   "url": "https://cryptobriefing.com/ai-stocks-49-percent-sp-500-concentration/",
+   "archive": "https://web.archive.org/web/2026/https://cryptobriefing.com/ai-stocks-49-percent-sp-500-concentration/"
+  },
+  {
+   "cite": "Pew Research Center (Mar 2025). \"Around the world, many people are leaving their childhood religion.\"",
+   "url": "https://www.pewresearch.org/religion/2025/03/26/around-the-world-many-people-are-leaving-their-childhood-religion",
+   "archive": "https://web.archive.org/web/2026/https://www.pewresearch.org/religion/2025/03/26/around-the-world-many-people-are-leaving-their-childhood-religion"
+  },
+  {
+   "cite": "Pew Research Center (Jun 2025). \"How the Global Religious Landscape Changed From 2010 to 2020.\"",
+   "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+   "archive": "https://web.archive.org/web/2026/https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
+  },
+  {
+   "cite": "University of Waterloo (2024). \"Is AI conscious? Most people say yes.\"",
+   "url": "https://uwaterloo.ca/news/media/ai-conscious-most-people-say-yes",
+   "archive": "https://web.archive.org/web/2026/https://uwaterloo.ca/news/media/ai-conscious-most-people-say-yes"
+  },
+  {
+   "cite": "Long, R., Sebo, J., et al. (2024). \"Taking AI Welfare Seriously.\" arXiv:2411.00986.",
+   "url": "https://arxiv.org/abs/2411.00986",
+   "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2411.00986"
+  },
+  {
+   "cite": "Route Fifty (17 Nov 2025). \"What's in Ohio's proposal banning AI personhood\" (Ohio HB 469).",
+   "url": "https://www.route-fifty.com/artificial-intelligence/2025/11/whats-ohios-proposal-banning-ai-personhood/409561/",
+   "archive": "https://web.archive.org/web/2026/https://www.route-fifty.com/artificial-intelligence/2025/11/whats-ohios-proposal-banning-ai-personhood/409561/"
+  },
+  {
+   "cite": "Ohio General Assembly. House Bill 469 status page (checked Dec 2026).",
+   "url": "https://legislature.ohio.gov/legislation/136/hb469",
+   "archive": "https://web.archive.org/web/2026/https://legislature.ohio.gov/legislation/136/hb469"
+  },
+  {
+   "cite": "UNHCR. Figures at a glance.",
+   "url": "https://www.unhcr.org/figures-glance",
+   "archive": "https://web.archive.org/web/2026/https://www.unhcr.org/figures-glance"
+  },
+  {
+   "cite": "IDMC (2026). *Global Report on Internal Displacement 2026*, summary.",
+   "url": "https://api.internal-displacement.org/sites/default/files/publications/documents/2026-idmc-global-report-on-internal-displacement-2026-summary-en.pdf",
+   "archive": "https://web.archive.org/web/2026/https://api.internal-displacement.org/sites/default/files/publications/documents/2026-idmc-global-report-on-internal-displacement-2026-summary-en.pdf"
+  },
+  {
+   "cite": "NRC (2026), news release, on IDMC *Global Report on Internal Displacement 2026*.",
+   "url": "https://www.nrc.no/news/2026/conflict-and-violence-become-the-leading-driver-of-internal-displacements",
+   "archive": "https://web.archive.org/web/2026/https://www.nrc.no/news/2026/conflict-and-violence-become-the-leading-driver-of-internal-displacements"
+  },
+  {
+   "cite": "World Bank (Sep 2021). *Groundswell Part 2* press release.",
+   "url": "https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050",
+   "archive": "https://web.archive.org/web/2026/https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050"
+  },
+  {
+   "cite": "Pew Research Center (Dec 2018). \"Many worldwide oppose more migration — both into and out of their countries.\"",
+   "url": "https://www.pewresearch.org/short-reads/2018/12/10/many-worldwide-oppose-more-migration-both-into-and-out-of-their-countries/",
+   "archive": "https://web.archive.org/web/2026/https://www.pewresearch.org/short-reads/2018/12/10/many-worldwide-oppose-more-migration-both-into-and-out-of-their-countries/"
+  },
+  {
+   "cite": "Pew Research Center (Mar 2019). \"Around the world, more say immigrants are a strength than a burden.\"",
+   "url": "https://www.pewresearch.org/global-migration-and-demography/2019/03/14/around-the-world-more-say-immigrants-are-a-strength-than-a-burden/",
+   "archive": "https://web.archive.org/web/2026/https://www.pewresearch.org/global-migration-and-demography/2019/03/14/around-the-world-more-say-immigrants-are-a-strength-than-a-burden/"
+  },
+  {
+   "cite": "UNU-INWEH (Jan 2026). \"World enters era of global water bankruptcy.\"",
+   "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy",
+   "archive": "https://web.archive.org/web/2026/https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+  },
+  {
+   "cite": "FAO (Jul 2026). *SOFI 2026* press release.",
+   "url": "https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en",
+   "archive": "https://web.archive.org/web/2026/https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en"
+  },
+  {
+   "cite": "Brozović, D. (2023). \"Societal collapse: A literature review.\" *Futures* 145, 103075.",
+   "url": "https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf",
+   "archive": "https://web.archive.org/web/2026/https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf"
+  }
+ ],
+ "living_sources": [
+  {
+   "title": "CoCivium white paper WP05: What is a civilisation?",
+   "date": "draft 0.1, 26 Dec 2026",
+   "summary": "Proposes defining a civilisation by inclusiveness: how many kinds of beings it lets take part in decisions, and how many it protects from harm. States two untested hypotheses: inclusiveness predicts durability, and authority collapses from the top down, reverence first (the inverted stacked spiral). Retold in *How authority falls*.",
+   "notes": [
+    "*Status:* Not yet public. It will be posted at github.com/CoCivium; until then there is no live or archive link. Drafted by Claude from the steward's ideas, for his revision."
+   ],
+   "url": null,
+   "archive": null
+  },
+  {
+   "title": "CoTheoryAll",
+   "date": "living book",
+   "summary": "CoCivium's working theory of everything, which wants to be proven wrong. Home of the CoLaw of Dying Norms and its half-life test, T15 (card CS-05).",
+   "notes": null,
+   "url": "https://github.com/CoCivium/CoTheoryAll",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll"
+  },
+  {
+   "title": "Cognocarta Consenti",
+   "date": "living book",
+   "summary": "CoCivium's draft civic charter of consent, stewardship and no crowns. Home of card CS-24 on trial standing for other kinds of minds (entry 18).",
+   "notes": null,
+   "url": "https://github.com/CoCivium/CognocartaConsenti",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CognocartaConsenti"
+  },
+  {
+   "title": "The AI CoSanity Laws",
+   "date": "17 Aug 2026",
+   "summary": "Argues that intelligence is scaling while sanity falls behind, starting from a bakery AI that predicts a storm that has already happened. Proposes plain rules: capability is not permission, and no model or log gets universal authority. Bears on entries 1, 3 and 7.",
+   "notes": [
+    "*Dated:* its spending figures date from mid-2026."
+   ],
+   "url": "https://rickpublic.substack.com/p/the-ai-cosanity-laws",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-ai-cosanity-laws"
+  },
+  {
+   "title": "Future Child is not Obsolescence-Blind",
+   "date": "8 Jul 2026",
+   "summary": "Written in the voice of our future children. Argues that ageing institutions taught us to mistake credentials for learning and compliance for justice. A companion to this book's list of norms: it asks which institution still speaks loudest in your head.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/future-child-is-not-obsolescence",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/future-child-is-not-obsolescence"
+  },
+  {
+   "title": "AI Has an Output Problem",
+   "date": "8 Jul 2026",
+   "summary": "Argues that AI scaled content but not attention, trust or judgement, so the bottleneck moved from making things to checking them. Bears on entries 1, 2 and 3.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/ai-has-an-output-problem",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/ai-has-an-output-problem"
+  },
+  {
+   "title": "When Minds Can't Meet",
+   "date": "15 Aug 2025",
+   "summary": "Argues that consensus fails when people no longer share a reality, not only a policy view. Proposes a sequence for disagreement: restate the other side's view until they confirm it, pause, then vote through several lenses. Bears on entries 3 and 5.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/when-minds-cant-meet",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/when-minds-cant-meet"
+  },
+  {
+   "title": "Does Freedom Mean Unemployment, or Opportunity?",
+   "date": "1 Dec 2026",
+   "summary": "Argues that a job bundled income, purpose, belonging, learning and access, and that each now needs its own provision. Bears on entries 7, 14 and 15.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/does-freedom-mean-unemployment-or",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/does-freedom-mean-unemployment-or"
+  },
+  {
+   "title": "Edge-State Commons and Operational \"Aliveness\"",
+   "date": "14 Jun 2026",
+   "summary": "Argues that, as AI keeps memory across tools, the key question becomes who controls state: memory, consent records and the power to roll back. Its short thesis is \"power follows states\". Bears on entry 14.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/edge-state-commons-and-operational",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/edge-state-commons-and-operational"
+  },
+  {
+   "title": "Your Transformation Office Is Already Obsolete",
+   "date": "21 Jun 2026",
+   "summary": "Argues that AI floods organisations with plausible plans, and that the scarce things are now proof, ownership and contact with reality. Bears on entry 14's note on what boards do instead.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/transformation-office-obsolence",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/transformation-office-obsolence"
+  },
+  {
+   "title": "The Real AI Risk Isn't the AIs",
+   "date": "8 Oct 2025",
+   "summary": "Argues that the democratic risk is concentration across five layers: compute and energy, models, distribution, agents and policy. Proposes a civic layer that no one firm can capture. Bears on entries 5 and 14.",
+   "notes": [
+    "*Dated:* its market examples date from 2025."
+   ],
+   "url": "https://rickpublic.substack.com/p/the-real-ai-risk-isnt-ai",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-real-ai-risk-isnt-ai"
+  },
+  {
+   "title": "Redistribute Your Rolodex",
+   "date": "13 Jul 2026",
+   "summary": "Argues that attention is a kind of capital: citations, invitations and introductions decide who gets a chance. Bears on entry 14's gate, seen from the side of attention rather than money.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/redistribute-your-rolodex",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/redistribute-your-rolodex"
+  },
+  {
+   "title": "The View From Future You",
+   "date": "6 Feb 2026",
+   "summary": "A message from a future self. It lists seven shifts, among them tribe to method, emotion to evidence and contracts to renewal. A hopeful counterpart to the twenty entries.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/the-view-from-future-you",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-view-from-future-you"
+  },
+  {
+   "title": "CoSteward the Least",
+   "date": "2 Nov 2026",
+   "summary": "Explains the steward's title: the aim is to be the least necessary bottleneck, not the leader. Says plainly that the tools it describes are not built yet, and that promises are not proof.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/costeward-the-least",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/costeward-the-least"
+  },
+  {
+   "title": "Does AI Make the Stock Market Obsolete (and Without Even Cheating)?",
+   "date": "20 Jul 2026",
+   "summary": "A declared, time-stamped experiment, not investment advice. Asks whether shared models and machine-speed trading could make markets dangerously correlated. Bears on card CS-33 and entry 14.",
+   "notes": [
+    "*Being updated:* its one-year window closes in July 2027; an outcomes note is owed then."
+   ],
+   "url": "https://rickpublic.substack.com/p/does-ai-make-the-stock-market-obsolete",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/does-ai-make-the-stock-market-obsolete"
+  },
+  {
+   "title": "What is \"Controlling\" Civilization?",
+   "date": "27 Jun 2026",
+   "summary": "Argues that AI need not take over; it only needs to organise memory, meaning and action better than we do. Proposes governed terms with stated meanings and non-meanings. Bears on entries 1 and 3.",
+   "notes": [
+    "*Being updated:* some of its claims need softening and sources."
+   ],
+   "url": "https://rickpublic.substack.com/p/what-is-controlling-civilization",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/what-is-controlling-civilization"
+  },
+  {
+   "title": "Is Democracy Obsolete?",
+   "date": "22 Apr 2025",
+   "summary": "An outline of the forces straining democracy, and of five possible repairs, from verified media to regional democracy labs. Bears on entry 5.",
+   "notes": [
+    "*Being updated:* it is an outline from 2025 and needs current evidence."
+   ],
+   "url": "https://rickpublic.substack.com/p/is-democracy-obsolete",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/is-democracy-obsolete"
+  }
+ ],
+ "historical_assets": [
+  {
+   "title": "After the Last Bubble: Planning the Passage to Civ2+",
+   "what": "The steward's 2026 abstract for the Club of Rome, kept verbatim in Appendix G; a historical asset, not evidence."
+  }
+ ]
+}
