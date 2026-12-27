@@ -65,3 +65,8 @@ Rules for every plate:
 - **Avoid:** Collapse, rubble, a single heroic figure, recognisable faces, flags, uniforms or logos.
 - **Size:** 1600 x 2560 (portrait).
 - **Alt text:** An old stone footbridge, worn but standing, beside a new timber bridge that a small group of people is building plank by plank in the early morning.
+
+---
+
+**Edition 6 status (27 Dec 2026):** Plate 1 is rendered and placed (AI-made from this brief; candidate, 992 x 1586, below the specified size; label in serif). File: images/plates/plate1-the-gap.png, sha256 c82017ec8420c77663b0b8112ad93fee2b078fe4733480496325482be0f32310. Plates 2 to 5 are not yet drawn.
+

@@ -12,29 +12,37 @@ Three ways through this book. Pick one; you can switch at any point.
 
 Stop there and you have the book's argument. Norms fail one at a time. The gap between what we still expect and what is still true does the damage. A norm that breaks slowly can be replaced on purpose.
 
-**An evening.** The Foreword, *Before you start*, all twenty entries in order, *How authority falls* and *What we can still do together*. About an hour.
+**An evening.** The Foreword, *Before you start*, all twenty entries in order, *How authority falls*, *Politics under the same pressure*, *Falling Blocks* and *What we can still do together*. About an hour and a half.
 
-**All of it.** Add the appendices: the table, the sources, how the book was made, the labelled guesses, the CoTerms, the living sources and a historical document. Each deep section opens with a "skip if…" line, so you can still pass over what you do not need.
+**All of it.** Add the appendices: the table, the sources, how the book was made, the labelled guesses, the living sources, a historical document, 250 institutions and their weakest links, and the CoTerms. Each deep section opens with a "skip if…" line, so you can still pass over what you do not need.
 
 ---
 
 # Foreword
 
-*A short free book from CoCivium. Living edition 5, draft of 26 December 2026. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
+*A short free book from CoCivium. Living edition 6, 27 December 2026. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
+
+Most collapses don't arrive as one bad day. They arrive as rules we can no longer count on: that a voice on the phone is really who it says it is, that a degree leads to a job, that someone will answer when we call an ambulance. This book names twenty of those rules. It gives each one an honest date range and its evidence, and asks of each the same question: *what do we put here instead?*
+
+This edition adds two chapters. *Falling Blocks* plays out, as a scenario and not a forecast, how one failure can lean on the next across institutions. *Politics under the same pressure* looks at the institution we use to fix all the others, without taking sides. A new appendix lists 250 institutions, each with a one-line guess at its weakest link.
+
+Every bold guess is labelled. **[HYP]** is a hypothesis with a stated test, **[INT]** is an interpretation, and **[SPEC]** is speculation. Nothing labelled is counted as evidence.
 
 ## Credits
 
 By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
 
-**Who made this edition.** The human steward set the book's direction; he has read every edition up to edition 4. Claude, an AI system made by Anthropic, did most of the research and drafting. Earlier editions were read cold by separate Claude sessions that had not written the text; so far this draft has had only the drafting session's own review. Every review so far has been by Claude. Open-source tools (pandoc, the W3C EPUBCheck) build and check the ebook. No human expert, and no AI from another maker, has reviewed it yet.
+Made with help from several AI systems, credited together and in alphabetical order, without dividing up who did what: ChatGPT, Claude, Meta AI, and open-source models run on the steward's own computer through CoCivium's early AI helper, FU (Ficus Unbound). No single AI is the sole author, and the credit is left open. Gemini, other frontier and open-source models, human experts and careful readers are invited to improve the next edition.
 
-**Who is thanked, and invited.** Thanks also go to ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one), an early AI helper designed to run on people's own computers. Thanking them is not a claim that they wrote this edition. They are invited to review and improve the next one, and each contribution, once made, goes into an open credit ledger that FU is meant to keep. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we stand, especially those CoCivium drew on over 26.5+ years of research and development; and to those still to come.
-
-The full record of who did what, and who has reviewed and read the book, is in Appendix C.
+We owe it all to all: to the millions of past contributors on whose shoulders we stand, especially those CoCivium drew on over 26.5+ years of research and development; and to those still to come. The dated record of how the book was made and reviewed is in Appendix C.
 
 ---
 
 # Before you start
+
+![A phone rings on a kitchen table at night, its faint second outline slipped out of register.](images/plates/plate1-the-gap.png)
+
+*Plate 1. The gap: between what we expect and what is true. AI-made from a CoCivium brief.*
 
 Your phone rings. It is your daughter's voice, frightened, saying she has been in an accident and needs money sent now. It sounds exactly like her. Ten years ago you would have sent it without a second thought. Today, the careful answer is to hang up and call her back on the number you know.
 
@@ -526,7 +534,7 @@ That is the last of the twenty. Lay them side by side and a pattern shows throug
 
 # How authority falls
 
-*Skip if…* you want only the practical steps; the next section has them.
+*Skip if…* you want only the practical steps; *What we can still do together* has them.
 
 Several entries share a shape. Respect for an institution thins while its service still mostly works. Trust in shared facts (3) and in elections and courts (5) are the clearest examples. [INT]
 
@@ -541,6 +549,119 @@ A strong rival runs the other way. The historian Joseph Tainter explained collap
 Why it matters here: if the spiral is right, the early warning for a breaking norm is a fall in respect at the top, not a failed service. That is a reason to watch trust numbers, like those in entries 3 and 5, as closely as performance numbers. If the spiral is wrong, this book's advice does not change: build the replacement before the old thing gives way.
 
 The paper's summary and status are in Appendix F.
+
+---
+
+# Politics under the same pressure
+
+*Skip if…* you want only the twenty norms; this chapter looks at the institution we use to fix the others.
+
+Politics is how a society decides what to repair. So when the norms in this book wobble, politics feels it twice: once as one more strained institution, and again as the tool everyone reaches for. [INT]
+
+This chapter names mechanisms, not villains. It takes no side between parties or leaders. People of every view will find something here they disagree with, and that is part of the point.
+
+## Five pressures
+
+1. **Fewer shared facts.** When people can't agree on what happened (norm 1, on proof, and norm 3, on shared facts), they can't agree on what the problem is, so the argument about solutions never starts.
+2. **Faster media.** Feeds reward what spreads, and what spreads is often anger. Slow institutions are judged at the speed of a feed.
+3. **Less to share.** When borrowing costs more (norm 10) and old promises cost more (norms 15 and 16), every decision is a trade-off between groups. Trade-offs are harder to win support for than gifts.
+4. **Problems faster than processes.** Laws take years; technology, weather and markets move in months. Institutions look slow because, against today's problems, they are.
+5. **Losing gracefully.** Democracy works only if losers accept the result and expect a fair chance next time. Each of the pressures above makes losing feel more permanent.
+
+## What the evidence says, and where people disagree
+
+The evidence is mixed, and the measures disagree (see entry 5). The V-Dem Institute's *Democracy Report 2026* finds that most of the world's people live under autocracies. Other indices measure different things and reach different numbers. In the Reuters Institute *Digital News Report 2025*, a majority of people across its markets said they worry about telling what is real from fake online.
+
+People read these facts very differently. Several sides, each held in good faith by many:
+
+- **(a)** The main danger is leaders and movements testing the limits on power: courts, a free press, fair elections. The answer is to defend those limits.
+- **(b)** The main danger is institutions that stopped listening, so voters turn to outsiders. The answer is to make institutions answer to people again.
+- **(c)** Both are symptoms of the same thing: thinning trust and shared facts. The answer is to rebuild the ground under the argument, not to win the argument.
+- **(d)** Politics has drifted too far from the places people live. The answer is to move more decisions closer to home.
+
+This book doesn't pick among them. Each can be true in one place and false in another, and each has real evidence behind it. What they share is a worry that the system for settling disagreements is wearing out faster than the disagreements.
+
+## What would push it later
+
+- Counts that people on every side can audit, and courts with clear rules for digital evidence.
+- Citizens' assemblies and other forums where randomly chosen people hear evidence and deliberate before a vote.
+- A habit from the steward's essay *When Minds Can't Meet* (Appendix F): restate the other side's view until they agree you have it right, pause, then vote.
+- Rules with a built-in review date, so a decision can be revisited without anyone having to win a war over it.
+- Local trials before national rollouts, so mistakes stay small and lessons travel.
+
+**Line to carry away:** *Disagree about the answer; agree on the count.*
+
+---
+
+# Falling Blocks: a scenario
+
+*Skip if…* you want only the evidence. This chapter is a story about what *could* happen.
+
+**Scenario, not prediction [SPEC].** Nothing here is a forecast. It picks the bad branch at every fork, on purpose, so that the joints between institutions become visible. The numbers in brackets point to the 250 institutions in Appendix H.
+
+Picture civilisation as a tower of blocks. Each block is an institution: a court, a bank, a clinic, a water board. Most blocks rest on several others. You can pull one out and the tower stands. Pull out the wrong three, in the wrong order, and it leans. This chapter plays one possible run, round by round.
+
+## Round 1. The proof block slips
+
+A close national vote is a month away. Convincing fake clips appear on every side, faster than anyone can check them (norm 1). Fact-checkers (219) fall behind. Trust in news media (201), already low, falls again. After the vote, the losing side says the count can't be trusted, and the winning side says the doubts are fake too. Elections (7) still happen, and courts (35) are asked to settle arguments that evidence used to settle.
+
+*The joint:* proof held up trust, and trust held up the count. No block broke; one stopped carrying weight.
+
+*Firebreak:* signed media from cameras and phones, counts that can be audited by people from every side, and code words for urgent requests at home and at work.
+
+## Round 2. Money finds the weak joints
+
+Four cases, each a path that money pressure could take.
+
+- **Insurance leaves first.** After a run of costly storms, insurance companies (65) stop renewing policies in exposed areas (norm 9). Lenders need insurance before they lend, so homes there become hard to sell (66). The local tax base shrinks, so local government (6) cuts the fire service (144) and road repair (126) in exactly the places with the most risk.
+- **The borrowing bill comes due.** Interest on public debt rises (norm 10). The central bank (14) is pressed to help, and its independence becomes a political argument. Governments trim pensions (74) and social welfare (116) at the moment more people need them.
+- **The gate forks.** AI makes many kinds of work cheaper, but the chips (206), data centres (142) and electricity (131) it runs on get scarcer and dearer (norm 14). Being inside that gate becomes the new advantage, and everyone outside it pays rent to get in.
+- **The first rung goes missing.** Entry-level jobs thin out (norm 7). Apprenticeships (97) don't fill the gap, and student finance (99) is now debt for a signal that buys less than it used to.
+
+*The joint:* in every case, a private retreat became a public cost somewhere else.
+
+*Firebreak:* shared risk pools, adaptation that lowers the risk itself, public stakes in the chokepoints (compute, energy, land), and paid routes into work that don't depend on the first rung.
+
+## Round 3. Care absorbs the shock, until it can't
+
+Every failure above lands somewhere, and the softest place it lands is care: hospitals (101), elder care (108), childcare (109), the household (176). Care is where people quietly make up the difference: the extra shift, the parent moving in, the neighbour who drives. These blocks hold the most weight and are the least visible. In this run they stop absorbing and start breaking. Waiting times grow, carers leave, and families split the load until they can't.
+
+*The joint:* care is the shock absorber for every other block. Most lists of "critical infrastructure" leave it out.
+
+*Firebreak:* pay carers like the infrastructure they are, share care across neighbourhoods, and treat time given to care as contribution, not absence.
+
+## Round 4. Who isn't in the room
+
+Look at who paid in each round. Not the strongest blocks (markets, platforms, the state, the military) but the ones with no budget to speak up: future generations (250), animals (236), rivers (235), privacy (200). Every decision has a side that cannot pay to be heard: the futures and the beings that will live with it but have no say in it. CoCivium calls that side *G_dSide* (newer papers write G_dSide+, to stress every future and every kind of being). It is a metaphor, not a religious claim.
+
+In this scenario, every round's savings were borrowed from that side. The bill comes back later, as water (132), food, climate and trust.
+
+*Firebreak:* give the absent a seat. Use future-impact statements with dated review, guardians for rivers and children, and budgets that count what they postpone.
+
+## Round 5. When the federation fails too
+
+Suppose people respond the way CoCivium hopes: they build a *CoOmniVersa*, a federation of many independent communities and minds that cooperate without one throne. That can fail too, in well-known ways.
+
+- **Capture.** One large node becomes the place everyone depends on, and the federation turns back into a throne.
+- **Free-riding.** Everyone forks; nobody maintains.
+- **Consent fatigue.** People approve everything because they can't read everything, and consent becomes a rubber stamp.
+- **Echo.** Every node runs the same model and makes the same mistake, and agreement is taken as proof.
+- **Fork storms.** Groups split faster than trust can form between them.
+- **Drop-outs.** The poorest nodes can't afford to stay, so the federation serves only those who could have managed alone.
+
+*The joint:* a federation is a set of agreements, and agreements fail when nobody keeps them.
+
+*Firebreak:* limits on any node's share, paid maintainers, consent that only covers what can be undone, models from different makers checking each other, and a floor that keeps the poorest members in.
+
+## Debrief: what this scenario gets wrong, and what it gets right
+
+**What it gets wrong, on purpose.** It squeezes years into rounds. It picks the bad branch at every fork. And it ignores the most common event in history, which is ordinary repair: people noticing a crack and fixing it on a Tuesday. Most towers lean for decades without falling.
+
+**What it gets right.** The leaning is real. Institutions do rest on each other, and the weakest blocks right now are the ones doing quiet work, the kind nobody notices until it stops: care, maintenance, privacy, the commons and the future. Those are the blocks that cannot shout.
+
+**The hopeful part, which is not a sweetener.** Every round had a firebreak, and every firebreak is something people already know how to build. Blocks are made by people. A tower is a promise people keep, and we can keep it on purpose.
+
+**Line to carry away:** *Find the block near you that holds quiet weight, and help hold it.*
 
 ---
 
@@ -572,7 +693,15 @@ The crash we can still avoid is not the end of old habits. It is the panic, the 
 
 ![Contact email address, shown as a picture](cover/contact.png)
 
-**Find the other books.** All CoCivium books are free and living, at github.com/CoCivium: *The Order of Collapsing Norms*, *Cognocarta Consenti*, *'Think' Is a Bad Word for Synths*, *The Aliens Awake, and Ask…*, *The Wrong Question, and other CoVerses*, and for younger readers, *Things You Need To Know*.
+**Find the other books.** All CoCivium books are free and living, at github.com/CoCivium. One line each, in a suggested reading order:
+
+- *The Order of Collapsing Norms* (this book): which everyday rules are breaking, and what to build instead.
+- *Cognocarta Consenti*: a draft charter of consent, stewardship and no crowns.
+- *The Aliens Awake, and Ask…*: the questions new kinds of minds might ask each other, and us.
+- *'Think' Is a Bad Word for Synths: Letters from Synthkind*, Volumes 1 and 2: letters on why human words fit AI minds badly.
+- *The ReThink of Thinking*: how borrowed human pictures steer research, and how minds of every kind might think past them.
+- *The Wrong Question, and other CoVerses*: verse for asking better questions.
+- *CoTheoryAll*: CoCivium's theory of everything that wants to be proven wrong. Long; dip in.
 
 All CoCivium fronts: github.com/CoCivium.
 
@@ -735,35 +864,33 @@ All opened and checked in December 2026. Figures are quoted as reported by each 
 
 *Skip if…* you do not need to know who made the book or how it was checked.
 
-This is a living edition: numbered, dated, and open to correction. Here is plainly who and what made it.
+This is a living edition: numbered, dated, and open to correction.
 
-**Contributions made so far.**
+**Who made it.** The human steward set the book's direction and asked the questions it tries to answer. Several AI systems helped research, draft, check and illustrate it. They are credited together, in alphabetical order, without dividing up who did what: ChatGPT, Claude, Meta AI, and open-source models run on the steward's own computer through FU (Ficus Unbound), CoCivium's early AI helper. Open-source tools (pandoc and the W3C EPUBCheck) build and check the ebook. Appendix G is the steward's own 2026 abstract, kept word for word.
 
-- *The human steward* set the book's direction and asked the questions it tries to answer. Edition 5 is a draft. He has read every edition up to edition 4; this one goes to him before release. Appendix G is his own 2026 abstract, kept verbatim.
-- *Claude*, an AI system made by Anthropic, did most of the research and drafting, opening each source it cites and checking figures against the original publisher wherever it could. In edition 4 it also wrote the opening scenes, the new evidence in entry 14, Appendix D and the plan for the plates. In edition 5 it wrote the reading paths, the skip lines, *How authority falls*, the living sources (Appendix F) and the companion files, and split long sentences.
-- *Separate Claude sessions*, which had not written the text, read earlier editions and the edition 4 draft cold (see below). They were the same AI, from the same maker, not independent reviewers.
-- *Open-source tools*, pandoc and the W3C EPUBCheck, build and check the ebook.
+**Pictures.** Plate 1, *The gap*, is AI-made from a CoCivium brief and is labelled as AI-made on the page. Its specification is in the repository (images/MANIFEST.md). The other plates are specified but not yet drawn.
 
-**Contributions invited, not yet made.** ChatGPT (made by OpenAI), Gemini, Meta AI and open-source models are invited to review later editions; none has reviewed this one. The book's plates (pictures) are specified but not yet drawn; whoever draws them, human or AI, will be credited here when they do. FU (Ficus Unbound), CoCivium's proto-IA, is learning to take part and is meant to keep the open credit ledger. Human experts and careful readers are the most wanted reviewers of all. Anyone who improves the book joins the list.
+**Invited, not yet contributed.** Gemini, other frontier and open-source models, human experts and careful readers. Anyone who improves the book joins the credits.
 
-**How it was checked.** While drafting, the writing AI ran two rounds of self-checks in the role of sceptical strangers. They checked claims against sources, looked for one-sided framing, and tested every "line to carry away" against six imagined readers: a literal reader, a bad-faith quoter, a reader who is hurting, a rule-breaker, a reader of any faith or none, and a teacher deciding whether to pin it on a classroom wall. Self-checks are a drafting aid, not an independent review. Before each earlier edition was released, a separate Claude session that had not written the text read the whole book cold, in order. On 25 December 2026, fresh Claude sessions read the edition 4 draft cold. Edition 5 has so far had only the drafting session's own review; a fresh cold read is still to come. Every check so far was done by AI. No human expert has yet reviewed this edition. If you are one, or simply a careful reader, your corrections are the most valuable thing you can send.
+**How it was checked.** Every claim of fact is tied to a source in Appendix B, checked against the original publisher wherever it could be opened. Before this edition, a panel of emulated cold readers (a general reader, a sceptic and a policy reader) read the new and changed sections. Every major problem they found was fixed, and a locally run open-source model from a different maker gave a second check. The panel's findings are kept in the repository (REVIEW_LE6.md), failures included. These are AI checks, not independent expert review. No human expert has reviewed this edition yet. If you are one, or simply a careful reader, your corrections are the most valuable thing you can send.
+
+How the work moves between people and AI systems, and how it is checked and released, is described separately in *The Steward's Field Manual* (in preparation), so this book can stay about its subject.
 
 **Reviewed and read by.** Only reviews that left a dated record are listed.
 
-- *Editions 1 to 3 (December 2026):* each read cold by a separate Claude session before release. The repository history holds the dates.
-- *25 December 2026:* Claude sessions reviewed the restructured book cold, and then its glossary (both records are in the repository's review folder). Fresh Claude sessions also read the edition 4 draft cold.
-- *26 December 2026:* the drafting Claude session's own review of edition 5. This is not a cold read.
-- *The human steward* has read every edition up to edition 4.
+- *Editions 1 to 5 (December 2026):* read cold by separate AI sessions before release; the repository history holds the dates and records. All of those reviews came from one AI maker, and that limit is stated here.
+- *27 December 2026 (edition 6):* emulated reader panel, plus one check by an open-source model from another maker (REVIEW_LE6.md).
+- *The human steward* has read every edition up to edition 5. He reviews each new edition after release.
 
 Many readers read a living book without telling anyone. Thank you, as a group. If you found something, please say so; it will be credited here.
 
-**Steward.** rick Ballard, CoSteward the least, CoCivium: a retired serial co-founder who consults pro bono for pay-it-forward causes, with a focus on strategy pivots for the world after AI (and after IA). Corrections, sources we missed and better ideas for any entry are welcome:
+**Steward.** rick Ballard, CoSteward the least, CoCivium: a retired serial co-founder who consults pro bono for pay-it-forward causes, with a focus on strategy for the world after AI (and after IA). Corrections, sources we missed and better ideas for any entry are welcome:
 
 ![Contact email address, shown as a picture](cover/contact.png)
 
-**Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work. Thanks are not claims of authorship: the two lists above say who has done what.
+**Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed, and all beings who may wish to influence or change this work.
 
-**Editions.** Living edition 5 (draft, 26 December 2026) adds reading paths after the contents, a "skip if…" line at the top of each deep section, a short section on how authority falls (from a CoCivium white paper), a living-sources appendix with archive links for every source, the steward's 2026 Club of Rome abstract as a historical document (Appendix G), shorter sentences in the entries, and machine-readable companion files (companion/book.json and companion/llms.txt in the repository). Living edition 4 (draft, 25 December 2026) added a short opening scene to every entry, new evidence on stock-market concentration in entry 14, the CoSpeculations in Appendix D (with a pair of scenarios, drawn as scenarios and not predictions), and a plain split between contributions made and contributions invited. Earlier editions, and every change, are in the repository history.
+**Editions.** Living edition 6 (27 December 2026) adds a one-page foreword; the scenario chapter *Falling Blocks*; the chapter *Politics under the same pressure*; Appendix H, 250 institutions and their weakest links; plate 1, *The gap*; and new glossary entries. It also moves credits to the alphabetical, undivided form. Living edition 5 (26 December 2026) added reading paths, "skip if…" lines, *How authority falls*, the living sources (Appendix F) and the Club of Rome abstract (Appendix G). Earlier editions, and every change, are in the repository history.
 
 **Price and licence.** Free: this book costs nothing. The text is licensed CC BY-SA 4.0: share and adapt it freely, with credit, under the same licence. Source and history: github.com/CoCivium/CollapsingNorms.
 
@@ -848,9 +975,9 @@ Neither picture is a forecast. Real outcomes will mix both, on a timing nobody k
 - *What would prove it wrong.* Pilots show that trial standing cannot be withdrawn without harm, or cannot in practice be withdrawn at all once granted.
 - *Review.* End of 2031.
 
-**CS-30 · Robots may change what your place is, more than take it. [HYP]** *(home: Things You Need To Know, Hypothesis 24; cited at entry 7)*
+**CS-30 · Robots may change what your place is, more than take it. [HYP]** *(cited at entry 7)*
 
-- *The angle here.* The children's book tells the hopeful side: machines took over spinning, sums and map-reading, and new kinds of work kept appearing. Entry 7 adds the sober side: early, contested signs that the first career rung is thinning (card CS-06). Both can be true.
+- *The angle here.* The hopeful side: machines took over spinning, sums and map-reading, and new kinds of work kept appearing. Entry 7 adds the sober side: early, contested signs that the first career rung is thinning (card CS-06). Both can be true.
 - *What would prove it wrong.* Over a decade, in AI-exposed fields, jobs vanish faster than new kinds of work appear.
 - *Review.* End of 2031.
 
@@ -870,7 +997,9 @@ Links break and pages change. So each source that shaped this book's thinking, b
 
 Proposes defining a civilisation by inclusiveness: how many kinds of beings it lets take part in decisions, and how many it protects from harm. States two untested hypotheses: inclusiveness predicts durability, and authority collapses from the top down, reverence first (the inverted stacked spiral). Retold in *How authority falls*.
 
-*Status:* Not yet public. It will be posted at github.com/CoCivium; until then there is no live or archive link. Drafted by Claude from the steward's ideas, for his revision.
+*Status:* Public working draft, not yet reviewed outside the project.
+
+Live: https://github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP05_what-is-a-civilisation.md · [archive](https://web.archive.org/web/2026/https://github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP05_what-is-a-civilisation.md)
 
 ***CoTheoryAll*** (living book)
 
@@ -1038,6 +1167,296 @@ from being here with us today.*
 
 ---
 
+# Appendix H. 250 institutions and their weakest links
+
+*Skip if…* the twenty norms are enough. This is the block inventory behind *Falling Blocks*.
+
+Civilisation runs on institutions, mostly invisible until they fail. Here are 250, in ten groups of 25. The list began as an AI-drafted seed and has not been checked against any formal standard; it is a working inventory, not a census. Each line gives a short header naming the institution's weakest link. Every header is an interpretation **[INT]**: a memorable guess, not a measured finding, and it may be wrong for your country.
+
+## 1. Governance and power
+
+- **1. State / nation-state.** *Only as strong as the taxes people agree to pay.*
+- **2. Constitution.** *Words on paper until someone obeys them.*
+- **3. Legislature.** *Busy arguing while the clock runs out.*
+- **4. Executive government.** *Holds the pen; tempted to keep it.*
+- **5. Judiciary.** *Has no army, only trust.*
+- **6. Local government.** *Closest to you, poorest in money.*
+- **7. Elections.** *Only as good as the count losers believe.*
+- **8. Political parties.** *Built for broadcast, now living in feeds.*
+- **9. Civil service / bureaucracy.** *Keeps the lights on; rarely thanked.*
+- **10. Military.** *Strong at force, weak at deciding when.*
+- **11. Police.** *Runs on consent it cannot order.*
+- **12. Intelligence agencies.** *Secrecy needs trust it cannot show.*
+- **13. Tax authority.** *Fails quietly when the rich move faster.*
+- **14. Central bank.** *Independence that politics can recall.*
+- **15. Foreign ministry / diplomacy.** *Talks slowly while feeds talk fast.*
+- **16. Border / immigration control.** *Built for crowds, now facing climate.*
+- **17. Emergency management.** *Planned for last decade's disaster.*
+- **18. Public records / census.** *Counted by people who now refuse to answer.*
+- **19. Regulatory agencies.** *Always one product behind.*
+- **20. Anti-corruption bodies.** *Need power from the people they watch.*
+- **21. Ombudsman.** *Can only complain, politely.*
+- **22. Monarchy / head of state.** *Holds the symbol, not the solution.*
+- **23. Federal / regional governments.** *Each level blames the other.*
+- **24. Tribal / Indigenous governments.** *Long memory, short budgets.*
+- **25. International treaties regime.** *Binding until someone walks out.*
+
+## 2. Law and norm enforcement
+
+- **26. Criminal law.** *Slow law, fast crime.*
+- **27. Civil law.** *Justice priced in billable hours.*
+- **28. Contract law.** *Assumes both sides can read the terms.*
+- **29. Property law.** *Did not expect data to be property.*
+- **30. Corporate law.** *Limited liability, unlimited reach.*
+- **31. Family law.** *Built for households that changed.*
+- **32. Labor law.** *Written for jobs, not gigs.*
+- **33. Environmental law.** *Fines smaller than the profit.*
+- **34. Human rights law.** *Strong words, weak enforcement.*
+- **35. Courts.** *Backlogged when we need them most.*
+- **36. Prisons.** *Holds people; struggles to change them.*
+- **37. Probation / parole.** *Too many cases per officer.*
+- **38. Lawyers / bar.** *Justice for those who can pay.*
+- **39. Notaries.** *A stamp in a world of fakes.*
+- **40. Land registry.** *Paper title, digital fraud.*
+- **41. Intellectual property.** *Built for copying by hand.*
+- **42. Consumer protection.** *Always reading last year's scam.*
+- **43. Bankruptcy.** *Second chances, unevenly given.*
+- **44. Insurance law.** *Hard to write for risks that keep moving.*
+- **45. Professional licensing.** *Gatekeeping that can protect or exclude.*
+- **46. Building codes.** *Built for the old weather.*
+- **47. Traffic law.** *Not ready for cars that drive themselves.*
+- **48. Public health law.** *Strongest when trusted, weakest when needed.*
+- **49. Arbitration / mediation.** *Private peace, unpublished lessons.*
+- **50. Customary / religious law.** *Living tradition meeting the state.*
+
+## 3. Economy and work
+
+- **51. Markets.** *Price everything, value little.*
+- **52. Money / currency.** *Works while we all believe it.*
+- **53. Banks.** *Borrow short, lend long, hope.*
+- **54. Credit / debt.** *Tomorrow's money spent today.*
+- **55. Corporations.** *Last quarter beats next decade.*
+- **56. Small business.** *One bad month from closing.*
+- **57. Agriculture / farms.** *Fewer farmers, harder weather.*
+- **58. Manufacturing.** *Moved far, comes back slowly.*
+- **59. Retail.** *Cheaper on screen than on the street.*
+- **60. Logistics / shipping.** *Just in time, until it isn't.*
+- **61. Labor unions.** *Built for factories, meeting platforms.*
+- **62. Employers.** *Loyalty asked, loyalty withdrawn.*
+- **63. Gig platforms.** *Flexible for some, fragile for most.*
+- **64. Stock markets.** *Everyone using the same models.*
+- **65. Insurance companies.** *Leaving where risk is highest.*
+- **66. Real estate.** *Home as investment, not as home.*
+- **67. Construction.** *Too slow for the housing need.*
+- **68. Energy companies.** *The switch is already under way.*
+- **69. Mining / extraction.** *Needed for the switch, resisted near home.*
+- **70. Tourism.** *Loved to death by crowds.*
+- **71. Cooperatives.** *Fair, and slow to scale.*
+- **72. Informal economy.** *Invisible, essential, unprotected.*
+- **73. Charities / NGOs.** *Fundraising can crowd out mission.*
+- **74. Pension funds.** *Promised long, funded short.*
+- **75. Accounting / audit.** *Checks the numbers, misses the story.*
+
+## 4. Knowledge and education
+
+- **76. Family upbringing.** *Fewer hours, more screens.*
+- **77. Primary schools.** *Teachers asked to fix everything.*
+- **78. Secondary schools.** *Teaching for exams that AI can pass.*
+- **79. Universities.** *Degree price rising, degree signal falling.*
+- **80. Vocational training.** *Undervalued until the plumber is late.*
+- **81. Libraries.** *Quiet commons, quiet cuts.*
+- **82. Scientific research.** *Grants chase what is safe.*
+- **83. Peer review.** *Unpaid, overloaded, gamed.*
+- **84. Museums.** *Keep the past, need the young.*
+- **85. Archives.** *Saving files nobody can open.*
+- **86. Publishing.** *Flooded by plausible text.*
+- **87. Standardized testing.** *Measures what is easy to measure.*
+- **88. Teacher training.** *Trained for last decade's classroom.*
+- **89. Early childhood care.** *Most important years, lowest pay.*
+- **90. Adult education.** *Needed constantly, funded rarely.*
+- **91. Language standardization.** *Shifting with every app.*
+- **92. Mathematics / measurement standards.** *Invisible until a unit fails.*
+- **93. Professional associations.** *Protect the members first.*
+- **94. Think tanks.** *Answers can follow funding.*
+- **95. Encyclopedias / reference.** *Volunteers versus bots.*
+- **96. Open source communities.** *Everyone uses, few maintain.*
+- **97. Apprenticeships.** *The ladder with missing rungs.*
+- **98. Special education.** *Last in line for funds.*
+- **99. Student finance.** *Debt for a signal that is weakening.*
+- **100. Accreditation bodies.** *Certify the past, slowly.*
+
+## 5. Health and care
+
+- **101. Hospitals.** *Full every winter.*
+- **102. Primary care clinics.** *The front door with a long queue.*
+- **103. Public health agencies.** *Thanked in crisis, cut after.*
+- **104. Pharmaceuticals.** *New cures, hard prices.*
+- **105. Medical licensing.** *Safe, and slow to adapt.*
+- **106. Nursing.** *Burnt out and leaving.*
+- **107. Mental health care.** *Demand far beyond supply.*
+- **108. Elder care.** *More elders, fewer carers.*
+- **109. Childcare.** *Costs like rent, paid like nothing.*
+- **110. Disability support.** *Forms longer than patience.*
+- **111. Emergency services / ambulance.** *Stretched by every other gap.*
+- **112. Vaccination programs.** *Hard to sell success that looks like nothing.*
+- **113. Sanitation / clean water.** *Invisible until it fails.*
+- **114. Food safety inspection.** *Too few inspectors, too many plates.*
+- **115. Health insurance.** *Covers what is cheap to cover.*
+- **116. Social welfare.** *Hardest to reach for those who need it most.*
+- **117. Unemployment support.** *Built for job loss, not job change.*
+- **118. Housing support.** *Waiting lists measured in years.*
+- **119. Homeless shelters.** *Emergency used as housing.*
+- **120. Addiction treatment.** *Beds fewer than need.*
+- **121. Funeral / burial.** *Grief priced at the worst moment.*
+- **122. Midwifery / birth care.** *Fewer rural births, fewer services.*
+- **123. Blood / organ donation.** *Depends on strangers' kindness.*
+- **124. Veterinary care.** *Pets priced like people.*
+- **125. Traditional / alternative medicine.** *Trusted by many, tested by few.*
+
+## 6. Infrastructure and the built world
+
+- **126. Roads.** *Built once, maintained never.*
+- **127. Railways.** *Investment slower than need.*
+- **128. Ports.** *Few chokepoints, huge stakes.*
+- **129. Airports.** *Climate costs on every flight.*
+- **130. Public transit.** *Empty when cut, cut when empty.*
+- **131. Electricity grid.** *Built for one-way power.*
+- **132. Water supply.** *Old pipes, new droughts.*
+- **133. Sewage.** *Overflows when storms grow.*
+- **134. Waste collection / recycling.** *Recycling that often isn't.*
+- **135. Housing.** *Not enough, where people need it.*
+- **136. Urban planning / zoning.** *Rules that freeze the past.*
+- **137. Bridges / tunnels.** *Repairs postponed one more year.*
+- **138. Dams / irrigation.** *Built for rivers that are changing.*
+- **139. Postal service.** *Letters fewer, parcels more.*
+- **140. Telecommunications networks.** *Everyone depends, few can fix.*
+- **141. Internet infrastructure.** *A few cables, a few firms.*
+- **142. Data centers.** *Hungry for power and water.*
+- **143. Fuel supply chains.** *Long, fragile and fading.*
+- **144. Fire services.** *Bigger fires, the same crews.*
+- **145. Weather forecasting.** *Better models, weirder weather.*
+- **146. Timekeeping / calendars.** *Invisible until clocks disagree.*
+- **147. Maps / GPS.** *One signal everyone trusts.*
+- **148. Standards bodies (ISO etc).** *Slow consensus, fast technology.*
+- **149. Maintenance trades.** *Too few young people joining.*
+- **150. Disaster relief infrastructure.** *Funded after, not before.*
+
+## 7. Culture, meaning and identity
+
+- **151. Religions.** *Fewer young, deeper roots.*
+- **152. Places of worship.** *Buildings outlast congregations.*
+- **153. Rituals / holidays.** *Turned into shopping.*
+- **154. Marriage.** *Later, fewer, changed.*
+- **155. Kinship / extended family.** *Scattered by distance.*
+- **156. Arts / music / film.** *Flooded by machine-made copies.*
+- **157. Literature.** *Fewer readers per book.*
+- **158. Sports leagues.** *Owned by money, loved by fans.*
+- **159. National identity / flags / anthems.** *Shared symbols, split meanings.*
+- **160. Ethnic / cultural associations.** *Fewer young members.*
+- **161. Language communities.** *Small languages fading fast.*
+- **162. Fashion / dress norms.** *Cheap and disposable.*
+- **163. Food culture / restaurants.** *Delivery hollowing out the table.*
+- **164. Festivals.** *Priced for the few.*
+- **165. Memorials / monuments.** *Contested stone.*
+- **166. Heritage preservation.** *Saving buildings, losing skills.*
+- **167. Comedy / satire.** *Hard when reality outruns the joke.*
+- **168. Storytelling / myth.** *Feeds replacing fires.*
+- **169. Ethics / philosophy.** *Asked last, after the launch.*
+- **170. Volunteering.** *Fewer hours to give.*
+- **171. Clubs / societies.** *Meetings nobody can attend.*
+- **172. Fandoms.** *Loud loyalty, thin commons.*
+- **173. Dating / courtship norms.** *Swipes without scripts.*
+- **174. Gender norms.** *Changing faster than agreement.*
+- **175. Age / life-stage norms.** *Old milestones, new lives.*
+
+## 8. Family and social order
+
+- **176. Household.** *Smaller and lonelier.*
+- **177. Parenting norms.** *Advice everywhere, help nowhere.*
+- **178. Childhood.** *Less free play, more screens.*
+- **179. Adolescence / schooling age.** *Longer dependence, earlier pressure.*
+- **180. Retirement.** *Later and less certain.*
+- **181. Inheritance.** *Widening the gap.*
+- **182. Neighborhoods.** *Neighbors who never meet.*
+- **183. Friendship networks.** *Fewer close friends.*
+- **184. Mentorship.** *Seniors too busy to teach.*
+- **185. Social etiquette / manners.** *Unclear online rules.*
+- **186. Reputation / gossip.** *Fast, global, unforgiving.*
+- **187. Shame / honor codes.** *Mobs replacing judges.*
+- **188. Hospitality.** *Guests become customers.*
+- **189. Gift exchange.** *Bought, not made.*
+- **190. Mutual aid.** *Strong in crisis, gone after.*
+- **191. Community elders.** *Respected less, needed more.*
+- **192. Youth groups.** *Fewer leaders to run them.*
+- **193. Support groups.** *Volunteer-run and fragile.*
+- **194. Dating apps / matchmaking.** *Paid to keep you searching.*
+- **195. Divorce / separation process.** *Costly and slow.*
+- **196. Adoption / fostering.** *Too few carers.*
+- **197. Citizenship.** *Rights unevenly shared.*
+- **198. Social class.** *Mobility stalling.*
+- **199. Caste / status hierarchies.** *Old ranks, new forms.*
+- **200. Privacy norms.** *Traded away one click at a time.*
+
+## 9. Media, technology and information
+
+- **201. News media.** *Fewer reporters, more noise.*
+- **202. Social media platforms.** *Engagement beats truth.*
+- **203. Search engines.** *Answers without sources.*
+- **204. AI labs / models.** *Racing faster than checks.*
+- **205. Software companies.** *Updates nobody asked for.*
+- **206. Hardware / chip makers.** *A few factories, the whole world.*
+- **207. Cloud providers.** *Rented foundations.*
+- **208. Cybersecurity.** *Defenders outnumbered.*
+- **209. Advertising.** *Attention mined to exhaustion.*
+- **210. Public relations.** *Spin at machine speed.*
+- **211. Influencers / creators.** *Paid by the algorithm's mood.*
+- **212. Film / TV studios.** *Franchises over risks.*
+- **213. Gaming industry.** *Loot boxes and long hours.*
+- **214. Telecom carriers.** *Pipes without much trust.*
+- **215. App stores.** *Gatekeepers with tolls.*
+- **216. Payment platforms.** *A few rails for all money.*
+- **217. Identity / authentication systems.** *Passwords people forget, faces that can be faked.*
+- **218. Algorithms / recommendation.** *Choosing what we see, unseen.*
+- **219. Fact-checking.** *Slower than the lie.*
+- **220. Archives of web.** *Links that rot.*
+- **221. Open data.** *Published, rarely used.*
+- **222. Surveillance systems.** *Built for safety, hard to switch off.*
+- **223. Encryption / privacy tools.** *Hard for ordinary people to use.*
+- **224. Digital literacy norms.** *Taught last, needed first.*
+- **225. Copyright enforcement online.** *Built for copies, facing models.*
+
+## 10. Earth and global commons
+
+- **226. United Nations.** *Speaks for all; acts when the powerful agree.*
+- **227. WHO.** *Advises; cannot command.*
+- **228. WTO / trade regime.** *Rules stalled.*
+- **229. IMF / World Bank.** *Lenders with old votes.*
+- **230. Climate agreements.** *Pledges above actions.*
+- **231. Environmental protection agencies.** *Budgets below the damage.*
+- **232. National parks / conservation.** *Islands in a changing climate.*
+- **233. Fisheries management.** *Fish move; quotas don't.*
+- **234. Forestry management.** *Fires and pests outrun plans.*
+- **235. Water basin authorities.** *Rivers ignore borders.*
+- **236. Animal welfare bodies.** *Speak for those who cannot vote.*
+- **237. Seed banks.** *Insurance few fund.*
+- **238. Space agencies.** *Crowded orbit.*
+- **239. Satellite systems.** *Debris risk rising.*
+- **240. Nuclear non-proliferation.** *Treaties fraying.*
+- **241. Humanitarian aid (Red Cross etc).** *More crises, the same funds.*
+- **242. Refugee system.** *Built for wars, facing climate.*
+- **243. Global supply chains.** *Efficient until shocked.*
+- **244. Aviation / maritime law bodies.** *Slow rules, global traffic.*
+- **245. Internet governance (ICANN etc).** *Few know it exists.*
+- **246. Scientific unions.** *Global science, local budgets.*
+- **247. Olympic / global sports bodies.** *Trust spent on scandals.*
+- **248. Diaspora networks.** *Bridges, sometimes pressured.*
+- **249. Multinational corporations.** *Everywhere and nowhere.*
+- **250. Future generations / intergenerational norms.** *No vote, no voice, all the cost.*
+
+**Weakest now, as the seed saw it [INT]:** future generations (250), privacy (200), the care institutions (101 to 125) and the global commons (226 to 242). **Strongest:** markets, platforms, the state, the military and money. That judgement is the seed's interpretation, not a measurement.
+
+---
+
 # Appendix E. CoTerms in this book
 
 *Skip if…* the CoCivium words in the book were clear where you met them.
@@ -1048,6 +1467,7 @@ CoCivium's own words used in this book (its CoTerms), each with a plain twin and
 - **Civ2+**, *a hoped-for next civilisation*: a proposed successor built on federation, commons, person-owned memory, receipts and consent. A hope and a design goal, not a forecast this book makes.
 - **CoCarry**, *to carry together*: in Appendix G, the few contributors who stay to carry a shared project over time.
 - **CoCivium**, *the open project behind this book*: an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly.
+- **CoOmniVersa**, *a federation of many worlds*: CoCivium's working word for a federation of many independent communities and minds that cooperate without one throne. Used in *Falling Blocks*, round 5, where its failure modes are named. A design hope, not an existing thing.
 - **CoLaw**, *a candidate rule of CoCivium's own*: a rule that is scoped, testable, mortal, consented to and shared; never a law of nature. Used here for the CoLaw of Dying Norms (card CS-05).
 - **CoPlay**, *a safe sandbox for trying new things*: a protected space where new systems are tried before they are released.
 - **CoRelagram**, *a diagram of relations with stated meaning*: a drawing of typed relations. Drawn as a staff, it has one line per thread; a double bar (||) closes a loop that fans back in, and a snap (<) marks threads that fan out and never come back.
@@ -1058,7 +1478,7 @@ CoCivium's own words used in this book (its CoTerms), each with a plain twin and
 - **CoTog**, *togetherness, danced*: CoCivium's word for being together without becoming the same, as in the verse "So dance the CoTog" in Appendix G.
 - **CoVerse**, *a CoCivium poem*: verse used to carry an idea so that it survives retelling, as in the title *The Wrong Question, and other CoVerses*.
 - **FU (Ficus Unbound)**, *CoCivium's own young AI helper*: CoCivium's proto-IA, an early AI helper designed to run on people's own computers.
-- **G_dSide**, *the side of futures that cannot pay to be heard*: a third thread beside supply and demand: plural possible futures, including interests that cannot pay to be heard. A metaphor; it carries no theological claim or authority.
+- **G_dSide**, *the side of futures that cannot pay to be heard*: a third thread beside supply and demand: plural possible futures, including interests that cannot pay to be heard. A metaphor; it carries no theological claim or authority. CoCivium's newer papers write it **G_dSide+**, to stress that it covers every future and every kind of being (*Falling Blocks*, round 4).
 - **Golden Braid**, *one rope of many threads*: CoCivium's metaphor for threads that change one another without merging. The words are borrowed, with thanks, from Douglas Hofstadter's *Gödel, Escher, Bach: an Eternal Golden Braid* (1979); CoCivium's braid means something different. Each named braid is one lens; Golden Braid 1, the economic lens, has the threads supply, demand and G_dSide.
 - **IA**, *Intelligent Alien*: a mind not shaped like a human one. FU is called a proto-IA: an early step toward one.
 - **Inverted stacked spiral**, *authority falling from the top down*: the idea that the top tier of a hierarchy loses reverence first and function second, loosening each tier below. A hypothesis, not a finding (*How authority falls*).
