@@ -12,7 +12,7 @@ Three ways through this book. Pick one; you can switch at any point.
 
 Stop there and you have the book's argument. Norms fail one at a time. The gap between what we still expect and what is still true does the damage. A norm that breaks slowly can be replaced on purpose.
 
-**An evening.** The Foreword, *Before you start*, all twenty entries in order, *How authority falls*, *Politics under the same pressure*, *Falling Blocks* and *What we can still do together*. About an hour and a half.
+**An evening.** The Foreword, *Before you start*, all twenty entries in order, *How authority falls*, *Train the people first*, *Politics under the same pressure*, *Falling Blocks* and *What we can still do together*. About an hour and a half.
 
 **All of it.** Add the appendices: the table, the sources, how the book was made, the labelled guesses, the living sources, a historical document, 250 institutions and their weakest links, and the CoTerms. Each deep section opens with a "skip if…" line, so you can still pass over what you do not need.
 
@@ -24,7 +24,7 @@ Stop there and you have the book's argument. Norms fail one at a time. The gap b
 
 Most collapses don't arrive as one bad day. They arrive as rules we can no longer count on: that a voice on the phone is really who it says it is, that a degree leads to a job, that someone will answer when we call an ambulance. This book names twenty of those rules. It gives each one an honest date range and its evidence, and asks of each the same question: *what do we put here instead?*
 
-This edition adds two chapters. *Falling Blocks* plays out, as a scenario and not a forecast, how one failure can lean on the next across institutions. *Politics under the same pressure* looks at the institution we use to fix all the others, without taking sides. A new appendix lists 250 institutions, each with a one-line guess at its weakest link.
+This edition adds three chapters. *Train the people first* asks what an employer owes the people who teach its machines. *Falling Blocks* plays out, as a scenario and not a forecast, how one failure can lean on the next across institutions. *Politics under the same pressure* looks at the institution we use to fix all the others, without taking sides. A new appendix lists 250 institutions, each with a one-line guess at its weakest link.
 
 Every bold guess is labelled. **[HYP]** is a hypothesis with a stated test, **[INT]** is an interpretation, and **[SPEC]** is speculation. Nothing labelled is counted as evidence.
 
@@ -221,7 +221,7 @@ The twenty entries follow, in order, starting with the one already failing in yo
   - **Another view:** Brookings and the Budget Lab at Yale (October 2025) found the labour market "characterized broadly by stability, rather than disruption" in the 33 months after ChatGPT's release. The shifts they measured began before it. They note early-career effects could be real, but that a weaker labour market could also explain them.
 - **Confidence:** Low-medium. Direction for young workers in some fields is visible; size and spread are uncertain. The labelled guess built on this entry is card CS-06 in Appendix D.
 - **What would push it later:** Firms choosing to keep training pipelines; AI used to augment rather than replace junior work; strong overall labour demand.
-- **What we can still do:** Fund apprenticeships and paid trainee roles that pair juniors with AI tools *and* with mentors. Count training as an investment in tax and accounting rules. Track early-career hiring openly so we see change early.
+- **What we can still do:** Fund apprenticeships and paid trainee roles that pair juniors with AI tools *and* with mentors. Count training as an investment in tax and accounting rules. Track early-career hiring openly so we see change early. For people already in work, see *Train the people first*.
 - **Line to carry away:** *Every expert was once a beginner. Keep room for beginners.*
 
 ---
@@ -552,6 +552,69 @@ The paper's summary and status are in Appendix F.
 
 ---
 
+# Train the people first
+
+*Skip if…* nobody in your life works for an employer, and you do not run anything.
+
+*Her manager asks her to spend the month showing the new agent how she does the job. She is good at it. She writes down the exceptions, the shortcuts, the customers who need a kind word. On the last day the agent handles its first hundred cases. Nobody has asked what she would like to learn.*
+
+Work used to rest on a quiet promise: **if I help this place do better, there will be a place in it for me.** Entry 7 is about people who cannot get onto the ladder. This chapter is about people asked to build the machine that takes the ladder away.
+
+> *As said:* "Find futures for all their people BEFORE they find a way to not need them." CoSteward{rick}, CoSHAT+ 30 December 2026
+
+## What we can see so far
+
+- **It happens. How often, we do not know.** In a survey of 582 workers for Washington State's Attorney General (2026), some workers described being asked to train AI to copy their own jobs. The report does not say how many. More than half (52%) said they had no time to train themselves. It was an online sample from one state, and employers were not asked.
+- **Many employers do the opposite.** In the New York Fed's August 2026 survey of firms in its region, just over a third of service firms using AI had retrained workers because of it. Four percent had laid workers off, up from one percent a year earlier. About 15% had hired fewer people than they otherwise would have.
+- **It can be done at scale.** Ingka, the largest IKEA retailer, says it trained 8,500 call-centre workers as design advisers while a chatbot took over about half the routine questions. That is the company's own account.
+
+So the one-way version, where the person teaches and only the machine learns, is real, and it is not the only version. It is a choice.
+
+## Why good firms may still choose badly
+
+You might think an employer would see the danger. Workers are also customers. If enough of them lose their pay, who buys?
+
+Two researchers modelled exactly this in 2026 (Falk and Tsoukalas, "The AI Layoff Trap"). Their answer is uncomfortable. **Seeing it is not enough.** A firm that automates keeps all the savings, but most of the lost spending falls on other firms. So each one goes further than is good for all of them, owners included, even when every one of them knows it.
+
+This is a model, not a measurement. If displaced people soon find work that pays as well, the trap loosens.
+
+**It also cuts against this chapter.** In the version of the paper we read, training workers does not spring the trap on its own. Neither does a basic income, or giving workers shares. Their remedy is a tax on automation, and that is disputed. A study of 23 million US retraining records (Jacobs and Canedy, 2026) found that public programmes rarely moved people into safer kinds of work. Programmes led by employers, apprenticeships above all, were linked with the most success.
+
+Read together, these say something useful. [INT] Training people first is right, and it is not a cure. It works best when it is done by the employer, early, toward a job that exists. And no firm can carry it alone for long, if its rivals are free not to.
+
+## The order that matters
+
+1. **Say it plainly.** If the work will be used to train a system, say so first, and say what is planned for the people doing it.
+2. **Give the time.** An hour spent teaching the agent earns at least an hour of learning for the person, on paid time.
+3. **Find the next job before the handover.** Name it, with its pay. "There will be opportunities" is not a job.
+4. **Share what is gained.** People whose know-how went into the system should have a part of what it earns, and a say in how it is used.
+5. **Then train the agent.** With people who still have a future in the place, and so have a reason to teach it well.
+6. **Agree it with your rivals.** Sector agreements, public contracts and law can ask the same of everyone, so that the decent firm is not the one that loses.
+
+A small firm with three weeks of cash cannot do all six. It can always do the first.
+
+## If you hold the power
+
+CoCivium calls an organisation that keeps this order a **CoOrg**: one that finds futures for its people before it finds ways to do without them.
+
+If you run something today, this chapter is not an accusation. It is an invitation to a better job. The power to dismiss people is getting cheaper, and it will impress nobody for long. The skill that stays rare is looking after something so that it, and everyone in it, is stronger when you leave. We call that **CoStewardship**. A fairer future may have no room for bosses as they are now. It will have plenty of work for people who can do that. [INT]
+
+## How this could be wrong
+
+**[HYP]** Among firms bringing in AI agents, those that train their people first and name the next job before the handover will, three years later, have kept more of their staff and be at least as profitable as similar firms that did not. **It fails if** they are clearly less profitable, or no better at keeping people. Careful matching is needed, because richer firms can more easily afford to be kind. Nobody has run this test. We will look again at the end of 2031.
+
+## What if?
+
+1. What if every agent had to carry the names of the people who taught it?
+2. What if a firm's accounts showed people prepared for new work, beside machines bought?
+3. What if the agent's first task was to teach its teacher something?
+4. What if customers could see which firms trained their people first?
+5. What if the people who once taught the agents are the ones best able to say when it is wrong?
+
+**Line to carry away:** *Train the people first. The machine can wait; the rent can't.*
+
+---
+
 # Politics under the same pressure
 
 *Skip if…* you want only the twenty norms; this chapter looks at the institution we use to fix the others.
@@ -674,7 +737,7 @@ Those promises were never laws of nature. They were arrangements people built. A
 Five habits cut across nearly every entry:
 
 1. **Check before you share.** Norms 1 and 3 are the first to fall, and they make everything after them harder. A society that can still agree on what happened can still decide what to do.
-2. **Build the replacement before the old thing breaks.** Secure leases before ownership slips further. Apprenticeships before the first rung vanishes. Shared care before families buckle. Fair access to computing, energy and land before the new gates close. It is cheaper and kinder to build early.
+2. **Build the replacement before the old thing breaks.** Secure leases before ownership slips further. Apprenticeships before the first rung vanishes. A person's next job before the agent takes this one (*Train the people first*). Shared care before families buckle. Fair access to computing, energy and land before the new gates close. It is cheaper and kinder to build early.
 3. **Make adaptation pay.** Safer homes, cooler streets, reused water and cleaner power reduce risk and cost at once.
 4. **Spread risk fairly.** Insurance pools, social safety nets and public health all work by sharing risk. They weaken when the people at lowest risk opt out.
 5. **Keep the conversation open.** The hardest entries, on personhood, migration, faith and debt, need people who disagree to keep talking. Citizens' assemblies, local councils and open forums are how that happens.
@@ -859,6 +922,13 @@ All opened and checked in December 2026. Figures are quoted as reported by each 
 - Brozović, D. (2023). "Societal collapse: A literature review." *Futures* 145, 103075. https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf ([archive](https://web.archive.org/web/2026/https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf))
 
 ---
+
+**Training people and training agents**
+- Falk, B. H. & Tsoukalas, G. (2026). "The AI Layoff Trap." Working paper, arXiv:2603.20617. We read the abstract and summaries of versions up to June 2026; a newer version is dated November 2026. https://arxiv.org/abs/2603.20617 ([archive](https://web.archive.org/web/2026/https://arxiv.org/abs/2603.20617))
+- Abel, J. R., Deitz, R., Emanuel, N. & Montalbano, N. (1 Sept 2026). "Businesses Are Using AI to Transform Work, Not Cut Jobs." *Liberty Street Economics*, Federal Reserve Bank of New York. https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/ ([archive](https://web.archive.org/web/2026/https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/))
+- Jacobs, J. & Canedy, J. (2026). "Did US Worker Retraining Reduce Participant Automation Exposure?" (abstract; the publisher, Google DeepMind, also sells AI). https://deepmind.google/research/publications/239849/ ([archive](https://web.archive.org/web/2026/https://deepmind.google/research/publications/239849/))
+- Ingka Group. "Billie" and the retraining of 8,500 co-workers (company account). https://www.ingka.com/?p=157577 ([archive](https://web.archive.org/web/2026/https://www.ingka.com/?p=157577))
+- Office of the Attorney General, Washington State (2026). *AI and Labor Survey: AI Impact on Workers in Washington*. Research by Halibut Flats Research and Development. 582 respondents, December 2025 to January 2026.
 
 # Appendix C. How this book was made
 
@@ -1469,10 +1539,12 @@ CoCivium's own words used in this book (its CoTerms), each with a plain twin and
 - **CoCivium**, *the open project behind this book*: an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly.
 - **CoOmniVersa**, *a federation of many worlds*: CoCivium's working word for a federation of many independent communities and minds that cooperate without one throne. Used in *Falling Blocks*, round 5, where its failure modes are named. A design hope, not an existing thing.
 - **CoLaw**, *a candidate rule of CoCivium's own*: a rule that is scoped, testable, mortal, consented to and shared; never a law of nature. Used here for the CoLaw of Dying Norms (card CS-05).
+- **CoOrg**, *an organisation that looks after its people first*: one that finds futures for its people before it finds ways to do without them (*Train the people first*). A design goal, not a certificate.
 - **CoPlay**, *a safe sandbox for trying new things*: a protected space where new systems are tried before they are released.
 - **CoRelagram**, *a diagram of relations with stated meaning*: a drawing of typed relations. Drawn as a staff, it has one line per thread; a double bar (||) closes a loop that fans back in, and a snap (<) marks threads that fan out and never come back.
 - **CoSpeculation**, *a labelled bold guess*: a short card with a hook, a label ([HYP], [INT] or [SPEC]), a way to be proved wrong and a review date (Appendix D).
 - **CoSteward**, *a caretaker*: someone who looks after the project with no permanent authority over it.
+- **CoStewardship**, *looking after, together*: holding responsibility for something for a time, so that it is stronger when you hand it on.
 - **CoStonk**, *a stock market where trading is sharing*: the steward's proposed successor to the stock market (Appendix G). A proposal, not an existing market.
 - **CoTheoryAll**, *a theory of everything that wants to be proven wrong*: CoCivium's working map of how explanations relate, and the book that tests card CS-05.
 - **CoTog**, *togetherness, danced*: CoCivium's word for being together without becoming the same, as in the verse "So dance the CoTog" in Appendix G.
