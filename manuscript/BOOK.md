@@ -579,7 +579,7 @@ Two researchers modelled exactly this in 2026 (Falk and Tsoukalas, "The AI Layof
 
 This is a model, not a measurement. If displaced people soon find work that pays as well, the trap loosens.
 
-**Training is not enough on its own, and this chapter has to say so.** In the version of the paper we read, training workers does not spring the trap on its own. Neither does a basic income, or giving workers shares. Their remedy is a tax on automation, and that is disputed. A study of 23 million US retraining records (Jacobs and Canedy, 2026) found that public programmes rarely moved people into safer kinds of work. Programmes led by employers, apprenticeships above all, were linked with the most success.
+**Training is worth doing, and it does not spring this trap by itself.** In the version of the paper we read, training workers does not end the race. Neither does a basic income, or giving workers shares. Their remedy is a tax on automation, and that is disputed. A study of 23 million US retraining records (Jacobs and Canedy, 2026) found that public programmes rarely moved people into safer kinds of work. Programmes led by employers, apprenticeships above all, were linked with the most success.
 
 Read together, these say something useful. [INT] Training people first is right, and it is not a cure. It works best when it is done by the employer, early, toward a job that exists. And no firm can carry it alone for long, if its rivals are free not to.
 
@@ -629,7 +629,7 @@ So a bad week need not finish an old firm. What public receipts may change is th
 4. Repair counts. A name can be earned back.
 5. Nobody sells good marks, or threatens bad ones. **That includes us.**
 
-CoCivium will not use AI to punish anyone who declines to join it. Protecting the many has to include protecting the few from the many.
+Saying no to CoCivium should cost nobody anything. Protecting the many has to include protecting the few from the many.
 
 **What to do instead of spin.** Turn the chart over. Draw the leaders at the bottom, holding things up, and the people who meet customers at the top, where they can see. Train everyone, the leaders first in line to learn and last in line for credit. Then publish something true that you are not proud of, with the date by which you will fix it. A firm that finds its own faults is hard to expose.
 
