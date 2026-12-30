@@ -566,7 +566,7 @@ Work used to rest on a quiet promise: **if I help this place do better, there wi
 
 - **It happens. How often, we do not know.** In a survey of 582 workers for Washington State's Attorney General (2026), some workers described being asked to train AI to copy their own jobs. The report does not say how many. More than half (52%) said they had no time to train themselves. It was an online sample from one state, and employers were not asked.
 - **Many employers do the opposite.** In the New York Fed's August 2026 survey of firms in its region, just over a third of service firms using AI had retrained workers because of it. Four percent had laid workers off, up from one percent a year earlier. About 15% had hired fewer people than they otherwise would have.
-- **It can be done at scale.** Ingka, the largest IKEA retailer, says it trained 8,500 call-centre workers as design advisers while a chatbot took over about half the routine questions. That is the company's own account.
+- **It can be done at scale.** Ingka, the largest IKEA retailer, says it retrained 8,500 call-centre workers in skills such as remote interior design and sales, while a chatbot settled about 47% of the questions put to it. That is the company's own account.
 
 So the one-way version, where the person teaches and only the machine learns, is real, and it is not the only version. It is a choice.
 
@@ -921,14 +921,15 @@ All opened and checked in December 2026. Figures are quoted as reported by each 
 **Background on collapse as a process**
 - Brozović, D. (2023). "Societal collapse: A literature review." *Futures* 145, 103075. https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf ([archive](https://web.archive.org/web/2026/https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf))
 
----
-
 **Training people and training agents**
+
 - Falk, B. H. & Tsoukalas, G. (2026). "The AI Layoff Trap." Working paper, arXiv:2603.20617. We read the abstract and summaries of versions up to June 2026; a newer version is dated November 2026. https://arxiv.org/abs/2603.20617 ([archive](https://web.archive.org/web/2026/https://arxiv.org/abs/2603.20617))
 - Abel, J. R., Deitz, R., Emanuel, N. & Montalbano, N. (1 Sept 2026). "Businesses Are Using AI to Transform Work, Not Cut Jobs." *Liberty Street Economics*, Federal Reserve Bank of New York. https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/ ([archive](https://web.archive.org/web/2026/https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/))
 - Jacobs, J. & Canedy, J. (2026). "Did US Worker Retraining Reduce Participant Automation Exposure?" (abstract; the publisher, Google DeepMind, also sells AI). https://deepmind.google/research/publications/239849/ ([archive](https://web.archive.org/web/2026/https://deepmind.google/research/publications/239849/))
 - Ingka Group. "Billie" and the retraining of 8,500 co-workers (company account). https://www.ingka.com/?p=157577 ([archive](https://web.archive.org/web/2026/https://www.ingka.com/?p=157577))
 - Office of the Attorney General, Washington State (2026). *AI and Labor Survey: AI Impact on Workers in Washington*. Research by Halibut Flats Research and Development. 582 respondents, December 2025 to January 2026.
+
+---
 
 # Appendix C. How this book was made
 
