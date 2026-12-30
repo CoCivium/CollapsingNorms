@@ -599,6 +599,41 @@ CoCivium calls an organisation that keeps this order a **CoOrg**: one that finds
 
 If you run something today, this chapter is not an accusation. It is an invitation to a better job. The power to dismiss people is getting cheaper, and it will impress nobody for long. The skill that stays rare is looking after something so that it, and everyone in it, is stronger when you leave. We call that **CoStewardship**. A fairer future may have no room for bosses as they are now. It will have plenty of work for people who can do that. [INT]
 
+## When the receipts are public
+
+A warning, meant kindly, for anyone whose good name is worth money.
+
+For a century, large organisations could largely decide what was seen of them: the logo, the advert, the careful apology. That control is thinning. Workers, customers and their AI helpers can compare what a firm says with what it did, keep the evidence, and pass it on. A logo will still be yours. **What appears beside it, on screens you do not own, will not be.**
+
+CoCivium's working words for two parts of this:
+
+- **CoRepTag**: a claim about how someone behaved, with its receipt attached.
+- **CoHalo**: the sum of those claims, shown around a name or a badge, that anyone can open and check.
+
+Neither exists yet as a working service. Something like them seems likely to, whoever builds it. [SPEC]
+
+**How bad could it be?** Less simple than the stories say.
+
+- *Names can be hurt fast, and the wrong people get hurt too.* After Volkswagen was caught cheating on emissions in 2015, one study put the fall in sales at other German carmakers, who were not the ones caught, at about a third.
+- *Memories can be short.* Another study, across 19 countries, found that sales of the Volkswagen models themselves had largely recovered within a year.
+- *Famous examples may be wrong.* Silicon Valley Bank lost over 40 billion dollars of deposits in one day in 2023, and social media was widely blamed. Early findings from a 2026 review found no evidence that it caused or sped up the run.
+
+So a bad week need not finish an old firm. What public receipts may change is the forgetting. [HYP] **It fails if**, by the end of 2031, firms with well-documented bad conduct recover their sales as fast as they did ten years before.
+
+**The same tools can destroy the innocent.** In a 2025 British study, about a third of bank customers shown made-up AI stories about their bank said they were extremely likely to move their money. A crowd of machines passing on a false claim is not justice. It is a mob that never gets tired. Any honest system of this kind needs at least five things:
+
+1. No claim without a receipt.
+2. The accused is told, and can answer in the same place.
+3. Mistakes are corrected as loudly as they were made.
+4. Repair counts. A name can be earned back.
+5. Nobody sells good marks, or threatens bad ones. **That includes us.**
+
+CoCivium will not use AI to punish anyone who declines to join it. Protecting the many has to include protecting the few from the many.
+
+**What to do instead of spin.** Turn the chart over. Draw the leaders at the bottom, holding things up, and the people who meet customers at the top, where they can see. Train everyone, the leaders first in line to learn and last in line for credit. Then publish something true that you are not proud of, with the date by which you will fix it. A firm that finds its own faults is hard to expose.
+
+*An interest to declare:* rick Ballard's company, InSeed, offers paid advice on changes like these. A book that warns you and then sells you the cure deserves suspicion. Everything in this chapter can be done without paying anyone.
+
 ## How this could be wrong
 
 **[HYP]** Among firms bringing in AI agents, those that train their people first and name the next job before the handover will, three years later, have kept more of their staff and be at least as profitable as similar firms that did not. **It fails if** they are clearly less profitable, or no better at keeping people. Careful matching is needed, because richer firms can more easily afford to be kind. Nobody has run this test. We will look again at the end of 2031.
@@ -609,7 +644,8 @@ If you run something today, this chapter is not an accusation. It is an invitati
 2. What if a firm's accounts showed people prepared for new work, beside machines bought?
 3. What if the agent's first task was to teach its teacher something?
 4. What if customers could see which firms trained their people first?
-5. What if the people who once taught the agents are the ones best able to say when it is wrong?
+5. What if the people who once taught the agents are the ones best able to say when they are wrong?
+6. What if the safest thing a firm could own were a public list of its own mistakes?
 
 **Line to carry away:** *Train the people first. The machine can wait; the rent can't.*
 
@@ -927,6 +963,11 @@ All opened and checked in December 2026. Figures are quoted as reported by each 
 - Abel, J. R., Deitz, R., Emanuel, N. & Montalbano, N. (1 Sept 2026). "Businesses Are Using AI to Transform Work, Not Cut Jobs." *Liberty Street Economics*, Federal Reserve Bank of New York. https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/ ([archive](https://web.archive.org/web/2026/https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/))
 - Jacobs, J. & Canedy, J. (2026). "Did US Worker Retraining Reduce Participant Automation Exposure?" (abstract; the publisher, Google DeepMind, also sells AI). https://deepmind.google/research/publications/239849/ ([archive](https://web.archive.org/web/2026/https://deepmind.google/research/publications/239849/))
 - Ingka Group. "Billie" and the retraining of 8,500 co-workers (company account). https://www.ingka.com/?p=157577 ([archive](https://web.archive.org/web/2026/https://www.ingka.com/?p=157577))
+- Bachmann, R., Ehrlich, G., Fan, Y., Ruzic, D. & Leard, B. (2023). "Firms and Collective Reputation: a Study of the Volkswagen Emissions Scandal." *Journal of the European Economic Association* 21(2). https://nber.org/papers/w26117 ([archive](https://web.archive.org/web/2026/https://nber.org/papers/w26117))
+- Valletta, G. et al. (16 July 2026). Summary of "The Volkswagen emissions scandal: Exploring the role of environmental concern and social norms" (*Journal of Environmental Economics and Management* 127, 2024). https://www.edhec.edu/en/research-and-faculty/edhec-vox/1-around-word-scandal-when-guilt-fades-how-consumers-punished-and-forgave-volkswagen ([archive](https://web.archive.org/web/2026/https://www.edhec.edu/en/research-and-faculty/edhec-vox/1-around-word-scandal-when-guilt-fades-how-consumers-punished-and-forgave-volkswagen))
+- Barr, M. S. (28 March 2023). Testimony on bank oversight. Federal Reserve. https://www.federalreserve.gov/newsevents/testimony/barr20230328a.htm ([archive](https://web.archive.org/web/2026/https://www.federalreserve.gov/newsevents/testimony/barr20230328a.htm))
+- Axios (18 Sept 2026). "Rethinking Silicon Valley Bank's failure" (secondary; reports preliminary findings). https://www.axios.com/2026/09/18/rethinking-silicon-valley-banks-failure ([archive](https://web.archive.org/web/2026/https://www.axios.com/2026/09/18/rethinking-silicon-valley-banks-failure))
+- Reuters, via Yahoo Finance (14 Feb 2025). "AI-generated content raises risks of more bank runs, UK study shows" (secondary). https://finance.yahoo.com/news/ai-generated-content-raises-risks-080340981.html ([archive](https://web.archive.org/web/2026/https://finance.yahoo.com/news/ai-generated-content-raises-risks-080340981.html))
 - Office of the Attorney General, Washington State (2026). *AI and Labor Survey: AI Impact on Workers in Washington*. Research by Halibut Flats Research and Development. 582 respondents, December 2025 to January 2026.
 
 ---
@@ -1539,10 +1580,12 @@ CoCivium's own words used in this book (its CoTerms), each with a plain twin and
 - **CoCarry**, *to carry together*: in Appendix G, the few contributors who stay to carry a shared project over time.
 - **CoCivium**, *the open project behind this book*: an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly.
 - **CoOmniVersa**, *a federation of many worlds*: CoCivium's working word for a federation of many independent communities and minds that cooperate without one throne. Used in *Falling Blocks*, round 5, where its failure modes are named. A design hope, not an existing thing.
+- **CoHalo**, *a trust badge you can open*: the checkable claims shown around a name. An idea, not a working service (*Train the people first*).
 - **CoLaw**, *a candidate rule of CoCivium's own*: a rule that is scoped, testable, mortal, consented to and shared; never a law of nature. Used here for the CoLaw of Dying Norms (card CS-05).
 - **CoOrg**, *an organisation that looks after its people first*: one that finds futures for its people before it finds ways to do without them (*Train the people first*). A design goal, not a certificate.
 - **CoPlay**, *a safe sandbox for trying new things*: a protected space where new systems are tried before they are released.
 - **CoRelagram**, *a diagram of relations with stated meaning*: a drawing of typed relations. Drawn as a staff, it has one line per thread; a double bar (||) closes a loop that fans back in, and a snap (<) marks threads that fan out and never come back.
+- **CoRepTag**, *a claim with its receipt attached*: one statement about how someone behaved, with evidence, a right of reply and a way to be corrected. An idea, not a working service.
 - **CoSpeculation**, *a labelled bold guess*: a short card with a hook, a label ([HYP], [INT] or [SPEC]), a way to be proved wrong and a review date (Appendix D).
 - **CoSteward**, *a caretaker*: someone who looks after the project with no permanent authority over it.
 - **CoStewardship**, *looking after, together*: holding responsibility for something for a time, so that it is stronger when you hand it on.
