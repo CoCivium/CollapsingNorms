@@ -20,7 +20,7 @@ Stop there and you have the book's argument. Norms fail one at a time. The gap b
 
 # Foreword
 
-*A short free book from CoCivium. Living edition 7, 30 December 2026. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
+*A short free book from CoCivium. Living edition 7, 7 January 2027. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
 
 Most collapses don't arrive as one bad day. They arrive as rules we can no longer count on: that a voice on the phone is really who it says it is, that a degree leads to a job, that someone will answer when we call an ambulance. This book names twenty of those rules. It gives each one an honest date range and its evidence, and asks of each the same question: *what do we put here instead?*
 
@@ -1109,7 +1109,11 @@ Many readers read a living book without telling anyone. Thank you, as a group. I
 
 **Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed, and all beings who may wish to influence or change this work.
 
-**Editions.** Living edition 7 (30 December 2026) adds the chapter *Train the people first*, names the Ohio bill in entry 18 (HB 469), and hides twenty eggs. Living edition 6 (27 December 2026) adds a one-page foreword; the scenario chapter *Falling Blocks*; the chapter *Politics under the same pressure*; Appendix H, 250 institutions and their weakest links; plate 1, *The gap*; and new glossary entries. It also moves credits to the alphabetical, undivided form. Living edition 5 (26 December 2026) added reading paths, "skip if…" lines, *How authority falls*, the living sources (Appendix F) and the Club of Rome abstract (Appendix G). Earlier editions, and every change, are in the repository history.
+> **Nobody types alone any more.** rick Ballard directed this work and answers for it. AI systems and many others helped make it. The record is open: github.com/CoCivium/CoCivium/blob/main/docs/Credits/WHO_MADE_THIS_R0.md
+
+**Editions.** A numbered edition never changes. A new one comes on the first Thursday of a month at most, and not every month. A mistake that could hurt somebody is fixed at once, and we say so.
+
+Living edition 7 (7 January 2027) adds the chapter *Train the people first*, names the Ohio bill in entry 18 (HB 469), and hides twenty eggs. Living edition 6 (27 December 2026) adds a one-page foreword; the scenario chapter *Falling Blocks*; the chapter *Politics under the same pressure*; Appendix H, 250 institutions and their weakest links; plate 1, *The gap*; and new glossary entries. It also moves credits to the alphabetical, undivided form. Living edition 5 (26 December 2026) added reading paths, "skip if…" lines, *How authority falls*, the living sources (Appendix F) and the Club of Rome abstract (Appendix G). Earlier editions, and every change, are in the repository history.
 
 **Price and licence.** Free: this book costs nothing. The text is licensed CC BY-SA 4.0: share and adapt it freely, with credit, under the same licence. Source and history: github.com/CoCivium/CollapsingNorms.
 
