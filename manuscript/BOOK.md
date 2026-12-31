@@ -20,13 +20,15 @@ Stop there and you have the book's argument. Norms fail one at a time. The gap b
 
 # Foreword
 
-*A short free book from CoCivium. Living edition 6, 27 December 2026. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
+*A short free book from CoCivium. Living edition 7, 31 December 2026. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
 
 Most collapses don't arrive as one bad day. They arrive as rules we can no longer count on: that a voice on the phone is really who it says it is, that a degree leads to a job, that someone will answer when we call an ambulance. This book names twenty of those rules. It gives each one an honest date range and its evidence, and asks of each the same question: *what do we put here instead?*
 
-This edition adds three chapters. *Train the people first* asks what an employer owes the people who teach its machines. *Falling Blocks* plays out, as a scenario and not a forecast, how one failure can lean on the next across institutions. *Politics under the same pressure* looks at the institution we use to fix all the others, without taking sides. A new appendix lists 250 institutions, each with a one-line guess at its weakest link.
+New in this edition: *Train the people first* asks what an employer owes the people who teach its machines, and what happens to a firm's good name when the receipts are public. *Falling Blocks* and *Politics under the same pressure*, new in the last edition, follow it.
 
 Every bold guess is labelled. **[HYP]** is a hypothesis with a stated test, **[INT]** is an interpretation, and **[SPEC]** is speculation. Nothing labelled is counted as evidence.
+
+**For grown-ups: there are eggs in here.** Twenty small questions, in a child's voice, are tucked into this book. They have no answers at the back, and nothing to win. The full list is public, in the CoCivium repository (docs/CoGame). No real child is quoted.
 
 ## Credits
 
@@ -87,6 +89,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Move from "seeing is believing" to "source is believing." Teach provenance checks in schools. Agree family and workplace code words for urgent money requests. Support open standards for signed media so honest material can prove itself.
 - **Line to carry away:** *Before you believe a picture, or dismiss one, ask where it came from.*
 
+::: egg
+Can a whole crowd be wrong and nobody in it be bad?
+:::
+
+
 ---
 
 # 2. "Take-home work shows what a student learned"
@@ -110,6 +117,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Assess thinking in the open: spoken explanations, work done in class, drafts that show the path, projects that make something real. Teach students to say what tools they used and why. Pay and support teachers so fewer leave.
 - **Line to carry away:** *Show your thinking, not just your answer.*
 
+::: egg
+What do I know that nobody taught me?
+:::
+
+
 ---
 
 # 3. "We share one trusted set of facts"
@@ -131,6 +143,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Local news that people can check against their own street; public-service media trusted across divides; AI tools that cite sources clearly.
 - **What we can still do:** Rebuild trust from the ground up: open records, published methods, corrections made visible. Practise talking with people who disagree, on small shared problems first.
 - **Line to carry away:** *Trust is built by checking, not by shouting.*
+
+::: egg
+Who is telling the bit of the story we don't hear?
+:::
+
 
 ---
 
@@ -156,6 +173,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Treat 1.5 °C as a warning light, not a cliff. Every tenth of a degree avoided reduces harm. Build for the climate we will have: cooling centres, flood-ready drains, heat plans for workers and schools. Protect coral refuges and wetlands that can still recover.
 - **Line to carry away:** *Every bit of warming we avoid still counts.*
 
+::: egg
+What should we stop doing, just to see what grows back?
+:::
+
+
 ---
 
 # 5. "Elections and courts keep power in check on their own"
@@ -178,6 +200,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Strong local civic groups, independent election bodies, public-interest journalism, and citizens' assemblies that give people a real say between elections.
 - **What we can still do:** Treat democracy as daily practice, not a machine that runs itself. Join a local board. Serve as a poll worker. Support rules that apply the same way whoever is in power.
 - **Line to carry away:** *Democracy is not a building. It is a habit we keep.*
+
+::: egg
+Who made the first rule, and did everybody say okay?
+:::
+
 
 ---
 
@@ -202,6 +229,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Separate "a secure home" from "owning a home." Long secure leases, co-operative housing, community land trusts, and social housing can give stability without a mortgage. Build more, near jobs and transit.
 - **Line to carry away:** *A secure home is a base for a life, whether you own it or rent it.*
 
+::: egg
+Where does the edge of my home stop?
+:::
+
+
 ---
 
 # 7. "Entry-level jobs are the ladder into a career"
@@ -224,6 +256,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Fund apprenticeships and paid trainee roles that pair juniors with AI tools *and* with mentors. Count training as an investment in tax and accounting rules. Track early-career hiring openly so we see change early. For people already in work, see *Train the people first*.
 - **Line to carry away:** *Every expert was once a beginner. Keep room for beginners.*
 
+::: egg
+If a robot takes my job, do I get to play with it?
+:::
+
+
 ---
 
 # 8. "Friendship and community happen by themselves"
@@ -244,6 +281,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Shared spaces that are free to use (libraries, parks, community halls), and design choices in apps that send people *toward* each other.
 - **What we can still do:** Plan for connection the way we plan for roads. Fund the places and people (volunteers, coaches, hosts) that bring others together. As WHO suggests: reach out to a friend, greet a neighbour, put the phone away in conversation, join or start a group.
 - **Line to carry away:** *Say hello first. A friend, a neighbour or a classmate may be waiting for it.*
+
+::: egg
+What does the quiet kid know?
+:::
+
 
 ---
 
@@ -267,6 +309,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Make adaptation pay: lower premiums for homes made safer. Stop building in the highest-risk spots. Create shared pools so risk is spread fairly, and help low-income owners make homes safer first.
 - **Line to carry away:** *Safer homes are cheaper to protect. Help every home get safer.*
 
+::: egg
+Is a sandcastle finished before the sea comes, or after?
+:::
+
+
 ---
 
 # 10. "Governments can always borrow more at low cost"
@@ -288,6 +335,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Stronger growth (including from productivity gains), lower interest rates, gradual and fair fiscal adjustment.
 - **What we can still do:** Spend borrowed money on things that raise future capacity (skills, adaptation, clean energy, health). Debate openly how the burden is shared; one option many economists favour is a broad tax base with fewer special exemptions. Plan adjustments early and openly, so they are gentle rather than sudden.
 - **Line to carry away:** *Borrowing buys time. Spend the time well.*
+
+::: egg
+What if keeping my promise makes somebody sad?
+:::
+
 
 ---
 
@@ -314,6 +366,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Invest in prevention and primary care; train community health workers; let nurses and pharmacists do more of what they are trained for; avoid draining poorer countries of their staff.
 - **Line to carry away:** *Care is real work, paid or unpaid. Value the people who do it.*
 
+::: egg
+Who has been kind to me and doesn't know I noticed?
+:::
+
+
 ---
 
 # 12. "Energy means fuel we dig up and burn"
@@ -338,6 +395,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Build grids and storage as fast as panels. Support workers and towns that depend on fossil fuels with real plans, not slogans. Make sure large new users, like data centres, pay their fair share of the grid they need; one option is asking them to bring their own clean supply.
 - **Line to carry away:** *Clean power spreads faster when everyone shares the gains.*
 
+::: egg
+What was here before the road?
+:::
+
+
 ---
 
 # 13. "Money is national cash and bank deposits"
@@ -359,6 +421,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Public digital payment options that are cheap, private and inclusive; clear rules for private tokens; keeping cash usable.
 - **What we can still do:** Keep a cash option for those who need it. Insist that any new form of money protects privacy and works for everyone, including people offline. Learn the basics of how money is created, so changes are debated openly.
 - **Line to carry away:** *Money is a promise we keep to each other.*
+
+::: egg
+What do we have loads of that nobody counts?
+:::
+
 
 ---
 
@@ -393,6 +460,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Keep the new chokepoints open on fair terms. Options include public research computing, open standards so customers can switch providers, and rules scaled to risk so small teams can comply. Let boards write down what they are for besides money: continuity, safety, the people they serve. For individuals: learn to build small with the new tools, and look at co-operatives and community funds as ways to own a share of the chokepoints, not only to rent them. And remember that cheaper idea work is someone's lost income: pair the gains with retraining and support for the people whose paid work the tools now do (see 7).
 - **Line to carry away:** *Money still guards doors: fewer of them, and bigger ones.*
 
+::: egg
+Is it still sharing if you have loads?
+:::
+
+
 ---
 
 # 15. "You retire in your mid-sixties on a secure pension"
@@ -413,6 +485,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Higher employment among people who want to work, productivity gains, well-managed migration.
 - **What we can still do:** Make retirement flexible rather than a cliff: part-time later careers, phased exits, recognition of unpaid care in pension rights. Protect those in physically hard jobs who cannot work longer.
 - **Line to carry away:** *A longer life deserves a fairer plan, not just a later finish line.*
+
+::: egg
+What would I do all day if nobody ever said "well done"?
+:::
+
 
 ---
 
@@ -436,6 +513,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Treat care as shared infrastructure: paid leave for carers, respite care, co-housing across generations, and decent jobs for professional carers wherever they come from.
 - **Line to carry away:** *No one should have to choose between caring and earning.*
 
+::: egg
+If I could send one word back to me when I was four, what would it be?
+:::
+
+
 ---
 
 # 17. "Children grow up inside their parents' faith community"
@@ -457,6 +539,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Faith communities that adapt, open their spaces to neighbours, and serve whoever comes.
 - **What we can still do:** Whatever one believes, protect the *civic* roles congregations play: food, shelter, visiting the sick, meeting rooms. Build partnerships across faiths and with secular groups so those services survive change.
 - **Line to carry away:** *Whatever we believe, we can keep our doors open to neighbours.*
+
+::: egg
+If people pray in different languages, who does the translating?
+:::
+
 
 ---
 
@@ -480,6 +567,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Scientific consensus that current systems lack experience; clear law that people stay responsible for what AI does.
 - **What we can still do:** Keep humans legally accountable for AI actions while studying the open questions honestly. Protect children from designs that encourage emotional dependence. Have the conversation calmly now rather than in a panic later.
 - **Line to carry away:** *When unsure who can feel, be careful and be kind.*
+
+::: egg
+If you turn it off and on again, is it the same one?
+:::
+
 
 ---
 
@@ -505,6 +597,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Help people stay where they want to stay, and move safely when they need to. Plan cities, homes and services for growth before it arrives. Have clear, lawful routes and rules that people on all sides can see are fair. Help newcomers and long-time residents get to know each other, with language classes and shared local projects.
 - **Line to carry away:** *Fair rules and a real welcome help newcomers and neighbours alike.*
 
+::: egg
+Is there somewhere that nobody owns, and who looks after it?
+:::
+
+
 ---
 
 # 20. "Clean water and enough food will always be there"
@@ -529,6 +626,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Line to carry away:** *Water is shared. Use it knowing your neighbour depends on it too.*
 
 That is the last of the twenty. Lay them side by side and a pattern shows through.
+
+::: egg
+How old is the water in my glass?
+:::
+
 
 ---
 
@@ -990,10 +1092,13 @@ This is a living edition: numbered, dated, and open to correction.
 
 How the work moves between people and AI systems, and how it is checked and released, is described separately in *The Steward's Field Manual* (in preparation), so this book can stay about its subject.
 
+**Borrowing from this book.** Please do. Quote it, translate it, teach from it, argue with it. Say where it came from and what you changed, and share your version under the same licence. If you quote a claim, take its label and its source along with it.
+
 **Reviewed and read by.** Only reviews that left a dated record are listed.
 
 - *Editions 1 to 5 (December 2026):* read cold by separate AI sessions before release; the repository history holds the dates and records. All of those reviews came from one AI maker, and that limit is stated here.
 - *27 December 2026 (edition 6):* emulated reader panel, plus one check by an open-source model from another maker (REVIEW_LE6.md).
+- *30 December 2026 (edition 7):* the new chapter was read, in two rounds, by open-source models from three other makers, playing six kinds of reader (17 reports). They found one overclaim and several wordings that sounded like threats; those were changed.
 - *The human steward* has read every edition up to edition 5. He reviews each new edition after release.
 
 Many readers read a living book without telling anyone. Thank you, as a group. If you found something, please say so; it will be credited here.
@@ -1004,7 +1109,7 @@ Many readers read a living book without telling anyone. Thank you, as a group. I
 
 **Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed, and all beings who may wish to influence or change this work.
 
-**Editions.** Living edition 6 (27 December 2026) adds a one-page foreword; the scenario chapter *Falling Blocks*; the chapter *Politics under the same pressure*; Appendix H, 250 institutions and their weakest links; plate 1, *The gap*; and new glossary entries. It also moves credits to the alphabetical, undivided form. Living edition 5 (26 December 2026) added reading paths, "skip if…" lines, *How authority falls*, the living sources (Appendix F) and the Club of Rome abstract (Appendix G). Earlier editions, and every change, are in the repository history.
+**Editions.** Living edition 7 (31 December 2026) adds the chapter *Train the people first*, names the Ohio bill in entry 18 (HB 469), and hides twenty eggs. Living edition 6 (27 December 2026) adds a one-page foreword; the scenario chapter *Falling Blocks*; the chapter *Politics under the same pressure*; Appendix H, 250 institutions and their weakest links; plate 1, *The gap*; and new glossary entries. It also moves credits to the alphabetical, undivided form. Living edition 5 (26 December 2026) added reading paths, "skip if…" lines, *How authority falls*, the living sources (Appendix F) and the Club of Rome abstract (Appendix G). Earlier editions, and every change, are in the repository history.
 
 **Price and licence.** Free: this book costs nothing. The text is licensed CC BY-SA 4.0: share and adapt it freely, with credit, under the same licence. Source and history: github.com/CoCivium/CollapsingNorms.
 
