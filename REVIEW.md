@@ -23,3 +23,7 @@ Cold self-review by the drafting Claude session, re-reading the whole diff again
 - Privacy: no private names (public authors only), no family, no local paths. A. Zoic does not appear. The abstract names the steward's company, kept as part of the verbatim document.
 - Readability (main chapters: Before you start, entries 1–20, How authority falls, What we can still do together): before avg 14.8 words, 5.3% over 35 (34 of 644); after avg 13.9, 0.3% (2 of 736).
 - Build: tools/build.py, then pandoc with the workflow flags (--toc --toc-depth=1 --split-level=2) plus tools/cobook.css and tools/cobook.lua. EPUBCheck 5.1.0: 0 fatals, 0 errors, 0 warnings, 0 infos. Nav opens with Reading paths, then Foreword.
+
+## 30 December 2026: last read before release
+
+Three open-source models from three makers (qwen3:14b, gemma3:12b, phi4:14b) each read the whole book in sections and answered "sound" or "fault", quoting the words. They flagged nearly every section, mostly because they took a chapter's title for a claim, a poem for an argument, or a hidden egg for a misprint. Every flag was read; those naming a number or a contradiction were checked against the text. None was a real fault. A useful result about the method: small models asked to find faults will find them.
