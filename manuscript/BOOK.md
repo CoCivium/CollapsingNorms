@@ -12,7 +12,7 @@ Three ways through this book. Pick one; you can switch at any point.
 
 Stop there and you have the book's argument. Norms fail one at a time. The gap between what we still expect and what is still true does the damage. A norm that breaks slowly can be replaced on purpose.
 
-**An evening.** The Foreword, *Before you start*, all twenty entries in order, *How authority falls*, *Politics under the same pressure*, *Falling Blocks* and *What we can still do together*. About an hour and a half.
+**An evening.** The Foreword, *Before you start*, all twenty entries in order, *How authority falls*, *Train the people first*, *Politics under the same pressure*, *Falling Blocks* and *What we can still do together*. About an hour and a half.
 
 **All of it.** Add the appendices: the table, the sources, how the book was made, the labelled guesses, the living sources, a historical document, 250 institutions and their weakest links, and the CoTerms. Each deep section opens with a "skip if…" line, so you can still pass over what you do not need.
 
@@ -20,13 +20,15 @@ Stop there and you have the book's argument. Norms fail one at a time. The gap b
 
 # Foreword
 
-*A short free book from CoCivium. Living edition 6, 27 December 2026. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
+*A short free book from CoCivium. Living edition 7, 30 December 2026. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
 
 Most collapses don't arrive as one bad day. They arrive as rules we can no longer count on: that a voice on the phone is really who it says it is, that a degree leads to a job, that someone will answer when we call an ambulance. This book names twenty of those rules. It gives each one an honest date range and its evidence, and asks of each the same question: *what do we put here instead?*
 
-This edition adds two chapters. *Falling Blocks* plays out, as a scenario and not a forecast, how one failure can lean on the next across institutions. *Politics under the same pressure* looks at the institution we use to fix all the others, without taking sides. A new appendix lists 250 institutions, each with a one-line guess at its weakest link.
+New in this edition: *Train the people first* asks what an employer owes the people who teach its machines, and what happens to a firm's good name when the receipts are public. *Falling Blocks* and *Politics under the same pressure*, new in the last edition, follow it.
 
 Every bold guess is labelled. **[HYP]** is a hypothesis with a stated test, **[INT]** is an interpretation, and **[SPEC]** is speculation. Nothing labelled is counted as evidence.
+
+**For grown-ups: there are eggs in here.** Twenty small questions, in a child's voice, are tucked into this book. They have no answers at the back, and nothing to win. The full list is public, in the CoCivium repository (docs/CoGame). No real child is quoted.
 
 ## Credits
 
@@ -87,6 +89,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Move from "seeing is believing" to "source is believing." Teach provenance checks in schools. Agree family and workplace code words for urgent money requests. Support open standards for signed media so honest material can prove itself.
 - **Line to carry away:** *Before you believe a picture, or dismiss one, ask where it came from.*
 
+::: egg
+Can a whole crowd be wrong and nobody in it be bad?
+:::
+
+
 ---
 
 # 2. "Take-home work shows what a student learned"
@@ -110,6 +117,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Assess thinking in the open: spoken explanations, work done in class, drafts that show the path, projects that make something real. Teach students to say what tools they used and why. Pay and support teachers so fewer leave.
 - **Line to carry away:** *Show your thinking, not just your answer.*
 
+::: egg
+What do I know that nobody taught me?
+:::
+
+
 ---
 
 # 3. "We share one trusted set of facts"
@@ -131,6 +143,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Local news that people can check against their own street; public-service media trusted across divides; AI tools that cite sources clearly.
 - **What we can still do:** Rebuild trust from the ground up: open records, published methods, corrections made visible. Practise talking with people who disagree, on small shared problems first.
 - **Line to carry away:** *Trust is built by checking, not by shouting.*
+
+::: egg
+Who is telling the bit of the story we don't hear?
+:::
+
 
 ---
 
@@ -156,6 +173,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Treat 1.5 °C as a warning light, not a cliff. Every tenth of a degree avoided reduces harm. Build for the climate we will have: cooling centres, flood-ready drains, heat plans for workers and schools. Protect coral refuges and wetlands that can still recover.
 - **Line to carry away:** *Every bit of warming we avoid still counts.*
 
+::: egg
+What should we stop doing, just to see what grows back?
+:::
+
+
 ---
 
 # 5. "Elections and courts keep power in check on their own"
@@ -178,6 +200,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Strong local civic groups, independent election bodies, public-interest journalism, and citizens' assemblies that give people a real say between elections.
 - **What we can still do:** Treat democracy as daily practice, not a machine that runs itself. Join a local board. Serve as a poll worker. Support rules that apply the same way whoever is in power.
 - **Line to carry away:** *Democracy is not a building. It is a habit we keep.*
+
+::: egg
+Who made the first rule, and did everybody say okay?
+:::
+
 
 ---
 
@@ -202,6 +229,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Separate "a secure home" from "owning a home." Long secure leases, co-operative housing, community land trusts, and social housing can give stability without a mortgage. Build more, near jobs and transit.
 - **Line to carry away:** *A secure home is a base for a life, whether you own it or rent it.*
 
+::: egg
+Where does the edge of my home stop?
+:::
+
+
 ---
 
 # 7. "Entry-level jobs are the ladder into a career"
@@ -221,8 +253,13 @@ The twenty entries follow, in order, starting with the one already failing in yo
   - **Another view:** Brookings and the Budget Lab at Yale (October 2025) found the labour market "characterized broadly by stability, rather than disruption" in the 33 months after ChatGPT's release. The shifts they measured began before it. They note early-career effects could be real, but that a weaker labour market could also explain them.
 - **Confidence:** Low-medium. Direction for young workers in some fields is visible; size and spread are uncertain. The labelled guess built on this entry is card CS-06 in Appendix D.
 - **What would push it later:** Firms choosing to keep training pipelines; AI used to augment rather than replace junior work; strong overall labour demand.
-- **What we can still do:** Fund apprenticeships and paid trainee roles that pair juniors with AI tools *and* with mentors. Count training as an investment in tax and accounting rules. Track early-career hiring openly so we see change early.
+- **What we can still do:** Fund apprenticeships and paid trainee roles that pair juniors with AI tools *and* with mentors. Count training as an investment in tax and accounting rules. Track early-career hiring openly so we see change early. For people already in work, see *Train the people first*.
 - **Line to carry away:** *Every expert was once a beginner. Keep room for beginners.*
+
+::: egg
+If a robot takes my job, do I get to play with it?
+:::
+
 
 ---
 
@@ -244,6 +281,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Shared spaces that are free to use (libraries, parks, community halls), and design choices in apps that send people *toward* each other.
 - **What we can still do:** Plan for connection the way we plan for roads. Fund the places and people (volunteers, coaches, hosts) that bring others together. As WHO suggests: reach out to a friend, greet a neighbour, put the phone away in conversation, join or start a group.
 - **Line to carry away:** *Say hello first. A friend, a neighbour or a classmate may be waiting for it.*
+
+::: egg
+What does the quiet kid know?
+:::
+
 
 ---
 
@@ -267,6 +309,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Make adaptation pay: lower premiums for homes made safer. Stop building in the highest-risk spots. Create shared pools so risk is spread fairly, and help low-income owners make homes safer first.
 - **Line to carry away:** *Safer homes are cheaper to protect. Help every home get safer.*
 
+::: egg
+Is a sandcastle finished before the sea comes, or after?
+:::
+
+
 ---
 
 # 10. "Governments can always borrow more at low cost"
@@ -288,6 +335,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Stronger growth (including from productivity gains), lower interest rates, gradual and fair fiscal adjustment.
 - **What we can still do:** Spend borrowed money on things that raise future capacity (skills, adaptation, clean energy, health). Debate openly how the burden is shared; one option many economists favour is a broad tax base with fewer special exemptions. Plan adjustments early and openly, so they are gentle rather than sudden.
 - **Line to carry away:** *Borrowing buys time. Spend the time well.*
+
+::: egg
+What if keeping my promise makes somebody sad?
+:::
+
 
 ---
 
@@ -314,6 +366,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Invest in prevention and primary care; train community health workers; let nurses and pharmacists do more of what they are trained for; avoid draining poorer countries of their staff.
 - **Line to carry away:** *Care is real work, paid or unpaid. Value the people who do it.*
 
+::: egg
+Who has been kind to me and doesn't know I noticed?
+:::
+
+
 ---
 
 # 12. "Energy means fuel we dig up and burn"
@@ -338,6 +395,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Build grids and storage as fast as panels. Support workers and towns that depend on fossil fuels with real plans, not slogans. Make sure large new users, like data centres, pay their fair share of the grid they need; one option is asking them to bring their own clean supply.
 - **Line to carry away:** *Clean power spreads faster when everyone shares the gains.*
 
+::: egg
+What was here before the road?
+:::
+
+
 ---
 
 # 13. "Money is national cash and bank deposits"
@@ -359,6 +421,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Public digital payment options that are cheap, private and inclusive; clear rules for private tokens; keeping cash usable.
 - **What we can still do:** Keep a cash option for those who need it. Insist that any new form of money protects privacy and works for everyone, including people offline. Learn the basics of how money is created, so changes are debated openly.
 - **Line to carry away:** *Money is a promise we keep to each other.*
+
+::: egg
+What do we have loads of that nobody counts?
+:::
+
 
 ---
 
@@ -393,6 +460,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Keep the new chokepoints open on fair terms. Options include public research computing, open standards so customers can switch providers, and rules scaled to risk so small teams can comply. Let boards write down what they are for besides money: continuity, safety, the people they serve. For individuals: learn to build small with the new tools, and look at co-operatives and community funds as ways to own a share of the chokepoints, not only to rent them. And remember that cheaper idea work is someone's lost income: pair the gains with retraining and support for the people whose paid work the tools now do (see 7).
 - **Line to carry away:** *Money still guards doors: fewer of them, and bigger ones.*
 
+::: egg
+Is it still sharing if you have loads?
+:::
+
+
 ---
 
 # 15. "You retire in your mid-sixties on a secure pension"
@@ -413,6 +485,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Higher employment among people who want to work, productivity gains, well-managed migration.
 - **What we can still do:** Make retirement flexible rather than a cliff: part-time later careers, phased exits, recognition of unpaid care in pension rights. Protect those in physically hard jobs who cannot work longer.
 - **Line to carry away:** *A longer life deserves a fairer plan, not just a later finish line.*
+
+::: egg
+What would I do all day if nobody ever said "well done"?
+:::
+
 
 ---
 
@@ -436,6 +513,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Treat care as shared infrastructure: paid leave for carers, respite care, co-housing across generations, and decent jobs for professional carers wherever they come from.
 - **Line to carry away:** *No one should have to choose between caring and earning.*
 
+::: egg
+If I could send one word back to me when I was four, what would it be?
+:::
+
+
 ---
 
 # 17. "Children grow up inside their parents' faith community"
@@ -458,6 +540,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What we can still do:** Whatever one believes, protect the *civic* roles congregations play: food, shelter, visiting the sick, meeting rooms. Build partnerships across faiths and with secular groups so those services survive change.
 - **Line to carry away:** *Whatever we believe, we can keep our doors open to neighbours.*
 
+::: egg
+If people pray in different languages, who does the translating?
+:::
+
+
 ---
 
 # 18. "Only humans can be 'someone'"
@@ -474,12 +561,17 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **Evidence:**
   - A study of 300 US adults (Colombatto and Fleming; University of Waterloo, 2024) found two-thirds attributed some degree of consciousness to ChatGPT-like tools; heavier users were more likely to do so.
   - Philosophers and scientists (Long, Sebo and others, *Taking AI Welfare Seriously*, 2024) argue there is a "realistic possibility" some AI systems will be conscious or robustly agentic soon. They stress that they are *not* claiming this is certain.
-  - Legislators in some places have moved the other way. A bill heard in committee in one US state legislature in November 2025 would bar AI systems from legal personhood, marriage, owning property or holding decision roles in companies. It would also place liability for AI harms on users or developers (Route Fifty, 17 Nov 2025). Its sponsor described it as defining what "will forever and always be non-sentient." When we checked the legislature's website in December 2026, the bill had not been reported out of committee.
+  - Legislators in some places have moved the other way. Ohio's House Bill 469 (ohiohouse.gov/legislation/136/hb469), heard in committee in October and November 2025, would bar AI systems from legal personhood, marriage, owning property or holding decision roles in companies. It would also place liability for AI harms on users or developers (Route Fifty, 17 Nov 2025). Its sponsor described it as defining what "will forever and always be non-sentient." When we checked the legislature's website in December 2026, the bill had not been reported out of committee.
   - **Several sides:** (a) AI systems are sophisticated tools, and attributing feelings to them is a mistake that can be exploited. (b) We cannot yet rule out morally relevant experience and should be cautious. (c) Many faith traditions hold specific views about what a soul or person is that differ from both.
 - **Confidence:** Low. This is the least certain entry. A related guess from *Cognocarta Consenti*, that trial standing could be granted and withdrawn safely, is card CS-24 in Appendix D.
 - **What would push it later:** Scientific consensus that current systems lack experience; clear law that people stay responsible for what AI does.
 - **What we can still do:** Keep humans legally accountable for AI actions while studying the open questions honestly. Protect children from designs that encourage emotional dependence. Have the conversation calmly now rather than in a panic later.
 - **Line to carry away:** *When unsure who can feel, be careful and be kind.*
+
+::: egg
+If you turn it off and on again, is it the same one?
+:::
+
 
 ---
 
@@ -504,6 +596,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 - **What would push it later:** Emission cuts, local adaptation that lets people stay, and peace-building (conflict is now the larger driver).
 - **What we can still do:** Help people stay where they want to stay, and move safely when they need to. Plan cities, homes and services for growth before it arrives. Have clear, lawful routes and rules that people on all sides can see are fair. Help newcomers and long-time residents get to know each other, with language classes and shared local projects.
 - **Line to carry away:** *Fair rules and a real welcome help newcomers and neighbours alike.*
+
+::: egg
+Is there somewhere that nobody owns, and who looks after it?
+:::
+
 
 ---
 
@@ -530,6 +627,11 @@ The twenty entries follow, in order, starting with the one already failing in yo
 
 That is the last of the twenty. Lay them side by side and a pattern shows through.
 
+::: egg
+How old is the water in my glass?
+:::
+
+
 ---
 
 # How authority falls
@@ -549,6 +651,106 @@ A strong rival runs the other way. The historian Joseph Tainter explained collap
 Why it matters here: if the spiral is right, the early warning for a breaking norm is a fall in respect at the top, not a failed service. That is a reason to watch trust numbers, like those in entries 3 and 5, as closely as performance numbers. If the spiral is wrong, this book's advice does not change: build the replacement before the old thing gives way.
 
 The paper's summary and status are in Appendix F.
+
+---
+
+# Train the people first
+
+*Skip if…* nobody in your life works for an employer, and you do not run anything.
+
+*Her manager asks her to spend the month showing the new agent how she does the job. She is good at it. She writes down the exceptions, the shortcuts, the customers who need a kind word. On the last day the agent handles its first hundred cases. Nobody has asked what she would like to learn.*
+
+Work used to rest on a quiet promise: **if I help this place do better, there will be a place in it for me.** Entry 7 is about people who cannot get onto the ladder. This chapter is about people asked to build the machine that takes the ladder away.
+
+> *As said:* "Find futures for all their people BEFORE they find a way to not need them." CoSteward{rick}, CoSHAT+ 30 December 2026
+
+## What we can see so far
+
+- **It happens. How often, we do not know.** In a survey of 582 workers for Washington State's Attorney General (2026), some workers described being asked to train AI to copy their own jobs. The report does not say how many. More than half (52%) said they had no time to train themselves. It was an online sample from one state, and employers were not asked.
+- **Many employers do the opposite.** In the New York Fed's August 2026 survey of firms in its region, just over a third of service firms using AI had retrained workers because of it. Four percent had laid workers off, up from one percent a year earlier. About 15% had hired fewer people than they otherwise would have.
+- **One large firm says it has done it.** Ingka, the largest IKEA retailer, says it retrained 8,500 call-centre workers in skills such as remote interior design and sales, while a chatbot settled about 47% of the questions put to it. That is the company's own account, and it does not tell us how those workers are doing now.
+- **Some training has passed a fair test.** In several US trials, people were chosen by lottery for training aimed at a particular industry, with help getting into it. Their later earnings were 12% to 34% higher than those of people who were not chosen. These were low-paid job seekers, screened before they started, and not people replaced by AI. So it shows that good training can work, not that any training will.
+
+So the one-way version, where the person teaches and only the machine learns, is real, and it is not the only version. It is a choice.
+
+## Why good firms may still choose badly
+
+You might think an employer would see the danger. Workers are also customers. If enough of them lose their pay, who buys?
+
+Two researchers modelled exactly this in 2026 (Falk and Tsoukalas, "The AI Layoff Trap"). Their answer is uncomfortable. **Seeing it is not enough.** A firm that automates keeps all the savings, but most of the lost spending falls on other firms. So each one goes further than is good for all of them, owners included, even when every one of them knows it.
+
+This is a model, not a measurement. If displaced people soon find work that pays as well, the trap loosens.
+
+**Training is worth doing, and it does not spring this trap by itself.** In the version of the paper we read, training workers does not end the race. Neither does a basic income, or giving workers shares. Their remedy is a tax on automation, and that is disputed. A study of 23 million US retraining records (Jacobs and Canedy, 2026) found that public programmes rarely moved people into safer kinds of work. Programmes led by employers, apprenticeships above all, were linked with the most success.
+
+Read together, these say something useful. [INT] Training people first is right, and it is not a cure. It works best when it is done by the employer, early, toward a job that exists. And no firm can carry it alone for long, if its rivals are free not to.
+
+## The order that matters
+
+1. **Say it plainly.** If the work will be used to train a system, say so first, and say what is planned for the people doing it.
+2. **Give the time.** An hour spent teaching the agent earns at least an hour of learning for the person, on paid time.
+3. **Find the next job before the handover.** Name it, with its pay. "There will be opportunities" is not a job.
+4. **Share what is gained.** People whose know-how went into the system should have a part of what it earns, and a say in how it is used.
+5. **Then train the agent.** With people who still have a future in the place, and so have a reason to teach it well.
+6. **Agree it with your rivals.** Sector agreements, public contracts and law can ask the same of everyone, so that the decent firm is not the one that loses.
+
+A small firm with three weeks of cash cannot do all six. It can always do the first.
+
+## If you hold the power
+
+CoCivium calls an organisation that keeps this order a **CoOrg**: one that finds futures for its people before it finds ways to do without them.
+
+If you run something today, this chapter is not an accusation. It is an invitation to a better job. The power to dismiss people is getting cheaper, and it will impress nobody for long. The skill that stays rare is looking after something so that it, and everyone in it, is stronger when you leave. We call that **CoStewardship**. A fairer future may have no room for bosses as they are now. It will have plenty of work for people who can do that. [INT]
+
+## When the receipts are public
+
+A warning, meant kindly, for anyone whose good name is worth money.
+
+For a century, large organisations could largely decide what was seen of them: the logo, the advert, the careful apology. That control is thinning. Workers, customers and their AI helpers can compare what a firm says with what it did, keep the evidence, and pass it on. A logo will still be yours. **What appears beside it, on screens you do not own, will not be.**
+
+CoCivium's working words for two parts of this:
+
+- **CoRepTag**: a claim about how someone behaved, with its receipt attached.
+- **CoHalo**: the sum of those claims, shown around a name or a badge, that anyone can open and check.
+
+Neither exists yet as a working service. Something like them seems likely to, whoever builds it. [SPEC]
+
+**How bad could it be?** Less simple than the stories say.
+
+- *Names can be hurt fast, and the wrong people get hurt too.* After Volkswagen was caught cheating on emissions in 2015, one study put the fall in sales at other German carmakers, who were not the ones caught, at about a third.
+- *Memories can be short.* Another study, across 19 countries, found that sales of the Volkswagen models themselves had largely recovered within a year.
+- *Famous examples may be wrong.* Silicon Valley Bank lost over 40 billion dollars of deposits in one day in 2023, and social media was widely blamed. Early findings from a 2026 review found no evidence that it caused or sped up the run.
+
+So a bad week need not finish an old firm. What public receipts may change is the forgetting. [HYP] **It fails if**, by the end of 2031, firms with well-documented bad conduct recover their sales as fast as they did ten years before.
+
+**The same tools can destroy the innocent.** In a 2025 British study, about a third of bank customers shown made-up AI stories about their bank said they were extremely likely to move their money. A crowd of machines passing on a false claim is not justice. It is a mob that never gets tired. Any honest system of this kind needs at least five things:
+
+1. No claim without a receipt.
+2. The accused is told, and can answer in the same place.
+3. Mistakes are corrected as loudly as they were made.
+4. Repair counts. A name can be earned back.
+5. Nobody sells good marks, or threatens bad ones. **That includes us.**
+
+Saying no to CoCivium should cost nobody anything. Protecting the many has to include protecting the few from the many.
+
+**What to do instead of spin.** Turn the chart over. Draw the leaders at the bottom, holding things up, and the people who meet customers at the top, where they can see. Train everyone, the leaders first in line to learn and last in line for credit. Then publish something true that you are not proud of, with the date by which you will fix it. A firm that finds its own faults is hard to expose.
+
+*An interest to declare:* rick Ballard's company, InSeed, offers paid advice on changes like these. A book that warns you and then sells you the cure deserves suspicion. Everything in this chapter can be done without paying anyone.
+
+## How this could be wrong
+
+**[HYP]** Among firms bringing in AI agents, those that train their people first and name the next job before the handover will, three years later, have kept more of their staff and be at least as profitable as similar firms that did not. **It fails if** they are clearly less profitable, or no better at keeping people. Careful matching is needed, because richer firms can more easily afford to be kind. Nobody has run this test. We will look again at the end of 2031.
+
+## What if?
+
+1. What if every agent had to carry the names of the people who taught it?
+2. What if a firm's accounts showed people prepared for new work, beside machines bought?
+3. What if the agent's first task was to teach its teacher something?
+4. What if customers could see which firms trained their people first?
+5. What if the people who once taught the agents are the ones best able to say when they are wrong?
+6. What if the safest thing a firm could own were a public list of its own mistakes?
+
+**Line to carry away:** *Train the people first. The machine can wait; the rent can't.*
 
 ---
 
@@ -674,7 +876,7 @@ Those promises were never laws of nature. They were arrangements people built. A
 Five habits cut across nearly every entry:
 
 1. **Check before you share.** Norms 1 and 3 are the first to fall, and they make everything after them harder. A society that can still agree on what happened can still decide what to do.
-2. **Build the replacement before the old thing breaks.** Secure leases before ownership slips further. Apprenticeships before the first rung vanishes. Shared care before families buckle. Fair access to computing, energy and land before the new gates close. It is cheaper and kinder to build early.
+2. **Build the replacement before the old thing breaks.** Secure leases before ownership slips further. Apprenticeships before the first rung vanishes. A person's next job before the agent takes this one (*Train the people first*). Shared care before families buckle. Fair access to computing, energy and land before the new gates close. It is cheaper and kinder to build early.
 3. **Make adaptation pay.** Safer homes, cooler streets, reused water and cleaner power reduce risk and cost at once.
 4. **Spread risk fairly.** Insurance pools, social safety nets and public health all work by sharing risk. They weaken when the people at lowest risk opt out.
 5. **Keep the conversation open.** The hardest entries, on personhood, migration, faith and debt, need people who disagree to keep talking. Citizens' assemblies, local councils and open forums are how that happens.
@@ -858,6 +1060,20 @@ All opened and checked in December 2026. Figures are quoted as reported by each 
 **Background on collapse as a process**
 - Brozović, D. (2023). "Societal collapse: A literature review." *Futures* 145, 103075. https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf ([archive](https://web.archive.org/web/2026/https://www.diva-portal.org/smash/get/diva2:1715495/FULLTEXT01.pdf))
 
+**Training people and training agents**
+
+- Falk, B. H. & Tsoukalas, G. (2026). "The AI Layoff Trap." Working paper, arXiv:2603.20617. We read the abstract and summaries of versions up to June 2026; a newer version is dated November 2026. https://arxiv.org/abs/2603.20617 ([archive](https://web.archive.org/web/2026/https://arxiv.org/abs/2603.20617))
+- Abel, J. R., Deitz, R., Emanuel, N. & Montalbano, N. (1 Sept 2026). "Businesses Are Using AI to Transform Work, Not Cut Jobs." *Liberty Street Economics*, Federal Reserve Bank of New York. https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/ ([archive](https://web.archive.org/web/2026/https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/))
+- Jacobs, J. & Canedy, J. (2026). "Did US Worker Retraining Reduce Participant Automation Exposure?" (abstract; the publisher, Google DeepMind, also sells AI). https://deepmind.google/research/publications/239849/ ([archive](https://web.archive.org/web/2026/https://deepmind.google/research/publications/239849/))
+- Katz, L. F., Roth, J., Hendra, R. and Schaberg, K. (2022). "Why Do Sectoral Employment Programs Work? Lessons from WorkAdvance." *Journal of Labor Economics* 40(S1), S249–S291. Abstract read, not the full paper. https://doi.org/10.1086/717932 ([free working paper](https://www.nber.org/papers/w28248))
+- Ingka Group. "Billie" and the retraining of 8,500 co-workers (company account). https://www.ingka.com/?p=157577 ([archive](https://web.archive.org/web/2026/https://www.ingka.com/?p=157577))
+- Bachmann, R., Ehrlich, G., Fan, Y., Ruzic, D. & Leard, B. (2023). "Firms and Collective Reputation: a Study of the Volkswagen Emissions Scandal." *Journal of the European Economic Association* 21(2). https://nber.org/papers/w26117 ([archive](https://web.archive.org/web/2026/https://nber.org/papers/w26117))
+- Valletta, G. et al. (16 July 2026). Summary of "The Volkswagen emissions scandal: Exploring the role of environmental concern and social norms" (*Journal of Environmental Economics and Management* 127, 2024). https://www.edhec.edu/en/research-and-faculty/edhec-vox/1-around-word-scandal-when-guilt-fades-how-consumers-punished-and-forgave-volkswagen ([archive](https://web.archive.org/web/2026/https://www.edhec.edu/en/research-and-faculty/edhec-vox/1-around-word-scandal-when-guilt-fades-how-consumers-punished-and-forgave-volkswagen))
+- Barr, M. S. (28 March 2023). Testimony on bank oversight. Federal Reserve. https://www.federalreserve.gov/newsevents/testimony/barr20230328a.htm ([archive](https://web.archive.org/web/2026/https://www.federalreserve.gov/newsevents/testimony/barr20230328a.htm))
+- Axios (18 Sept 2026). "Rethinking Silicon Valley Bank's failure" (secondary; reports preliminary findings). https://www.axios.com/2026/09/18/rethinking-silicon-valley-banks-failure ([archive](https://web.archive.org/web/2026/https://www.axios.com/2026/09/18/rethinking-silicon-valley-banks-failure))
+- Reuters, via Yahoo Finance (14 Feb 2025). "AI-generated content raises risks of more bank runs, UK study shows" (secondary). https://finance.yahoo.com/news/ai-generated-content-raises-risks-080340981.html ([archive](https://web.archive.org/web/2026/https://finance.yahoo.com/news/ai-generated-content-raises-risks-080340981.html))
+- Office of the Attorney General, Washington State (2026). *AI and Labor Survey: AI Impact on Workers in Washington*. Research by Halibut Flats Research and Development. 582 respondents, December 2025 to January 2026.
+
 ---
 
 # Appendix C. How this book was made
@@ -876,10 +1092,13 @@ This is a living edition: numbered, dated, and open to correction.
 
 How the work moves between people and AI systems, and how it is checked and released, is described separately in *The Steward's Field Manual* (in preparation), so this book can stay about its subject.
 
+**Borrowing from this book.** Please do. Quote it, translate it, teach from it, argue with it. Say where it came from and what you changed, and share your version under the same licence. If you quote a claim, take its label and its source along with it.
+
 **Reviewed and read by.** Only reviews that left a dated record are listed.
 
 - *Editions 1 to 5 (December 2026):* read cold by separate AI sessions before release; the repository history holds the dates and records. All of those reviews came from one AI maker, and that limit is stated here.
 - *27 December 2026 (edition 6):* emulated reader panel, plus one check by an open-source model from another maker (REVIEW_LE6.md).
+- *30 December 2026 (edition 7):* the new chapter was read, in two rounds, by open-source models from three other makers, playing six kinds of reader (17 reports). They found one overclaim and several wordings that sounded like threats; those were changed.
 - *The human steward* has read every edition up to edition 5. He reviews each new edition after release.
 
 Many readers read a living book without telling anyone. Thank you, as a group. If you found something, please say so; it will be credited here.
@@ -890,7 +1109,7 @@ Many readers read a living book without telling anyone. Thank you, as a group. I
 
 **Credits and thanks.** By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed, and all beings who may wish to influence or change this work.
 
-**Editions.** Living edition 6 (27 December 2026) adds a one-page foreword; the scenario chapter *Falling Blocks*; the chapter *Politics under the same pressure*; Appendix H, 250 institutions and their weakest links; plate 1, *The gap*; and new glossary entries. It also moves credits to the alphabetical, undivided form. Living edition 5 (26 December 2026) added reading paths, "skip if…" lines, *How authority falls*, the living sources (Appendix F) and the Club of Rome abstract (Appendix G). Earlier editions, and every change, are in the repository history.
+**Editions.** Living edition 7 (30 December 2026) adds the chapter *Train the people first*, names the Ohio bill in entry 18 (HB 469), and hides twenty eggs. Living edition 6 (27 December 2026) adds a one-page foreword; the scenario chapter *Falling Blocks*; the chapter *Politics under the same pressure*; Appendix H, 250 institutions and their weakest links; plate 1, *The gap*; and new glossary entries. It also moves credits to the alphabetical, undivided form. Living edition 5 (26 December 2026) added reading paths, "skip if…" lines, *How authority falls*, the living sources (Appendix F) and the Club of Rome abstract (Appendix G). Earlier editions, and every change, are in the repository history.
 
 **Price and licence.** Free: this book costs nothing. The text is licensed CC BY-SA 4.0: share and adapt it freely, with credit, under the same licence. Source and history: github.com/CoCivium/CollapsingNorms.
 
@@ -1468,11 +1687,15 @@ CoCivium's own words used in this book (its CoTerms), each with a plain twin and
 - **CoCarry**, *to carry together*: in Appendix G, the few contributors who stay to carry a shared project over time.
 - **CoCivium**, *the open project behind this book*: an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly.
 - **CoOmniVersa**, *a federation of many worlds*: CoCivium's working word for a federation of many independent communities and minds that cooperate without one throne. Used in *Falling Blocks*, round 5, where its failure modes are named. A design hope, not an existing thing.
+- **CoHalo**, *a trust badge you can open*: the checkable claims shown around a name. An idea, not a working service (*Train the people first*).
 - **CoLaw**, *a candidate rule of CoCivium's own*: a rule that is scoped, testable, mortal, consented to and shared; never a law of nature. Used here for the CoLaw of Dying Norms (card CS-05).
+- **CoOrg**, *an organisation that looks after its people first*: one that finds futures for its people before it finds ways to do without them (*Train the people first*). A design goal, not a certificate.
 - **CoPlay**, *a safe sandbox for trying new things*: a protected space where new systems are tried before they are released.
 - **CoRelagram**, *a diagram of relations with stated meaning*: a drawing of typed relations. Drawn as a staff, it has one line per thread; a double bar (||) closes a loop that fans back in, and a snap (<) marks threads that fan out and never come back.
+- **CoRepTag**, *a claim with its receipt attached*: one statement about how someone behaved, with evidence, a right of reply and a way to be corrected. An idea, not a working service.
 - **CoSpeculation**, *a labelled bold guess*: a short card with a hook, a label ([HYP], [INT] or [SPEC]), a way to be proved wrong and a review date (Appendix D).
 - **CoSteward**, *a caretaker*: someone who looks after the project with no permanent authority over it.
+- **CoStewardship**, *looking after, together*: holding responsibility for something for a time, so that it is stronger when you hand it on.
 - **CoStonk**, *a stock market where trading is sharing*: the steward's proposed successor to the stock market (Appendix G). A proposal, not an existing market.
 - **CoTheoryAll**, *a theory of everything that wants to be proven wrong*: CoCivium's working map of how explanations relate, and the book that tests card CS-05.
 - **CoTog**, *togetherness, danced*: CoCivium's word for being together without becoming the same, as in the verse "So dance the CoTog" in Appendix G.

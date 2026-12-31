@@ -31,3 +31,7 @@ h1, h2, h3, h4, h5 { page-break-after: avoid; break-after: avoid; }
 img { max-height: 55vh; width: auto; max-width: 100%; }
 p { orphans: 2; widows: 2; }
 hr { border: none; border-top: 1px solid #d8cfb8; height: 0; margin: 1.2em 30%; }
+
+/* The long egg hunt: one small question a child might find. */
+div.egg { margin: 2.2em 0 0.6em 28%; padding: 0; text-align: right; font-size: 0.8em; font-style: italic; color: #6b6252; page-break-inside: avoid; }
+div.egg p { margin: 0; text-indent: 0; }
